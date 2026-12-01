@@ -32,11 +32,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Lookup Table Piani di Licenza
     const pricingTable = [
-        { max: 1000, cost: 0.20, canone: 200.00, nome: 'SMALL' },
-        { max: 2000, cost: 0.175, canone: 350.00, nome: 'MEDIUM' },
-        { max: 3500, cost: 0.157, canone: 550.00, nome: 'LARGE' },
-        { max: 4500, cost: 0.211, canone: 950.00, nome: 'EXTRA' },
-        { max: Infinity, cost: 0, canone: 0, nome: 'ENTERPRISE' }
+        { max: 1000, cost: 0.15, canone: 150.00, nome: 'SMALL' },
+        { max: 2000, cost: 0.15, canone: 300.00, nome: 'MEDIUM' },
+        { max: 3500, cost: 0.129, canone: 450.00, nome: 'LARGE' },
+        { max: Infinity, cost: 0, canone: 0, nome: 'CUSTOM' }
     ];
 
     function getPricing(docs) {
@@ -94,12 +93,12 @@ document.addEventListener('DOMContentLoaded', () => {
         const risparmioPercentuale = (risparmioAnno / costoAnnoPersona) * 100;
 
         // Display results
-        if (outTierInfo) outTierInfo.textContent = pricing.nome === 'ENTERPRISE' ? 'ENTERPRISE (Contattaci per dettagli)' : pricing.nome;
+        if (outTierInfo) outTierInfo.textContent = pricing.nome === 'CUSTOM' ? 'CUSTOM (Contattaci per dettagli)' : pricing.nome;
 
         outCostoAttuale.textContent = formatCurrency(costoMesePersona) + " /mese";
         outGiorniPersi.textContent = giorniLavoroMesePersona.toFixed(1) + " giorni/mese";
 
-        if (pricing.nome === 'ENTERPRISE') {
+        if (pricing.nome === 'CUSTOM') {
             outCanoneMensile.textContent = "Preventivo ad hoc";
             outSpesaReale.textContent = "Preventivo ad hoc";
             outRisparmioNetto.textContent = "Su misura";

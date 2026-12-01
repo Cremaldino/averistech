@@ -95,11 +95,11 @@
             {
               "@type": "Offer",
               "name": "Piano SMALL",
-              "price": "200.00",
+              "price": "150.00",
               "priceCurrency": "EUR",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
-                "price": "200.00",
+                "price": "150.00",
                 "priceCurrency": "EUR",
                 "valueAddedTaxIncluded": false
               },
@@ -109,44 +109,30 @@
             {
               "@type": "Offer",
               "name": "Piano MEDIUM",
-              "price": "350.00",
+              "price": "300.00",
               "priceCurrency": "EUR",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
-                "price": "350.00",
+                "price": "300.00",
                 "priceCurrency": "EUR",
                 "valueAddedTaxIncluded": false
               },
               "billingDuration": "P1M",
-              "description": "Fino a 2.000 documenti/mese, 10 utenti, connettore File/Mail, riconciliazione a 3 vie attivo & passivo (IVA esclusa)"
+              "description": "Fino a 2.000 documenti/mese, 10 utenti, connettore File/Mail, connettori gestionali ERP, riconciliazione a 3 vie attivo & passivo (IVA esclusa)"
             },
             {
               "@type": "Offer",
               "name": "Piano LARGE",
-              "price": "550.00",
+              "price": "450.00",
               "priceCurrency": "EUR",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
-                "price": "550.00",
+                "price": "450.00",
                 "priceCurrency": "EUR",
                 "valueAddedTaxIncluded": false
               },
               "billingDuration": "P1M",
               "description": "Fino a 3.500 documenti/mese, 20 utenti, connettori gestionali ERP, WhatsApp/Slack alert, supporto prioritario (IVA esclusa)"
-            },
-            {
-              "@type": "Offer",
-              "name": "Piano EXTRA",
-              "price": "950.00",
-              "priceCurrency": "EUR",
-              "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": "950.00",
-                "priceCurrency": "EUR",
-                "valueAddedTaxIncluded": false
-              },
-              "billingDuration": "P1M",
-              "description": "Fino a 4.500 documenti/mese, 30 utenti, connettori SAP/Salesforce/Dynamics, account manager dedicato (IVA esclusa)"
             }
           ],
           "provider": {
@@ -697,12 +683,12 @@
                             <div class="calc-presets-row">
                                 <button type="button" class="calc-preset-btn active" data-docs="500">PMI Base (500
                                     doc)</button>
-                                <button type="button" class="calc-preset-btn" data-docs="1000">Media Impresa (1.000
+                                <button type="button" class="calc-preset-btn" data-docs="1500">Media Impresa (1.500
                                     doc)</button>
                                 <button type="button" class="calc-preset-btn" data-docs="2500">Azienda Strutturata
                                     (2.500 doc)</button>
-                                <button type="button" class="calc-preset-btn" data-docs="4500">Grande Volume (4.500
-                                    doc)</button>
+                                <button type="button" class="calc-preset-btn" data-docs="4500">Oltre 3.500 doc
+                                    (Custom)</button>
                             </div>
                         </div>
 
@@ -869,30 +855,24 @@
                                 <th>
                                     <div class="matrix-tier-name">SMALL</div>
                                     <div class="matrix-tier-vol">fino a 1.000 doc/mese</div>
-                                    <div class="matrix-tier-price">200 € <span>/mese</span></div>
+                                    <div class="matrix-tier-price">150 € <span>/mese</span></div>
                                     <span class="matrix-tier-vat">IVA esclusa</span>
                                 </th>
                                 <th>
                                     <div class="matrix-tier-name">MEDIUM</div>
                                     <div class="matrix-tier-vol">fino a 2.000 doc/mese</div>
-                                    <div class="matrix-tier-price">350 € <span>/mese</span></div>
+                                    <div class="matrix-tier-price">300 € <span>/mese</span></div>
                                     <span class="matrix-tier-vat">IVA esclusa</span>
                                 </th>
                                 <th>
                                     <div class="matrix-tier-name">LARGE</div>
                                     <div class="matrix-tier-vol">fino a 3.500 doc/mese</div>
-                                    <div class="matrix-tier-price">550 € <span>/mese</span></div>
-                                    <span class="matrix-tier-vat">IVA esclusa</span>
-                                </th>
-                                <th>
-                                    <div class="matrix-tier-name">EXTRA</div>
-                                    <div class="matrix-tier-vol">fino a 4.500 doc/mese</div>
-                                    <div class="matrix-tier-price">950 € <span>/mese</span></div>
+                                    <div class="matrix-tier-price">450 € <span>/mese</span></div>
                                     <span class="matrix-tier-vat">IVA esclusa</span>
                                 </th>
                                 <th>
                                     <div class="matrix-tier-name">CUSTOM</div>
-                                    <div class="matrix-tier-vol">oltre 4.500 doc/mese</div>
+                                    <div class="matrix-tier-vol">oltre 3.500 doc/mese</div>
                                     <div class="matrix-tier-price">Custom</div>
                                     <span class="matrix-tier-vat">IVA esclusa</span>
                                 </th>
@@ -904,12 +884,10 @@
                                 <td><span class="matrix-val-strong">5 Utenti</span></td>
                                 <td><span class="matrix-val-strong">10 Utenti</span></td>
                                 <td><span class="matrix-val-strong">20 Utenti</span></td>
-                                <td><span class="matrix-val-strong">30 Utenti</span></td>
                                 <td><span class="matrix-val-strong">Illimitati</span></td>
                             </tr>
                             <tr>
                                 <td class="feature-name">Portale Applicativo</td>
-                                <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
@@ -921,11 +899,9 @@
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
-                                <td><span class="matrix-check">✓</span></td>
                             </tr>
                             <tr>
                                 <td class="feature-name">Riconciliazione a 3 Vie Attivo &amp; Passivo</td>
-                                <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
@@ -937,11 +913,9 @@
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
-                                <td><span class="matrix-check">✓</span></td>
                             </tr>
                             <tr>
                                 <td class="feature-name">Connettori Gestionali</td>
-                                <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
@@ -953,13 +927,11 @@
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
-                                <td><span class="matrix-check">✓</span></td>
                             </tr>
                             <tr>
                                 <td class="feature-name">Supporto Prioritario</td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
-                                <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                             </tr>
@@ -969,19 +941,9 @@
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-check">✓</span></td>
-                                <td><span class="matrix-check">✓</span></td>
                             </tr>
                             <tr>
                                 <td class="feature-name">Connettori SAP / Salesforce / Dynamics</td>
-                                <td><span class="matrix-dash">—</span></td>
-                                <td><span class="matrix-dash">—</span></td>
-                                <td><span class="matrix-dash">—</span></td>
-                                <td><span class="matrix-check">✓</span></td>
-                                <td><span class="matrix-check">✓</span></td>
-                            </tr>
-                            <tr>
-                                <td class="feature-name">Connettori Multi-ERP</td>
-                                <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
@@ -992,7 +954,6 @@
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
-                                <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                             </tr>
                             <tr>
@@ -1000,12 +961,10 @@
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
-                                <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-check">✓</span></td>
                             </tr>
                             <tr>
                                 <td class="feature-name">Consulenza On-site</td>
-                                <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
                                 <td><span class="matrix-dash">—</span></td>
@@ -1475,7 +1434,7 @@
     </div>
 
     <!-- Scripts -->
-    <script src="js/roi-calculator.js?v=1.1"></script>
+    <script src="js/roi-calculator.js?v=1.2"></script>
     <script src="js/main.js"></script>
 </body>
 
