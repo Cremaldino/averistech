@@ -230,7 +230,7 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/roi-landing.css?v=2.1" />
+    <link rel="stylesheet" href="css/roi-landing.css?v=2.3" />
 </head>
 
 <body>
@@ -277,7 +277,8 @@
 
     <main>
         <!-- HERO SECTION: ASYMMETRICAL SPLIT WITH LIVE CONSOLE PREVIEW -->
-        <section class="hero-wrapper" id="hero">
+        <section class="hero-wrapper home-hero-visual" id="hero">
+            <div class="home-hero-backdrop" id="home-hero-backdrop" aria-hidden="true"></div>
             <div class="container">
                 <div class="hero-grid">
                     <!-- Left: Strategic Narrative -->
@@ -343,31 +344,22 @@
                     <div class="product-showcase">
                         <div class="console-topbar">
                             <div class="console-topbar-left">
-                                <div class="console-dots">
-                                    <span class="console-dot red"></span>
-                                    <span class="console-dot yellow"></span>
-                                    <span class="console-dot green"></span>
-                                </div>
                                 <div class="console-title">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                        stroke-width="2">
-                                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-                                    </svg>
-                                    INQUADRA ENGINE
+                                    <span class="iq-engine-mark" aria-hidden="true"></span>
+                                    INQUADRA ENGINE // v2
                                 </div>
                             </div>
-                            <span class="console-status-live">● RECONCILING</span>
+                            <span class="console-status-live">RECONCILING</span>
                         </div>
 
                         <div class="console-mode-pills">
                             <span class="console-mode-pill active">
-                                <span
-                                    style="width: 6px; height: 6px; border-radius: 50%; background: var(--iq-mint-accent);"></span>
-                                📥 Ciclo Passivo (Fornitori)
+                                <span class="iq-dir-code">IN</span>
+                                Ciclo Passivo (Fornitori)
                             </span>
                             <span class="console-mode-pill active">
-                                <span style="width: 6px; height: 6px; border-radius: 50%; background: #60a5fa;"></span>
-                                📤 Ciclo Attivo (Clienti)
+                                <span class="iq-dir-code out">OUT</span>
+                                Ciclo Attivo (Clienti)
                             </span>
                         </div>
 
@@ -376,7 +368,7 @@
                                 <!-- Step 1: Ordine -->
                                 <div class="pipeline-step">
                                     <div class="step-info">
-                                        <div class="step-icon-badge po">📋</div>
+                                        <div class="step-icon-badge po">01</div>
                                         <div class="step-details">
                                             <h5>Ordine d'Acquisto #ODA-8842</h5>
                                             <p>ERP Zucchetti • Fornitore: Metallurgica Veneta Srl</p>
@@ -388,7 +380,7 @@
                                 <!-- Step 2: DDT -->
                                 <div class="pipeline-step">
                                     <div class="step-info">
-                                        <div class="step-icon-badge ddt">📦</div>
+                                        <div class="step-icon-badge ddt">02</div>
                                         <div class="step-details">
                                             <h5>DDT Ricevuto #DDT-4192/B</h5>
                                             <p>Scansione Vision OCR • Magazzino Centrale</p>
@@ -400,13 +392,13 @@
                                 <!-- Step 3: Fattura -->
                                 <div class="pipeline-step">
                                     <div class="step-info">
-                                        <div class="step-icon-badge fe">📑</div>
+                                        <div class="step-icon-badge fe">03</div>
                                         <div class="step-details">
                                             <h5>Fattura Elettronica #FPR-109</h5>
                                             <p>SDI XML Inbound • Importo: € 3.620,00</p>
                                         </div>
                                     </div>
-                                    <div class="step-status warning">⚠ Discrepanza +€ 170</div>
+                                    <div class="step-status warning">Discrepanza +€ 170</div>
                                 </div>
                             </div>
 
@@ -499,7 +491,7 @@
                     <!-- Column 1: Senza inQuadra -->
                     <div class="comparison-card card-chaos">
                         <div class="card-header-badge">
-                            <span>❌ La Gestione Manuale di Attivo e Passivo</span>
+                            <span>✕ La Gestione Manuale di Attivo e Passivo</span>
                         </div>
                         <h3>Il Doppio Collo di Bottiglia</h3>
                         <p class="subtext">
@@ -992,7 +984,8 @@
                     <div class="addons-grid">
                         <div class="addon-card">
                             <div>
-                                <h4>📊 Scheda Fornitore</h4>
+                                <span class="iq-mod-code">MOD 01</span>
+                                <h4>Scheda Fornitore</h4>
                                 <p>Analizza lo storico prezzi al singolo pezzo, rileva rincari occulti su confezioni e
                                     formati, e misura l'accuratezza delle fatture passive con quadratura automatica a 3
                                     vie e indici di conformità fornitore.</p>
@@ -1005,7 +998,8 @@
 
                         <div class="addon-card">
                             <div>
-                                <h4>⏰ Gestione Scadenze &amp; Avvisi</h4>
+                                <span class="iq-mod-code">MOD 02</span>
+                                <h4>Gestione Scadenze &amp; Avvisi</h4>
                                 <p>Generazione automatica di notifiche di pagamento, avvisi di scadenza e solleciti
                                     proattivi per evitare ritardi e contenziosi.</p>
                             </div>
@@ -1017,7 +1011,8 @@
 
                         <div class="addon-card">
                             <div>
-                                <h4>🗄️ Storage Documentale a Norma</h4>
+                                <span class="iq-mod-code">MOD 03</span>
+                                <h4>Storage Documentale a Norma</h4>
                                 <p>Archiviazione digitale e conservazione sostitutiva a norma di legge decennale con
                                     fascicolazione automatica dei collegamenti Ordine-DDT-Fattura.</p>
                             </div>

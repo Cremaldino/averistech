@@ -2745,6 +2745,26 @@ h1, h2, h3, h4, h5, h6,
   border-bottom: 1px solid #e2e8f0;
 }
 
+.hero-wrapper.home-hero-visual {
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+.hero-wrapper.home-hero-visual .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-wrapper.home-hero-visual .hero-metrics-strip {
+  background: rgba(203, 213, 225, 0.9);
+}
+
+.hero-wrapper.home-hero-visual .hero-metric-item {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
 .hero-grid {
   grid-template-columns: 1.15fr 0.85fr !important;
   gap: 52px !important;
@@ -2984,6 +3004,65 @@ h1, h2, h3, h4, h5, h6,
 .console-mode-pill,
 .matrix-popular-badge {
   border-radius: 4px !important;
+}
+
+/* Crisp Architectural Engine Controls & Module Strip (De-AI Refinements) */
+.iq-engine-mark {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #22d3ee;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.iq-dir-code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #5eead4;
+  background: rgba(94, 234, 212, 0.14);
+  padding: 2px 5px;
+  border-radius: 2px;
+}
+
+.iq-dir-code.out {
+  color: #93c5fd;
+  background: rgba(147, 197, 253, 0.14);
+}
+
+.step-icon-badge {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  border-radius: 4px !important;
+}
+
+.addons-grid {
+  background: #cbd5e1 !important;
+  gap: 1px !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+}
+
+.addon-card {
+  background: #ffffff !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.iq-mod-code {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #007d8a;
+  letter-spacing: 0.06em;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #007d8a;
+  margin-bottom: 12px;
 }
 
 .calc-preset-btn,

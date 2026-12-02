@@ -17,6 +17,37 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", handleScroll, { passive: true });
   handleScroll(); // Initial check
 
+  // 1b. HERO BACKGROUND SCROLL DISSOLVE (HOMEPAGE & APP PAGES)
+  const heroBackdrop = document.getElementById("home-hero-backdrop");
+  const heroSection = heroBackdrop ? heroBackdrop.closest("section") : document.getElementById("hero");
+  if (heroSection && heroBackdrop) {
+    const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let ticking = false;
+
+    const updateHeroDissolve = () => {
+      ticking = false;
+      const heroHeight = heroSection.offsetHeight || 520;
+      const fadeEnd = heroHeight * 0.52;
+      const scrollTop = Math.max(0, window.scrollY || window.pageYOffset || 0);
+      const progress = Math.min(1, scrollTop / fadeEnd);
+
+      heroBackdrop.style.opacity = String(Math.max(0, 1 - Math.pow(progress, 0.85)).toFixed(3));
+      if (!prefersReducedMotion) {
+        const shiftY = (scrollTop * 0.16).toFixed(1);
+        heroBackdrop.style.transform = `translate3d(0, ${shiftY}px, 0)`;
+      }
+    };
+
+    window.addEventListener("scroll", () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateHeroDissolve);
+      }
+    }, { passive: true });
+
+    updateHeroDissolve();
+  }
+
   // 2. MOBILE HAMBURGER MENU TOGGLE
   const navToggleBtn = document.getElementById("nav-toggle");
   const navLinksList = document.getElementById("nav-links");

@@ -314,10 +314,69 @@ img {
   border-bottom: 1px solid var(--border-glass);
 }
 
+/* Homepage & App Detail Hero Enterprise Tech Backdrop with Scroll & Bottom Dissolve */
+.hero.home-hero-visual,
+.project-hero.home-hero-visual {
+  overflow: hidden;
+  background-color: var(--bg-main);
+}
+
+.hero.home-hero-visual .container,
+.project-hero.home-hero-visual .container {
+  position: relative;
+  z-index: 2;
+}
+
+.home-hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url('../media/hero-tech-bg.jpg');
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  will-change: opacity, transform;
+  transform-origin: center top;
+}
+
+/* Left editorial readability scrim + subtle top fade under sticky white navbar */
+.home-hero-backdrop::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.12) 22%, rgba(255, 255, 255, 0) 45%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.58) 48%, rgba(255, 255, 255, 0.08) 100%);
+}
+
+/* Smooth bottom dissolve blending seamlessly into the pure Neve FSE site below */
+.home-hero-backdrop::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 56%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.65) 50%, #ffffff 94%);
+}
+
+.hero.home-hero-visual .exec-kpi-strip {
+  background: #cbd5e1;
+  border-color: #cbd5e1;
+  box-shadow: 0 14px 34px -14px rgba(15, 23, 42, 0.14);
+}
+
+.hero.home-hero-visual .exec-kpi-item {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
 .hero-split-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 56px;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 48px;
   align-items: center;
 }
 
@@ -399,8 +458,8 @@ img {
 /* 2x2 Architectural KPI Matrix (Right Side of Hero) */
 .exec-kpi-strip {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  background: var(--border-glass);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--border-subtle);
   gap: 1px;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
@@ -412,17 +471,20 @@ img {
 
 .exec-kpi-item {
   background: var(--bg-surface);
-  padding: 28px 22px;
+  padding: 26px 24px;
   text-align: left;
   border: none;
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
 .exec-kpi-item::before {
   content: '';
   position: absolute;
   top: 0;
-  left: 22px;
+  left: 24px;
   width: 24px;
   height: 3px;
   background: var(--accent-cyan);
@@ -435,11 +497,12 @@ img {
 .exec-kpi-val {
   display: block;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 1.55rem;
+  font-size: clamp(1.25rem, 1.8vw, 1.46rem);
   font-weight: 800;
   color: var(--text-main);
   line-height: 1.2;
   margin-bottom: 6px;
+  white-space: nowrap;
 }
 
 .exec-kpi-label {
@@ -495,7 +558,7 @@ img {
 }
 
 /* =========================================
-   CREDIBILITY & CORE AREAS (Neve FSE Alternating Tint Band)
+   CREDIBILITY & CORE AREAS (Asymmetric Index + Spec Footers)
    ========================================= */
 .credibility-section {
   padding: 88px 0;
@@ -504,10 +567,39 @@ img {
   border-bottom: 1px solid var(--border-glass);
 }
 
-/* Connected 4-Column Architectural Rule Table (No Floating Bento Cards) */
+/* Asymmetric 2-Col Editorial Capability Layout (Left Sticky Narrative + Right 2x2 Matrix) */
+.fse-capability-layout {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 52px;
+  align-items: start;
+  margin-bottom: 48px;
+}
+
+.fse-capability-intro {
+  position: sticky;
+  top: 102px;
+}
+
+.fse-capability-intro .section-title {
+  margin-bottom: 18px;
+}
+
+.fse-capability-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--border-glass);
+  gap: 1px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+/* Connected 4-Column Architectural Rule Table (No Stock Icons) */
 .innovation-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   background: var(--border-glass);
   gap: 1px;
   border: 1px solid var(--border-subtle);
@@ -518,7 +610,7 @@ img {
 
 .tech-item {
   background: #ffffff;
-  padding: 30px 24px;
+  padding: 28px 24px;
   text-align: left;
   transition: background-color var(--transition-fast);
   position: relative;
@@ -531,44 +623,30 @@ img {
 .tech-step-num {
   display: inline-block;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   font-weight: 600;
   color: var(--accent-cyan);
-  margin-bottom: 14px;
-}
-
-.tech-icon {
-  width: 24px;
-  height: 24px;
-  margin: 0 0 14px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: flex-start;
-  color: var(--accent-cyan);
-}
-
-.tech-icon svg {
-  width: 22px;
-  height: 22px;
-  stroke-width: 1.9;
+  letter-spacing: 0.06em;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent-cyan);
+  margin-bottom: 16px;
 }
 
 .tech-item-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   margin-bottom: 16px;
 }
 
-.tech-item-header .tech-icon,
 .tech-item-header .tech-step-num {
   margin-bottom: 0;
 }
 
 .tech-item h3 {
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   font-weight: 700;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   color: var(--text-main);
 }
 
@@ -631,9 +709,10 @@ img {
 .partner-badges-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 6px 14px;
   margin-top: 20px;
-  padding-top: 18px;
+  padding-top: 16px;
   border-top: 1px solid var(--border-glass);
 }
 
@@ -641,14 +720,20 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 5px 10px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-glass);
-  border-radius: 4px;
-  font-family: 'Inter', sans-serif;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-family: 'JetBrains Mono', monospace;
   font-weight: 600;
-  font-size: 0.8rem;
-  color: var(--text-main);
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.partner-institution-pill:not(:last-child)::after {
+  content: '/';
+  color: var(--border-subtle);
+  margin-left: 8px;
 }
 
 .partner-institution-pill span {
@@ -1469,38 +1554,37 @@ img {
 
 .project-cards-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: var(--border-glass);
+  gap: 1px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
   margin-top: 56px;
   margin-bottom: 64px;
 }
 
 .glass-card {
   background: #ffffff;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 30px 26px;
-  box-shadow: var(--shadow-card);
+  border: none;
+  border-radius: 0;
+  padding: 32px 28px;
+  box-shadow: none;
   display: flex;
   flex-direction: column;
 }
 
-.glass-card-icon {
-  width: 40px;
-  height: 40px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-glass);
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.brief-step-num {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
   color: var(--accent-cyan);
-  margin-bottom: 18px;
-}
-
-.glass-card-icon svg {
-  width: 20px;
-  height: 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent-cyan);
+  margin-bottom: 16px;
+  align-self: flex-start;
 }
 
 .glass-card h3 {
@@ -1631,12 +1715,17 @@ img {
 @media (max-width: 1024px) {
   .hero-split-grid,
   .fse-split-header,
+  .fse-capability-layout,
   .core-product-monolith,
   .credibility-grid,
   .fse-contact-split,
   .about-grid {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+
+  .fse-capability-intro {
+    position: static;
   }
 
   .fse-vision-row,
@@ -1711,6 +1800,7 @@ img {
   }
 
   .innovation-grid,
+  .fse-capability-grid,
   .exec-kpi-strip,
   .footer-grid {
     grid-template-columns: 1fr;

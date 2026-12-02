@@ -129,7 +129,8 @@
         <!-- =================================================================
              1. HERO SECTION (NEVE FSE ASYMMETRIC SPLIT EDITORIAL COVER)
              ================================================================= -->
-        <section class="hero" id="hero" aria-labelledby="hero-heading">
+        <section class="hero home-hero-visual" id="hero" aria-labelledby="hero-heading">
+            <div class="home-hero-backdrop" id="home-hero-backdrop" aria-hidden="true"></div>
             <div class="container">
                 <div class="hero-split-grid">
                     <div class="hero-content">
@@ -188,99 +189,50 @@
              ================================================================= -->
         <section class="credibility-section" id="credibility" aria-labelledby="credibility-heading">
             <div class="container">
-                <div class="fse-split-header">
-                    <div>
-                        <span class="section-tag" data-i18n="cred-tag">Technology Hub • Core Areas &amp;
-                            Governance</span>
+                <div class="fse-capability-layout">
+                    <div class="fse-capability-intro">
+                        <span class="section-tag" data-i18n="cred-tag">Technology Hub • Core Areas &amp; Governance</span>
                         <h2 id="credibility-heading" class="section-title" data-i18n="cred-title">
                             DNA Enterprise, Agilità da Venture Builder.
                         </h2>
-                    </div>
-                    <p class="section-desc" data-i18n="cred-desc">
-                        AverisTech non è una software house tradizionale: uniamo una profonda esperienza direzionale
-                        nella consulenza tecnologica internazionale a un approccio <em>lean</em> per concepire,
-                        costruire e scalare prodotti digitali proprietari.
-                    </p>
-                </div>
-
-                <!-- 4 Core Areas (Connected Architectural FSE Table) -->
-                <div class="innovation-grid" style="margin-bottom: 40px;" aria-label="Core Areas AverisTech">
-                    <article class="tech-item" id="core-area-1">
-                        <div class="tech-item-header">
-                            <span class="tech-step-num">01</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
-                                    <path
-                                        d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
-                                </svg>
-                            </span>
-                        </div>
-                        <h3 data-i18n="ca-1-title">Digital Venture Building &amp; Software Engineering</h3>
-                        <p data-i18n="ca-1-desc">Ideazione, progettazione architetturale e sviluppo end-to-end di
-                            prodotti
-                            digitali scalabili.</p>
-                    </article>
-
-                    <article class="tech-item" id="core-area-2">
-                        <div class="tech-item-header">
-                            <span class="tech-step-num">02</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
-                                    <rect x="9" y="9" width="6" height="6" />
-                                    <path d="M9 1v3" />
-                                    <path d="M15 1v3" />
-                                    <path d="M9 20v3" />
-                                    <path d="M15 20v3" />
-                                    <path d="M20 9h3" />
-                                    <path d="M20 14h3" />
-                                    <path d="M1 9h3" />
-                                    <path d="M1 14h3" />
-                                </svg>
-                            </span>
-                        </div>
-                        <h3 data-i18n="ca-2-title">AI Architecture &amp; Agentic Workflows</h3>
-                        <p data-i18n="ca-2-desc">Agenti AI autonomi, Vision AI e orchestrazione LLM con supervisione
-                            <em>Human-in-the-loop</em>.
+                        <p class="section-desc" data-i18n="cred-desc">
+                            AverisTech non è una software house tradizionale: uniamo una profonda esperienza direzionale
+                            nella consulenza tecnologica internazionale a un approccio <em>lean</em> per concepire,
+                            costruire e scalare prodotti digitali proprietari.
                         </p>
-                    </article>
+                    </div>
 
-                    <article class="tech-item" id="core-area-3">
-                        <div class="tech-item-header">
+                    <!-- 4 Core Areas (2x2 Architectural Capability Matrix) -->
+                    <div class="fse-capability-grid" aria-label="Core Areas AverisTech">
+                        <article class="tech-item" id="core-area-1">
+                            <span class="tech-step-num">01</span>
+                            <h3 data-i18n="ca-1-title">Digital Venture Building &amp; Software Engineering</h3>
+                            <p data-i18n="ca-1-desc">Ideazione, progettazione architetturale e sviluppo end-to-end di
+                                prodotti digitali scalabili.</p>
+                        </article>
+
+                        <article class="tech-item" id="core-area-2">
+                            <span class="tech-step-num">02</span>
+                            <h3 data-i18n="ca-2-title">AI Architecture &amp; Agentic Workflows</h3>
+                            <p data-i18n="ca-2-desc">Agenti AI autonomi, Vision AI e orchestrazione LLM con supervisione
+                                <em>Human-in-the-loop</em>.
+                            </p>
+                        </article>
+
+                        <article class="tech-item" id="core-area-3">
                             <span class="tech-step-num">03</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
-                                    <polyline points="2 17 12 22 22 17" />
-                                    <polyline points="2 12 12 17 22 12" />
-                                </svg>
-                            </span>
-                        </div>
-                        <h3 data-i18n="ca-3-title">SaaS Platforms &amp; Marketplace Ecosystems</h3>
-                        <p data-i18n="ca-3-desc">Piattaforme cloud multi-tenant B2B, B2B2C e applicazioni native per
-                            ecosistemi verticali.</p>
-                    </article>
+                            <h3 data-i18n="ca-3-title">SaaS Platforms &amp; Marketplace Ecosystems</h3>
+                            <p data-i18n="ca-3-desc">Piattaforme cloud multi-tenant B2B, B2B2C e applicazioni native per
+                                ecosistemi verticali.</p>
+                        </article>
 
-                    <article class="tech-item" id="core-area-4">
-                        <div class="tech-item-header">
+                        <article class="tech-item" id="core-area-4">
                             <span class="tech-step-num">04</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M3 3v18h18" />
-                                    <path d="m19 9-5 5-4-4-3 3" />
-                                </svg>
-                            </span>
-                        </div>
-                        <h3 data-i18n="ca-4-title">Data Analytics &amp; Market Intelligence</h3>
-                        <p data-i18n="ca-4-desc">Motori di pricing predittivo, monitoraggio scostamenti e decisioni
-                            guidate dai dati in tempo reale.</p>
-                    </article>
+                            <h3 data-i18n="ca-4-title">Data Analytics &amp; Market Intelligence</h3>
+                            <p data-i18n="ca-4-desc">Motori di pricing predittivo, monitoraggio scostamenti e decisioni
+                                guidate dai dati in tempo reale.</p>
+                        </article>
+                    </div>
                 </div>
 
                 <!-- 2 Blocchi di Credibilità (Esperienza 20+ Anni + Ricerca & R&D) -->
@@ -296,9 +248,9 @@
                             all'interno di soluzioni agili e verticali.
                         </p>
                         <div class="partner-badges-row">
-                            <div class="partner-institution-pill"><span>✓</span> 20+ Anni Enterprise IT</div>
-                            <div class="partner-institution-pill"><span>✓</span> Architetture Mission-Critical</div>
-                            <div class="partner-institution-pill"><span>✓</span> Zero-Trust &amp; Governance</div>
+                            <div class="partner-institution-pill">20+ Anni Enterprise IT</div>
+                            <div class="partner-institution-pill">Architetture Mission-Critical</div>
+                            <div class="partner-institution-pill">Zero-Trust &amp; Governance</div>
                         </div>
                     </article>
 
@@ -310,13 +262,12 @@
                         <p data-i18n="cred-c2-p1" style="margin-bottom: 0;">
                             Investiamo costantemente in attività di R&amp;D interna e collaboriamo con il mondo
                             universitario e della ricerca su temi avanzati quali Digital Twin, manutenzione predittiva
-                            e orchestrazione di Large Language Models, traducendo la ricerca scientifica in software
-                            stabili e conformi alle normative europee.
+                            e orchestrazione di Large Language Models.
                         </p>
                         <div class="partner-badges-row" aria-label="Pilastri di Ricerca e Sviluppo">
-                            <div class="partner-institution-pill"><span>✓</span> R&amp;D Applicata In-House</div>
-                            <div class="partner-institution-pill"><span>✓</span> Digital Twin &amp; Predictive AI</div>
-                            <div class="partner-institution-pill"><span>✓</span> Orchestrazione LLM</div>
+                            <div class="partner-institution-pill">R&amp;D Applicata In-House</div>
+                            <div class="partner-institution-pill">Digital Twin &amp; Predictive AI</div>
+                            <div class="partner-institution-pill">Orchestrazione LLM</div>
                         </div>
                     </article>
                 </div>
@@ -335,9 +286,9 @@
                     <div class="fse-vision-card">
                         <h3 data-i18n="about-mission-title">La Nostra Mission</h3>
                         <p data-i18n="about-mission-text">
-                            Sviluppare piattaforme SaaS e agenti di Intelligenza Artificiale che eliminano i colli di
-                            bottiglia operativi, proteggono i margini aziendali e generano impatto misurabile fin dai
-                            primi giorni di utilizzo.
+                            Progettare piattaforme SaaS e agenti di Intelligenza Artificiale per migliorare concretamente
+                            il lavoro quotidiano dei nostri clienti, eliminando i colli di bottiglia operativi,
+                            proteggendo i margini aziendali e generando un impatto misurabile fin dai primi giorni di utilizzo.
                         </p>
                     </div>
 
@@ -724,9 +675,9 @@
                             management approva le decisioni tramite gateway sicuri e asincroni.
                         </p>
                         <div class="partner-badges-row">
-                            <div class="partner-institution-pill"><span>✓</span> LLM Orchestration</div>
-                            <div class="partner-institution-pill"><span>✓</span> Human-in-the-Loop</div>
-                            <div class="partner-institution-pill"><span>✓</span> Async Decision Gateways</div>
+                            <div class="partner-institution-pill">LLM Orchestration</div>
+                            <div class="partner-institution-pill">Human-in-the-Loop</div>
+                            <div class="partner-institution-pill">Async Decision Gateways</div>
                         </div>
                     </article>
 
@@ -742,68 +693,31 @@
                             sicurezza e tempi di risposta sotto i 400ms.
                         </p>
                         <div class="partner-badges-row">
-                            <div class="partner-institution-pill"><span>✓</span> Stack-Agnostic Backends</div>
-                            <div class="partner-institution-pill"><span>✓</span> SQL, NoSQL &amp; Vector DB</div>
-                            <div class="partner-institution-pill"><span>✓</span> Latenza &lt; 400ms</div>
+                            <div class="partner-institution-pill">Stack-Agnostic Backends</div>
+                            <div class="partner-institution-pill">SQL, NoSQL &amp; Vector DB</div>
+                            <div class="partner-institution-pill">Latenza &lt; 400ms</div>
                         </div>
                     </article>
                 </div>
 
-                <!-- 4 Pilastri Tecnologici (Connected FSE Table) -->
+                <!-- 4 Pilastri Tecnologici (Technical Architecture Spec Ledger) -->
                 <div class="innovation-grid">
                     <article class="tech-item" id="tech-card-1">
-                        <div class="tech-item-header">
-                            <span class="tech-step-num">A1</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
-                                    <path d="m10 13-2 2 2 2" />
-                                    <path d="m14 17 2-2-2-2" />
-                                </svg>
-                            </span>
-                        </div>
+                        <span class="tech-step-num">ARCH.01</span>
                         <h3 data-i18n="tech-1-title">Architetture Cloud-Native &amp; Microservizi</h3>
                         <p data-i18n="tech-1-desc">Sistemi distribuiti multi-tenant orientati agli eventi, leggeri,
                             performanti e predisposti per il deployment self-hosted o cloud.</p>
                     </article>
 
                     <article class="tech-item" id="tech-card-2">
-                        <div class="tech-item-header">
-                            <span class="tech-step-num">A2</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
-                                    <rect x="9" y="9" width="6" height="6" />
-                                    <path d="M9 1v3" />
-                                    <path d="M15 1v3" />
-                                    <path d="M9 20v3" />
-                                    <path d="M15 20v3" />
-                                    <path d="M20 9h3" />
-                                    <path d="M20 14h3" />
-                                    <path d="M1 9h3" />
-                                    <path d="M1 14h3" />
-                                </svg>
-                            </span>
-                        </div>
+                        <span class="tech-step-num">ARCH.02</span>
                         <h3 data-i18n="tech-2-title">Agentic AI &amp; Data Analytics</h3>
                         <p data-i18n="tech-2-desc">Agenti autonomi e motori predittivi con validazione
                             Human-in-the-loop per decisioni operative sicure e tracciabili.</p>
                     </article>
 
                     <article class="tech-item" id="tech-card-3">
-                        <div class="tech-item-header">
-                            <span class="tech-step-num">A3</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
-                                    <polyline points="2 17 12 22 22 17" />
-                                    <polyline points="2 12 12 17 22 12" />
-                                </svg>
-                            </span>
-                        </div>
+                        <span class="tech-step-num">ARCH.03</span>
                         <h3 data-i18n="tech-3-title">Ingegneria Backend &amp; Data Layer Agnostica</h3>
                         <p data-i18n="tech-3-desc">Selezione mirata di runtime e motori dati (es. Python/FastAPI,
                             TypeScript, PostgreSQL, Redis o alternative cloud-native) per transazioni idempotenti e
@@ -811,17 +725,7 @@
                     </article>
 
                     <article class="tech-item" id="tech-card-4">
-                        <div class="tech-item-header">
-                            <span class="tech-step-num">A4</span>
-                            <span class="tech-icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
-                                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                                    <circle cx="12" cy="16" r="1" />
-                                </svg>
-                            </span>
-                        </div>
+                        <span class="tech-step-num">ARCH.04</span>
                         <h3 data-i18n="tech-4-title">Sicurezza Zero-Trust &amp; GDPR</h3>
                         <p data-i18n="tech-4-desc">Sovranità del dato su server UE, isolamento rigoroso dei tenant e
                             politica di Zero Data Retention sui modelli AI.</p>

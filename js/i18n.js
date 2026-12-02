@@ -49,11 +49,11 @@ const translations = {
     "cred-c1-p1": "Guidiamo trasformazioni digitali complesse con la stessa rigorosa metodologia applicata nei progetti multi-milionari per le principali utility ed enterprise europee. Portiamo standard architetturali di livello enterprise (scalabilità, sicurezza Zero-Trust, governance) all'interno di soluzioni agili e verticali.",
     "cred-c2-eyebrow": "Trasferimento Tecnologico & R&D",
     "cred-c2-title": "Innovazione Validata dalla Ricerca",
-    "cred-c2-p1": "Investiamo costantemente in attività di R&D interna e collaboriamo con il mondo universitario e della ricerca su temi avanzati quali Digital Twin, manutenzione predittiva e orchestrazione di Large Language Models, traducendo la ricerca scientifica in software stabili e conformi alle normative europee.",
+    "cred-c2-p1": "Investiamo costantemente in attività di R&D interna e collaboriamo con il mondo universitario e della ricerca su temi avanzati quali Digital Twin, manutenzione predittiva e orchestrazione di Large Language Models.",
     "about-vision-title": "La Nostra Vision",
     "about-vision-text": "Trasformare tecnologie complesse in soluzioni digitali intuitive e ad alto valore, capaci di abilitare sia le imprese che i consumatori finali attraverso ecosistemi interconnessi, sicuri e scalabili.",
     "about-mission-title": "La Nostra Mission",
-    "about-mission-text": "Sviluppare piattaforme SaaS e agenti di Intelligenza Artificiale che eliminano i colli di bottiglia operativi, proteggono i margini aziendali e generano impatto misurabile fin dai primi giorni di utilizzo.",
+    "about-mission-text": "Progettare piattaforme SaaS e agenti di Intelligenza Artificiale per migliorare concretamente il lavoro quotidiano dei nostri clienti, eliminando i colli di bottiglia operativi, proteggendo i margini aziendali e generando un impatto misurabile fin dai primi giorni di utilizzo.",
 
     // 3. Ecosistema: Flagship Product (inQuadra) + Portfolio
     "core-tag": "Ecosistema Prodotti • Flagship B2B & Venture Portfolio",
@@ -303,11 +303,11 @@ const translations = {
     "cred-c1-p1": "We lead complex digital transformations with the same rigorous methodology applied in multi-million euro projects for major European utilities and enterprises. We bring enterprise-grade architectural standards (scalability, Zero-Trust security, governance) into agile, vertical solutions.",
     "cred-c2-eyebrow": "Technology Transfer & R&D",
     "cred-c2-title": "Research-Validated Innovation",
-    "cred-c2-p1": "We continuously invest in internal R&D and collaborate with the university and research ecosystem on advanced topics such as Digital Twins, predictive maintenance, and Large Language Model orchestration, translating scientific research into stable, EU-compliant industrial software.",
+    "cred-c2-p1": "We continuously invest in internal R&D and collaborate with the university and research ecosystem on advanced topics such as Digital Twins, predictive maintenance, and Large Language Model orchestration.",
     "about-vision-title": "Our Vision",
     "about-vision-text": "Transforming complex technology into intuitive, high-value digital solutions that empower consumers and businesses alike through interconnected, secure, and scalable ecosystems.",
     "about-mission-title": "Our Mission",
-    "about-mission-text": "Building SaaS platforms and Artificial Intelligence agents that eliminate operational bottlenecks, safeguard corporate margins, and deliver measurable business impact from day one.",
+    "about-mission-text": "Designing SaaS platforms and Artificial Intelligence agents that meaningfully improve our clients' daily work—eliminating operational bottlenecks, safeguarding corporate margins, and delivering measurable impact from day one.",
 
     // 3. Ecosystem: Flagship Product (inQuadra) + Venture Portfolio
     "core-tag": "Product Ecosystem • Flagship B2B & Venture Portfolio",
