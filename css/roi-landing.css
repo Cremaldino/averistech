@@ -63,6 +63,8 @@
 /* Base Document Overrides */
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -75,7 +77,8 @@ body {
     radial-gradient(ellipse at 85% 35%, rgba(0, 212, 178, 0.04) 0%, transparent 40%),
     linear-gradient(180deg, #ffffff 0%, var(--iq-canvas) 500px) !important;
   background-attachment: scroll !important;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 /* Typography Specifics */
@@ -2775,8 +2778,19 @@ h1, h2, h3, h4, h5, h6,
 .calc-console-grid > *,
 .comparison-grid > *,
 .fse-split-header > *,
-.fse-form-split > * {
+.fse-form-split > *,
+.pillars-bento > *,
+.addons-grid > *,
+.form-row-2 > *,
+.hero-metrics-strip > *,
+.footer-grid > * {
   min-width: 0;
+}
+
+.pricing-matrix-wrapper {
+  max-width: 100%;
+  min-width: 0;
+  -webkit-overflow-scrolling: touch;
 }
 
 .iq-hero-title {
@@ -3126,23 +3140,219 @@ h1, h2, h3, h4, h5, h6,
   .fse-form-split,
   .comparison-grid,
   .addons-grid {
-    grid-template-columns: 1fr !important;
+    grid-template-columns: minmax(0, 1fr) !important;
     gap: 28px !important;
   }
 }
 
 @media (max-width: 991px) {
+  .navbar .nav-container {
+    height: 64px !important;
+    padding: 0 16px !important;
+  }
+
+  .nav-links {
+    top: 64px !important;
+    max-height: calc(100vh - 64px) !important;
+  }
+
   .hero-wrapper {
-    padding: 112px 0 64px !important;
+    padding: 98px 0 56px !important;
   }
 
   .hero-metrics-strip {
-    grid-template-columns: repeat(2, 1fr) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .hero-metric-item,
+  .hero-metric-item .metric-val,
+  .hero-metric-item .metric-label {
+    white-space: normal !important;
+  }
+}
+
+@media (max-width: 768px) {
+  #navbar-cta-btn,
+  .nav-cta-btn {
+    display: none !important;
+  }
+
+  #navbar-logo {
+    height: 32px !important;
+  }
+
+  .navbar-brand-name {
+    font-size: 1.15rem !important;
+  }
+
+  .comparison-section,
+  .pricing-section-clean,
+  .form-section-clean,
+  .calculator-section-clean,
+  .assessment-section,
+  .faq-section-clean {
+    padding: 56px 0 !important;
+  }
+
+  .comparison-card {
+    padding: 24px 18px !important;
+  }
+
+  .card-chaos .card-header-badge,
+  .card-autonomous .card-header-badge {
+    padding: 6px 12px !important;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .footer {
+    padding: 52px 0 28px !important;
+  }
+
+  .footer-bottom {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .footer-bottom > div {
+    flex-wrap: wrap !important;
+    gap: 10px 18px !important;
   }
 }
 
 @media (max-width: 576px) {
+  .container {
+    padding: 0 16px !important;
+  }
+
+  .hero-wrapper {
+    padding: 90px 0 48px !important;
+  }
+
+  .hero-actions-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .hero-actions-row .btn {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
   .hero-metrics-strip {
-    grid-template-columns: 1fr !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .hero-metric-item {
+    padding: 14px 12px !important;
+  }
+
+  .hero-metric-item::before {
+    left: 12px !important;
+  }
+
+  .hero-metric-item .metric-val {
+    font-size: 1.18rem !important;
+  }
+
+  .console-topbar,
+  .resolution-header,
+  .resolution-footer {
+    flex-wrap: wrap !important;
+    gap: 6px 10px !important;
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  .console-mode-pills {
+    padding: 10px 14px !important;
+  }
+
+  .console-body {
+    padding: 16px 14px !important;
+  }
+
+  .pipeline-step {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+    padding: 12px 14px !important;
+  }
+
+  .step-info {
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 10px !important;
+  }
+
+  .step-details {
+    min-width: 0 !important;
+  }
+
+  .step-status {
+    padding-left: 48px !important;
+  }
+
+  .calc-console-grid {
+    padding: 20px 14px !important;
+    gap: 22px !important;
+  }
+
+  .calc-results-card {
+    padding: 20px 14px !important;
+  }
+
+  .calc-label-row,
+  .calc-breakdown-item,
+  .addon-pricing-pill {
+    flex-wrap: wrap !important;
+    gap: 4px 10px !important;
+  }
+
+  .calc-hero-saving .saving-amount {
+    font-size: 2rem !important;
+  }
+
+  .addon-card {
+    padding: 22px 16px !important;
+  }
+
+  .lead-form-card {
+    padding: 22px 16px !important;
+  }
+
+  .faq-question {
+    padding: 16px !important;
+    gap: 10px !important;
+    font-size: 0.95rem !important;
+  }
+
+  .faq-answer {
+    padding: 0 16px 16px !important;
+  }
+
+  .pricing-matrix-table th,
+  .pricing-matrix-table td {
+    padding: 12px !important;
+  }
+
+  .pricing-matrix-table th.feature-col-header,
+  .pricing-matrix-table td.feature-name {
+    padding-left: 14px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  #navbar-logo {
+    height: 28px !important;
+  }
+
+  .navbar-brand-name {
+    font-size: 1.05rem !important;
+  }
+
+  .nav-toggle-btn {
+    width: 36px !important;
+    height: 36px !important;
   }
 }
