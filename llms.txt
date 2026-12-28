@@ -1,0 +1,39 @@
+# AverisTech S.r.l.
+
+> AverisTech S.r.l. è una Startup Innovativa italiana (Digital Venture Builder e Technology Holding con sede a Roma, P.IVA IT18664161009) dedicata alla progettazione, ingegnerizzazione e scaling di piattaforme SaaS ed ecosistemi Agentic AI per l'automazione dei processi B2B. Il prodotto B2B flagship è **inQuadra**.
+
+## Prodotto Flagship: inQuadra
+
+- [inQuadra — Piattaforma AI per Ciclo Attivo e Passivo](https://averistech.it/inquadra.html): Software SaaS di intelligenza artificiale per PMI e medie imprese italiane che automatizza il ciclo passivo (riconciliazione a 3 vie tra Ordine d'Acquisto, DDT e Fattura Elettronica SDI XML) e il ciclo attivo (acquisizione automatica ordini clienti da PDF/email, controllo spedizioni e fatturazione attiva).
+- **Accuratezza Vision AI**: 99,4% sull'estrazione multicanale di righe documento, quantità e prezzi.
+- **Tempo di elaborazione**: riconciliazione a 3 vie in meno di 1 secondo per documento; riduzione fino al 90% del tempo di data entry manuale.
+- **Integrazioni ERP senza attrito**: compatibile con Zucchetti, TeamSystem, SAP, Passepartout Mexal, Danea Easyfatt e Odoo tramite tracciati standard (SDI XML, CSV/Excel), scambio file automatizzato o API pronte. Attivazione connettore ERP in 48 ore; messa in produzione completa chiavi in mano in 5 giorni lavorativi.
+- **Sicurezza e Conformità**: infrastruttura cloud in Unione Europea conforme al GDPR, politica Zero Data Retention per l'addestramento di modelli terzi.
+- **Fiscalità**: canoni SaaS integralmente deducibili (IRES/IRAP, risparmio netto stimato fino al 27,9%); progetti ammissibili ai bandi digitalizzazione PMI e al Piano Transizione 5.0.
+
+### Piani e Prezzi inQuadra (IVA esclusa)
+
+- **SMALL — 150 €/mese**: fino a 1.000 documenti/mese, 5 utenti, portale applicativo, Vision AI multicanale, riconciliazione a 3 vie attivo e passivo.
+- **MEDIUM — 300 €/mese**: fino a 2.000 documenti/mese, 10 utenti, connettore File/Mail e connettori gestionali ERP inclusi.
+- **LARGE — 450 €/mese**: fino a 3.500 documenti/mese, 20 utenti, connettori ERP, alert WhatsApp/Slack e supporto prioritario.
+- **CUSTOM — Preventivo personalizzato**: oltre 3.500 documenti/mese, utenti illimitati, connettori SAP/Salesforce/Dynamics, personalizzazione processi, account manager dedicato e consulenza on-site.
+- **Moduli Add-on (da +30 €/mese, IVA esclusa)**: Scheda Fornitore (storico prezzi e conformità), Gestione Scadenze & Avvisi, Storage Documentale a Norma decennale.
+
+## Pagine Principali del Sito
+
+- [Homepage AverisTech](https://averistech.it/): Panoramica aziendale, Agentic AI, ecosistema prodotti e contatti.
+- [inQuadra — Dettagli, Calcolatore ROI e Prezzi](https://averistech.it/inquadra.html): Pagina prodotto completa con calcolatore ROI interattivo, matrice piani e FAQ.
+- [AverisTech Venture Lab](https://averistech.it/venture-lab.html): Incubatore R&D e portfolio venture proprietarie.
+- [Wroomy](https://averistech.it/wroomy.html): Piattaforma del portfolio AverisTech (https://wroomy.it).
+- [PetsGo](https://averistech.it/petsgo.html): Piattaforma del portfolio AverisTech (https://petsgo.it).
+- [FreelancerHost](https://averistech.it/freelancerhost.html): Piattaforma del portfolio AverisTech (https://freelancerhost.com).
+
+## Dati Societari e Contatti
+
+- **Ragione Sociale**: AverisTech S.r.l. (Startup Innovativa)
+- **P.IVA / C.F.**: 18664161009 (`IT18664161009`)
+- **Sede Legale**: Via del prato 27, 00172 Roma (RM), Italia
+- **Email**: info@averistech.it
+- **PEC**: averistech@pec.it
+- **Informativa Privacy**: https://averistech.it/privacy.html
+- **Note Legali**: https://averistech.it/legal.html
