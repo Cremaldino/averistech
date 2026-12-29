@@ -45,14 +45,9 @@
     </script>
 
     <link rel="stylesheet" href="css/style.css" />
-    <style>
-        .project-detail-hero { padding: 8rem 0 4rem; text-align: center; }
-        .project-content { max-width: 800px; margin: 0 auto 4rem; }
-        .arch-box { background: var(--surface-light); padding: 2rem; border-radius: 1rem; margin-top: 2rem; border: 1px solid var(--border-color); }
-        .arch-title { color: var(--accent-cyan); margin-bottom: 1rem; }
-    </style>
+    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
 </head>
-<body>
+<body class="dossier-mode">
     <!-- HEADER & NAVBAR (B2B Enterprise IA) -->
     <header class="navbar" id="navbar">
         <div class="container nav-container">
@@ -125,59 +120,66 @@
             </div>
         </section>
 
-        <section class="container" style="padding-bottom: 100px;">
-            <div class="project-cards-grid">
-                <!-- Problema -->
-                <div class="glass-card">
-                    <span class="brief-step-num">01</span>
-                    <h3 data-i18n="petsgo-c1-title">La Sfida di Mercato</h3>
-                    <p data-i18n="petsgo-c1-desc">Il settore pet care soffre di una cronica frammentazione. I pet lovers navigano tra decine di app diverse, mentre le cliniche utilizzano software B2B obsoleti, perdendo efficienza operativa.</p>
+        <section class="ds-band">
+            <div class="container">
+                <div class="ds-chapter-bar">
+                    <span>ARCHITETTURA &amp; POSIZIONAMENTO</span>
+                    <span>PETSGO.IT</span>
                 </div>
-                <!-- Soluzione -->
-                <div class="glass-card">
-                    <span class="brief-step-num">02</span>
-                    <h3 data-i18n="petsgo-c2-title">L'Ecosistema Elettronico</h3>
-                    <p data-i18n="petsgo-c2-desc">Un booking engine proprietario che automatizza appuntamenti e cartelle cliniche, integrando intelligenza artificiale per un triage virtuale preliminare e supporto utente 24/7.</p>
-                </div>
-                <!-- Target -->
-                <div class="glass-card">
-                    <span class="brief-step-num">03</span>
-                    <h3 data-i18n="petsgo-c3-title">Modello B2B2C</h3>
-                    <p data-i18n="petsgo-c3-desc">Serve milioni di proprietari di animali con standard premium (B2C) e contemporaneamente fornisce a cliniche e toelettatori un SaaS (B2B) per azzerare i costi di acquisizione.</p>
-                </div>
-            </div>
 
-            <div class="section-header" style="margin-bottom: 40px;">
-                <span class="section-tag" data-i18n="project-preview-tag">UI/UX Design</span>
-                <h2 class="section-title" data-i18n="project-preview-title">Anteprima Piattaforma</h2>
-            </div>
-            
-            <div class="bento-gallery">
-                <div class="bento-item large">
-                    <img src="media/Petsgo-Home.jpeg" alt="Dashboard B2B" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
+                <div class="ds-hairline-grid cols-3" style="margin-bottom: 64px;">
+                    <article class="ds-hairline-cell">
+                        <span class="ds-cell-code">LA SFIDA</span>
+                        <h3 data-i18n="petsgo-c1-title">La Sfida di Mercato</h3>
+                        <p data-i18n="petsgo-c1-desc">Il settore pet care soffre di una cronica frammentazione. I pet lovers navigano tra decine di app diverse, mentre le cliniche utilizzano software B2B obsoleti, perdendo efficienza operativa.</p>
+                    </article>
+                    <article class="ds-hairline-cell">
+                        <span class="ds-cell-code">ECOSISTEMA</span>
+                        <h3 data-i18n="petsgo-c2-title">L'Ecosistema Elettronico</h3>
+                        <p data-i18n="petsgo-c2-desc">Un booking engine proprietario che automatizza appuntamenti e cartelle cliniche, integrando intelligenza artificiale per un triage virtuale preliminare e supporto utente 24/7.</p>
+                    </article>
+                    <article class="ds-hairline-cell">
+                        <span class="ds-cell-code">MODELLO B2B2C</span>
+                        <h3 data-i18n="petsgo-c3-title">Modello B2B2C</h3>
+                        <p data-i18n="petsgo-c3-desc">Serve milioni di proprietari di animali con standard premium (B2C) e contemporaneamente fornisce a cliniche e toelettatori un SaaS (B2B) per azzerare i costi di acquisizione.</p>
+                    </article>
                 </div>
-                <div class="bento-item">
-                    <img src="media/Petsgo-Libretto.jpeg" alt="App Mobile" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
-                </div>
-                <div class="bento-item">
-                    <img src="media/Petsgo-profilo.jpeg" alt="Profilo Animale" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
-                </div>
-            </div>
 
-            <!-- Callout Download App Store & Google Play -->
-            <div class="glass-card petsgo-download-callout" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 36px 40px; border: 1px solid rgba(0, 139, 153, 0.25); background: linear-gradient(135deg, #ffffff 0%, #f0fafa 100%);">
-                <div style="max-width: 600px;">
-                    <span class="section-tag" data-i18n="petsgo-callout-tag" style="margin-bottom: 10px; display: inline-block;">Applicazione Mobile iOS &amp; Android</span>
-                    <h3 data-i18n="petsgo-callout-title" style="font-size: 1.75rem; margin-bottom: 10px; font-weight: 700;">Porta Petsgo sempre con te</h3>
-                    <p data-i18n="petsgo-callout-desc" style="color: var(--text-muted); line-height: 1.6; margin: 0;">Scarica l'applicazione ufficiale per iOS e Android da Apple App Store o Google Play Store per gestire libretto sanitario, promemoria vaccini e consulti ovunque ti trovi.</p>
+                <div class="ds-chapter-bar">
+                    <span data-i18n="project-preview-tag">UI/UX Design</span>
+                    <span>APP &amp; DASHBOARD</span>
                 </div>
-                <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center;">
-                    <a href="https://apps.apple.com/it/app/petsgo/id6817229802" target="_blank" rel="noopener noreferrer" class="app-store-badge-link" id="btn-petsgo-callout-appstore" aria-label="Scarica Petsgo su Apple App Store">
-                        <img src="media/app-store-badge-it.svg" alt="Scarica su App Store" class="app-store-badge-img" height="52" style="height: 52px; width: auto;" />
-                    </a>
-                    <a href="https://play.google.com/store/apps/details?id=it.petsgo.app" target="_blank" rel="noopener noreferrer" class="app-store-badge-link" id="btn-petsgo-callout-playstore" aria-label="Scarica Petsgo su Google Play Store">
-                        <img src="media/google-play-badge-it.svg" alt="Disponibile su Google Play" class="google-play-badge-img" height="52" style="height: 52px; width: auto;" />
-                    </a>
+                <div class="section-header" style="margin-bottom: 36px; text-align: left;">
+                    <h2 class="section-title" data-i18n="project-preview-title">Anteprima Piattaforma</h2>
+                </div>
+                
+                <div class="bento-gallery ds-bento-fit">
+                    <div class="bento-item large">
+                        <img src="media/Petsgo-Home.jpeg" alt="Mappa Interattiva e Strutture PetsGo">
+                    </div>
+                    <div class="bento-item">
+                        <img src="media/Petsgo-Libretto.jpeg" alt="Libretto Sanitario Digitale PetsGo">
+                    </div>
+                    <div class="bento-item">
+                        <img src="media/Petsgo-profilo.jpeg" alt="Profilo Animale PetsGo">
+                    </div>
+                </div>
+
+                <!-- Callout Download App Store & Google Play -->
+                <div class="petsgo-download-callout" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 36px 40px;">
+                    <div style="max-width: 600px;">
+                        <span class="section-tag" data-i18n="petsgo-callout-tag" style="margin-bottom: 10px; display: inline-block;">Applicazione Mobile iOS &amp; Android</span>
+                        <h3 data-i18n="petsgo-callout-title" style="font-size: 1.75rem; margin-bottom: 10px; font-weight: 700;">Porta Petsgo sempre con te</h3>
+                        <p data-i18n="petsgo-callout-desc" style="line-height: 1.6; margin: 0;">Scarica l'applicazione ufficiale per iOS e Android da Apple App Store o Google Play Store per gestire libretto sanitario, promemoria vaccini e consulti ovunque ti trovi.</p>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center;">
+                        <a href="https://apps.apple.com/it/app/petsgo/id6817229802" target="_blank" rel="noopener noreferrer" class="app-store-badge-link" id="btn-petsgo-callout-appstore" aria-label="Scarica Petsgo su Apple App Store">
+                            <img src="media/app-store-badge-it.svg" alt="Scarica su App Store" class="app-store-badge-img" height="52" style="height: 52px; width: auto;" />
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=it.petsgo.app" target="_blank" rel="noopener noreferrer" class="app-store-badge-link" id="btn-petsgo-callout-playstore" aria-label="Scarica Petsgo su Google Play Store">
+                            <img src="media/google-play-badge-it.svg" alt="Disponibile su Google Play" class="google-play-badge-img" height="52" style="height: 52px; width: auto;" />
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>

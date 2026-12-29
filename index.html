@@ -75,11 +75,10 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
 </head>
 
-<body>
-    <!-- Ambient Background Glow Blob -->
-    <div class="ambient-glow" aria-hidden="true"></div>
+<body class="dossier-mode">
 
     <!-- HEADER & NAVBAR -->
     <header class="navbar" id="navbar">
@@ -130,22 +129,22 @@
 
     <main>
         <!-- =================================================================
-             1. HERO SECTION (NEVE FSE ASYMMETRIC SPLIT EDITORIAL COVER)
+             01. HERO MANIFESTO (EDITORIAL DOSSIER COVER + HAIRLINE KPI LEDGER)
              ================================================================= -->
-        <section class="hero home-hero-visual" id="hero" aria-labelledby="hero-heading">
+        <section class="hero ds-hero home-hero-visual" id="hero" aria-labelledby="hero-heading">
             <div class="home-hero-backdrop" id="home-hero-backdrop" aria-hidden="true"></div>
             <div class="container">
-                <div class="hero-split-grid">
-                    <div class="hero-content">
-                        <p class="hero-kicker" id="hero-badge-pill">
-                            <span class="hero-badge-text" data-i18n="hero-badge">Agentic AI • Automazione Processi B2B •
-                                Digital Venture Builder</span>
-                        </p>
+                <div class="ds-chapter-bar">
+                    <span><span id="hero-badge-pill"><span class="hero-badge-text" data-i18n="hero-badge">Agentic AI • Automazione Processi B2B • Digital Venture Builder</span></span></span>
+                    <span>AVERISTECH S.R.L. • ROMA</span>
+                </div>
 
-                        <h1 class="hero-title" id="hero-heading" data-i18n="hero-title">
-                            Agentic AI e Automazione dei Processi B2B su Piattaforme SaaS Scalabili.
-                        </h1>
+                <div class="ds-hero-manifesto">
+                    <h1 class="hero-title" id="hero-heading" data-i18n="hero-title">
+                        Agentic AI e Automazione dei Processi B2B su Piattaforme SaaS Scalabili.
+                    </h1>
 
+                    <div class="ds-hero-aside">
                         <p class="hero-subtitle" id="hero-subtext" data-i18n="hero-subtitle">
                             Digital Venture Builder e Technology Holding: progettiamo, ingegnerizziamo e scaliamo
                             piattaforme SaaS ed ecosistemi AI-driven come inQuadra, trasformando tecnologie complesse in
@@ -162,89 +161,91 @@
                             </a>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Executive 2x2 KPI Matrix -->
-                    <div class="exec-kpi-strip" aria-label="Indicatori Chiave AverisTech">
-                        <div class="exec-kpi-item">
-                            <span class="exec-kpi-val" data-i18n="kpi-1-val">20+ Anni</span>
-                            <span class="exec-kpi-label" data-i18n="kpi-1-label">Eccellenza Direzionale IT</span>
-                        </div>
-                        <div class="exec-kpi-item">
-                            <span class="exec-kpi-val" data-i18n="kpi-2-val">4 Piattaforme</span>
-                            <span class="exec-kpi-label" data-i18n="kpi-2-label">Asset Digitali Proprietari</span>
-                        </div>
-                        <div class="exec-kpi-item">
-                            <span class="exec-kpi-val" data-i18n="kpi-3-val">Agentic AI</span>
-                            <span class="exec-kpi-label" data-i18n="kpi-3-label">Stack Cloud-Native &amp; LLM</span>
-                        </div>
-                        <div class="exec-kpi-item">
-                            <span class="exec-kpi-val" data-i18n="kpi-4-val">Zero-Trust</span>
-                            <span class="exec-kpi-label" data-i18n="kpi-4-label">Isolamento Multi-Tenant &amp;
-                                GDPR</span>
-                        </div>
+                <!-- Horizontal Hairline KPI Ledger -->
+                <div class="ds-kpi-ledger" aria-label="Indicatori Chiave AverisTech">
+                    <div class="ds-kpi-cell">
+                        <span class="exec-kpi-val" data-i18n="kpi-1-val">20+ Anni</span>
+                        <span class="exec-kpi-label" data-i18n="kpi-1-label">Eccellenza Direzionale IT</span>
+                    </div>
+                    <div class="ds-kpi-cell">
+                        <span class="exec-kpi-val" data-i18n="kpi-2-val">4 Piattaforme</span>
+                        <span class="exec-kpi-label" data-i18n="kpi-2-label">Asset Digitali Proprietari</span>
+                    </div>
+                    <div class="ds-kpi-cell">
+                        <span class="exec-kpi-val" data-i18n="kpi-3-val">Agentic AI</span>
+                        <span class="exec-kpi-label" data-i18n="kpi-3-label">Stack Cloud-Native &amp; LLM</span>
+                    </div>
+                    <div class="ds-kpi-cell">
+                        <span class="exec-kpi-val" data-i18n="kpi-4-val">Zero-Trust</span>
+                        <span class="exec-kpi-label" data-i18n="kpi-4-label">Isolamento Multi-Tenant &amp; GDPR</span>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- =================================================================
-             2. CHI SIAMO, CORE AREAS & TRACK RECORD (IDENTITÀ + CREDIBILITÀ)
+             02. IDENTITÀ, CORE AREAS & GOVERNANCE (1PX HAIRLINE MATRIX)
              ================================================================= -->
-        <section class="credibility-section" id="credibility" aria-labelledby="credibility-heading">
+        <section class="credibility-section ds-band ds-band-surface" id="credibility" aria-labelledby="credibility-heading">
             <div class="container">
-                <div class="fse-capability-layout">
-                    <div class="fse-capability-intro">
-                        <span class="section-tag" data-i18n="cred-tag">Technology Hub • Core Areas &amp; Governance</span>
+                <div class="ds-chapter-bar">
+                    <span><span data-i18n="cred-tag">Technology Hub • Core Areas &amp; Governance</span></span>
+                    <span>HOLDING PROFILE</span>
+                </div>
+
+                <div class="fse-split-header">
+                    <div>
                         <h2 id="credibility-heading" class="section-title" data-i18n="cred-title">
                             DNA Enterprise, Agilità da Venture Builder.
                         </h2>
-                        <p class="section-desc" data-i18n="cred-desc">
-                            AverisTech non è una software house tradizionale: uniamo una profonda esperienza direzionale
-                            nella consulenza tecnologica internazionale a un approccio <em>lean</em> per concepire,
-                            costruire e scalare prodotti digitali proprietari.
-                        </p>
                     </div>
-
-                    <!-- 4 Core Areas (2x2 Architectural Capability Matrix) -->
-                    <div class="fse-capability-grid" aria-label="Core Areas AverisTech">
-                        <article class="tech-item" id="core-area-1">
-                            <span class="tech-step-num">01</span>
-                            <h3 data-i18n="ca-1-title">Digital Venture Building &amp; Software Engineering</h3>
-                            <p data-i18n="ca-1-desc">Ideazione, progettazione architetturale e sviluppo end-to-end di
-                                prodotti digitali scalabili.</p>
-                        </article>
-
-                        <article class="tech-item" id="core-area-2">
-                            <span class="tech-step-num">02</span>
-                            <h3 data-i18n="ca-2-title">AI Architecture &amp; Agentic Workflows</h3>
-                            <p data-i18n="ca-2-desc">Agenti AI autonomi, Vision AI e orchestrazione LLM con supervisione
-                                <em>Human-in-the-loop</em>.
-                            </p>
-                        </article>
-
-                        <article class="tech-item" id="core-area-3">
-                            <span class="tech-step-num">03</span>
-                            <h3 data-i18n="ca-3-title">SaaS Platforms &amp; Marketplace Ecosystems</h3>
-                            <p data-i18n="ca-3-desc">Piattaforme cloud multi-tenant B2B, B2B2C e applicazioni native per
-                                ecosistemi verticali.</p>
-                        </article>
-
-                        <article class="tech-item" id="core-area-4">
-                            <span class="tech-step-num">04</span>
-                            <h3 data-i18n="ca-4-title">Data Analytics &amp; Market Intelligence</h3>
-                            <p data-i18n="ca-4-desc">Motori di pricing predittivo, monitoraggio scostamenti e decisioni
-                                guidate dai dati in tempo reale.</p>
-                        </article>
-                    </div>
+                    <p class="section-desc" data-i18n="cred-desc">
+                        AverisTech non è una software house tradizionale: uniamo una profonda esperienza direzionale
+                        nella consulenza tecnologica internazionale a un approccio <em>lean</em> per concepire,
+                        costruire e scalare prodotti digitali proprietari.
+                    </p>
                 </div>
 
-                <!-- 2 Blocchi di Credibilità (Esperienza 20+ Anni + Ricerca & R&D) -->
-                <div class="credibility-grid" style="margin-bottom: 40px;">
-                    <!-- Blocco 1: Esperienza e Delivery -->
-                    <article class="credibility-card" id="cred-card-track-record">
-                        <span class="credibility-eyebrow" data-i18n="cred-c1-eyebrow">Esperienza &amp; Delivery</span>
+                <!-- 4 Core Areas (4-Column 1px Architectural Ledger) -->
+                <div class="ds-hairline-grid cols-4" aria-label="Core Areas AverisTech" style="margin-bottom: 32px;">
+                    <article class="ds-hairline-cell" id="core-area-1">
+                        <span class="ds-cell-code">VENTURE BUILDING</span>
+                        <h3 data-i18n="ca-1-title">Digital Venture Building &amp; Software Engineering</h3>
+                        <p data-i18n="ca-1-desc">Ideazione, progettazione architetturale e sviluppo end-to-end di
+                            prodotti digitali scalabili.</p>
+                    </article>
+
+                    <article class="ds-hairline-cell" id="core-area-2">
+                        <span class="ds-cell-code">AGENTIC AI</span>
+                        <h3 data-i18n="ca-2-title">AI Architecture &amp; Agentic Workflows</h3>
+                        <p data-i18n="ca-2-desc">Agenti AI autonomi, Vision AI e orchestrazione LLM con supervisione
+                            <em>Human-in-the-loop</em>.
+                        </p>
+                    </article>
+
+                    <article class="ds-hairline-cell" id="core-area-3">
+                        <span class="ds-cell-code">PIATTAFORME SAAS</span>
+                        <h3 data-i18n="ca-3-title">SaaS Platforms &amp; Marketplace Ecosystems</h3>
+                        <p data-i18n="ca-3-desc">Piattaforme cloud multi-tenant B2B, B2B2C e applicazioni native per
+                            ecosistemi verticali.</p>
+                    </article>
+
+                    <article class="ds-hairline-cell" id="core-area-4">
+                        <span class="ds-cell-code">DATA INTELLIGENCE</span>
+                        <h3 data-i18n="ca-4-title">Data Analytics &amp; Market Intelligence</h3>
+                        <p data-i18n="ca-4-desc">Motori di pricing predittivo, monitoraggio scostamenti e decisioni
+                            guidate dai dati in tempo reale.</p>
+                    </article>
+                </div>
+
+                <!-- Unified Track Record + Vision & Mission 2x2 Architectural Grid -->
+                <div class="ds-hairline-grid cols-2">
+                    <article class="ds-hairline-cell" id="cred-card-track-record">
+                        <span class="ds-cell-code" data-i18n="cred-c1-eyebrow">Esperienza &amp; Delivery</span>
                         <h3 data-i18n="cred-c1-title">Oltre 20 anni di Eccellenza IT</h3>
-                        <p data-i18n="cred-c1-p1" style="margin-bottom: 0;">
+                        <p data-i18n="cred-c1-p1" style="margin-bottom: 18px;">
                             Guidiamo trasformazioni digitali complesse con la stessa rigorosa metodologia applicata nei
                             progetti multi-milionari per le principali utility ed enterprise europee. Portiamo standard
                             architetturali di livello enterprise (scalabilità, sicurezza Zero-Trust, governance)
@@ -257,12 +258,10 @@
                         </div>
                     </article>
 
-                    <!-- Blocco 2: Trasferimento Tecnologico e R&D -->
-                    <article class="credibility-card" id="cred-card-academic">
-                        <span class="credibility-eyebrow" data-i18n="cred-c2-eyebrow">Trasferimento Tecnologico &amp;
-                            R&amp;D</span>
+                    <article class="ds-hairline-cell" id="cred-card-academic">
+                        <span class="ds-cell-code" data-i18n="cred-c2-eyebrow">Trasferimento Tecnologico &amp; R&amp;D</span>
                         <h3 data-i18n="cred-c2-title">Innovazione Validata dalla Ricerca</h3>
-                        <p data-i18n="cred-c2-p1" style="margin-bottom: 0;">
+                        <p data-i18n="cred-c2-p1" style="margin-bottom: 18px;">
                             Investiamo costantemente in attività di R&amp;D interna e collaboriamo con il mondo
                             universitario e della ricerca su temi avanzati quali Digital Twin, manutenzione predittiva
                             e orchestrazione di Large Language Models.
@@ -273,11 +272,9 @@
                             <div class="partner-institution-pill">Orchestrazione LLM</div>
                         </div>
                     </article>
-                </div>
 
-                <!-- Corporate Vision, Mission & Brand Emblem 3-Column Row -->
-                <div class="fse-vision-row">
-                    <div class="fse-vision-card">
+                    <div class="ds-hairline-cell">
+                        <span class="ds-cell-code">VISION</span>
                         <h3 data-i18n="about-vision-title">La Nostra Vision</h3>
                         <p data-i18n="about-vision-text">
                             Trasformare tecnologie complesse in soluzioni digitali intuitive e ad alto valore, capaci di
@@ -286,7 +283,8 @@
                         </p>
                     </div>
 
-                    <div class="fse-vision-card">
+                    <div class="ds-hairline-cell">
+                        <span class="ds-cell-code">MISSION</span>
                         <h3 data-i18n="about-mission-title">La Nostra Mission</h3>
                         <p data-i18n="about-mission-text">
                             Progettare piattaforme SaaS e agenti di Intelligenza Artificiale per migliorare concretamente
@@ -294,26 +292,22 @@
                             proteggendo i margini aziendali e generando un impatto misurabile fin dai primi giorni di utilizzo.
                         </p>
                     </div>
-
-                    <div class="about-visual">
-                        <div class="about-card-glow" id="about-card-emblem">
-                            <img src="media/logo-stacked-transparent.png" alt="AverisTech Stacked Emblem" class="logo-stacked-img"
-                                id="about-logo-stacked" />
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
 
         <!-- =================================================================
-             3. IL NOSTRO ECOSISTEMA: FLAGSHIP B2B (INQUADRA) + PORTFOLIO VENTURE
+             03. FLAGSHIP B2B SPOTLIGHT — INQUADRA (FULL-BLEED DARK BAND)
              ================================================================= -->
-        <section class="core-product-section" id="inquadra" aria-labelledby="core-product-heading">
+        <section class="core-product-section ds-band ds-band-dark" id="inquadra" aria-labelledby="core-product-heading">
             <div class="container">
-                <div class="fse-split-header">
+                <div class="ds-chapter-bar">
+                    <span><span data-i18n="core-tag">Ecosistema Prodotti • Flagship B2B</span></span>
+                    <span>INQUADRA ENGINE // LIVE</span>
+                </div>
+
+                <div class="fse-split-header" style="border-bottom-color: rgba(255,255,255,0.12);">
                     <div>
-                        <span class="section-tag" data-i18n="core-tag">Ecosistema Prodotti • Flagship B2B &amp; Venture
-                            Portfolio</span>
                         <h2 id="core-product-heading" class="section-title" data-i18n="core-title">
                             Le Piattaforme AverisTech: Da inQuadra al Venture Lab.
                         </h2>
@@ -325,8 +319,8 @@
                     </p>
                 </div>
 
-                <!-- PARTE A: FLAGSHIP PRODUCT B2B (inQuadra) -->
-                <div class="core-product-monolith" style="margin-bottom: 64px;">
+                <!-- FLAGSHIP PRODUCT B2B (inQuadra) -->
+                <div class="core-product-monolith">
                     <!-- Left Column: CFO & COO Value Proposition -->
                     <div>
                         <div class="core-product-badge-row">
@@ -337,7 +331,7 @@
 
                         <h3 class="core-product-heading">
                             <span class="project-logo-badge"
-                                style="background: #ffffff; border: 1px solid rgba(0, 139, 153, 0.3);">
+                                style="background: #ffffff; border: 1px solid rgba(20, 214, 196, 0.35);">
                                 <img src="media/inquadra-logo-transparent.png" alt="inQuadra Logo"
                                     class="project-badge-img" />
                             </span>
@@ -352,7 +346,6 @@
                         </p>
 
                         <div class="core-pillars-list">
-                            <!-- Feature 1 -->
                             <div class="core-pillar-item">
                                 <span class="core-pillar-check" aria-hidden="true">✓</span>
                                 <div class="core-pillar-text">
@@ -363,7 +356,6 @@
                                 </div>
                             </div>
 
-                            <!-- Feature 2 -->
                             <div class="core-pillar-item">
                                 <span class="core-pillar-check" aria-hidden="true">✓</span>
                                 <div class="core-pillar-text">
@@ -374,7 +366,6 @@
                                 </div>
                             </div>
 
-                            <!-- Feature 3 -->
                             <div class="core-pillar-item">
                                 <span class="core-pillar-check" aria-hidden="true">✓</span>
                                 <div class="core-pillar-text">
@@ -385,9 +376,8 @@
                                 </div>
                             </div>
 
-                            <!-- Integrazione -->
                             <div class="core-pillar-item"
-                                style="border-left: 3px solid var(--accent-cyan); padding-left: 14px;">
+                                style="border-left: 3px solid var(--ds-accent-bright); padding-left: 14px;">
                                 <span class="core-pillar-check" aria-hidden="true">✓</span>
                                 <div class="core-pillar-text">
                                     <strong data-i18n="core-p4-title">Integrazione ERP Non Invasiva (API RESTful &amp;
@@ -485,174 +475,158 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <!-- PARTE B: LE ALTRE VENTURE PROPRIETARIE (VISIBILITÀ IMMEDIATA PER CHI ARRIVA DA LINKEDIN) -->
-                <div
-                    style="margin-bottom: 28px; display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
-                    <div>
-                        <span class="section-tag" data-i18n="vlab-sec-tag" style="margin-bottom: 6px;">Venture Lab &amp;
-                            R&amp;D Portfolio</span>
-                        <h3 style="font-size: clamp(1.5rem, 2.5vw, 2rem);" data-i18n="vlab-sec-title">
-                            Le Altre Piattaforme dell'Ecosistema
-                        </h3>
-                    </div>
-                    <a href="venture-lab.html" class="project-link-btn" data-i18n="cred-venture-btn">
-                        Esplora il Venture Lab completo →
-                    </a>
+        <!-- =================================================================
+             04. VENTURE LAB CATALOG (EXPANDABLE HORIZONTAL LEDGER)
+             ================================================================= -->
+        <section class="ds-band" id="venture-catalog" aria-labelledby="venture-catalog-heading">
+            <div class="container">
+                <div class="ds-chapter-bar">
+                    <span><span data-i18n="vlab-sec-tag">Venture Lab &amp; R&amp;D Portfolio</span></span>
+                    <a href="venture-lab.html" style="color: var(--ds-accent); font-weight: 600;" data-i18n="cred-venture-btn">Esplora il Venture Lab completo →</a>
                 </div>
 
-                <div class="venture-grid-3">
-                    <!-- Card 1: Wroomy -->
-                    <article class="project-card" id="home-card-wroomy">
-                        <div>
-                            <div class="project-header">
-                                <a href="https://wroomy.it" target="_blank" rel="noopener noreferrer"
-                                    class="project-domain">
-                                    wroomy.it ↗
-                                </a>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    <span data-i18n="vlab-status-poc">Piattaforma Attiva</span>
-                                </span>
-                            </div>
+                <div style="margin-bottom: 36px;">
+                    <h2 id="venture-catalog-heading" class="section-title" data-i18n="vlab-sec-title">
+                        Le Altre Piattaforme dell'Ecosistema
+                    </h2>
+                </div>
 
-                            <h3 class="project-title">
+                <div class="venture-ledger">
+                    <!-- Row 01: Wroomy -->
+                    <details class="venture-row" id="home-card-wroomy" open>
+                        <summary class="venture-row-summary">
+                            <div class="venture-row-brand">
                                 <span class="project-logo-badge">
                                     <img src="media/wroomy-logo.png" alt="Wroomy Logo" class="project-badge-img" />
                                 </span>
-                                <span data-i18n="wroomy-title">Wroomy</span>
-                            </h3>
-
-                            <p class="project-desc" data-i18n="vlab-wroomy-desc">
-                                Motore SaaS di Market Intelligence per il settore automotive. Sfrutta l'algoritmo
-                                proprietario <em>AutoScore™</em> per il pricing predittivo e la valutazione dei veicoli
-                                in tempo reale analizzando ampi set di dati di mercato.
-                            </p>
-
-                            <div class="project-tags" aria-label="Tecnologie Wroomy">
-                                <span class="tag">AutoScore™</span>
-                                <span class="tag">Market Intelligence</span>
-                                <span class="tag">Predictive Pricing</span>
+                                <div>
+                                    <h3 data-i18n="wroomy-title">Wroomy</h3>
+                                    <span class="venture-row-domain">wroomy.it</span>
+                                </div>
+                            </div>
+                            <span class="venture-row-tagline">Market Intelligence &amp; Pricing Predittivo Automotive</span>
+                            <span class="project-status">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span data-i18n="vlab-status-poc">Piattaforma Attiva</span>
+                            </span>
+                            <span class="venture-row-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="venture-row-body">
+                            <div>
+                                <p data-i18n="vlab-wroomy-desc">
+                                    Motore SaaS di Market Intelligence per il settore automotive. Sfrutta l'algoritmo
+                                    proprietario <em>AutoScore™</em> per il pricing predittivo e la valutazione dei veicoli
+                                    in tempo reale analizzando ampi set di dati di mercato.
+                                </p>
+                                <div class="project-tags" aria-label="Tecnologie Wroomy">
+                                    <span class="tag">AutoScore™</span>
+                                    <span class="tag">Market Intelligence</span>
+                                    <span class="tag">Predictive Pricing</span>
+                                </div>
+                            </div>
+                            <div class="venture-row-actions">
+                                <a href="wroomy.html" class="btn btn-primary" data-i18n="vlab-card-cta">Scheda Architetturale →</a>
+                                <a href="https://wroomy.it" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">wroomy.it ↗</a>
                             </div>
                         </div>
+                    </details>
 
-                        <div class="project-footer"
-                            style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
-                            <a href="wroomy.html" class="project-link-btn" data-i18n="vlab-card-cta">
-                                Scheda Architetturale →
-                            </a>
-                            <a href="https://wroomy.it" target="_blank" rel="noopener noreferrer"
-                                style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">
-                                Live ↗
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Card 2: PetsGo -->
-                    <article class="project-card" id="home-card-petsgo">
-                        <div>
-                            <div class="project-header">
-                                <a href="https://petsgo.it" target="_blank" rel="noopener noreferrer"
-                                    class="project-domain">
-                                    petsgo.it ↗
-                                </a>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    <span data-i18n="vlab-status-poc">Piattaforma Attiva</span>
-                                </span>
-                            </div>
-
-                            <h3 class="project-title">
+                    <!-- Row 02: PetsGo -->
+                    <details class="venture-row" id="home-card-petsgo">
+                        <summary class="venture-row-summary">
+                            <div class="venture-row-brand">
                                 <span class="project-logo-badge">
                                     <img src="media/logo_petsgo.png" alt="PetsGo Logo" class="project-badge-img" />
                                 </span>
-                                <span data-i18n="petsgo-title">PetsGo</span>
-                            </h3>
-
-                            <p class="project-desc" data-i18n="vlab-petsgo-desc">
-                                Ecosistema digitale integrato per il settore pet care e la telemedicina veterinaria.
-                                Un'infrastruttura ad alta scalabilità che connette app mobili native (iOS/Android) con
-                                dashboard cliniche B2B per libretti sanitari e prenotazioni.
-                            </p>
-
-                            <div class="project-tags" aria-label="Tecnologie PetsGo">
-                                <span class="tag">iOS &amp; Android</span>
-                                <span class="tag">Dashboard Cliniche B2B</span>
-                                <span class="tag">Pet-Tech Ecosystem</span>
+                                <div>
+                                    <h3 data-i18n="petsgo-title">PetsGo</h3>
+                                    <span class="venture-row-domain">petsgo.it</span>
+                                </div>
+                            </div>
+                            <span class="venture-row-tagline">Ecosistema Pet Care &amp; Telemedicina Veterinaria</span>
+                            <span class="project-status">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span data-i18n="vlab-status-poc">Piattaforma Attiva</span>
+                            </span>
+                            <span class="venture-row-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="venture-row-body">
+                            <div>
+                                <p data-i18n="vlab-petsgo-desc">
+                                    Ecosistema digitale integrato per il settore pet care e la telemedicina veterinaria.
+                                    Un'infrastruttura ad alta scalabilità che connette app mobili native (iOS/Android) con
+                                    dashboard cliniche B2B per libretti sanitari e prenotazioni.
+                                </p>
+                                <div class="project-tags" aria-label="Tecnologie PetsGo">
+                                    <span class="tag">iOS &amp; Android</span>
+                                    <span class="tag">Dashboard Cliniche B2B</span>
+                                    <span class="tag">Pet-Tech Ecosystem</span>
+                                </div>
+                            </div>
+                            <div class="venture-row-actions">
+                                <a href="petsgo.html" class="btn btn-primary" data-i18n="vlab-card-cta">Scheda Architetturale →</a>
+                                <a href="https://petsgo.it" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">petsgo.it ↗</a>
                             </div>
                         </div>
+                    </details>
 
-                        <div class="project-footer"
-                            style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
-                            <a href="petsgo.html" class="project-link-btn" data-i18n="vlab-card-cta">
-                                Scheda Architetturale →
-                            </a>
-                            <a href="https://petsgo.it" target="_blank" rel="noopener noreferrer"
-                                style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">
-                                Live ↗
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Card 3: FreelancerHost (Blog per Freelancer — In Stand-by) -->
-                    <article class="project-card" id="home-card-freelancerhost">
-                        <div>
-                            <div class="project-header">
-                                <a href="https://freelancerhost.com" target="_blank" rel="noopener noreferrer"
-                                    class="project-domain">
-                                    freelancerhost.com ↗
-                                </a>
-                                <span class="project-status status-standby">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    <span data-i18n="vlab-status-standby">In Stand-by</span>
-                                </span>
-                            </div>
-
-                            <h3 class="project-title">
+                    <!-- Row 03: FreelancerHost -->
+                    <details class="venture-row" id="home-card-freelancerhost">
+                        <summary class="venture-row-summary">
+                            <div class="venture-row-brand">
                                 <span class="project-logo-badge">
-                                    <img src="media/logo-freelancerhost.jpg" alt="FreelancerHost Logo"
-                                        class="project-badge-img" />
+                                    <img src="media/logo-freelancerhost.jpg" alt="FreelancerHost Logo" class="project-badge-img" />
                                 </span>
-                                <span data-i18n="freelancerhost-title">FreelancerHost</span>
-                            </h3>
-
-                            <p class="project-desc" data-i18n="vlab-flh-desc">
-                                Blog e hub editoriale dedicato a freelancer e professionisti digitali con guide pratiche
-                                su strumenti di lavoro, organizzazione e produttività autonoma. Attualmente in stand-by
-                                editoriale mentre il team concentra lo sviluppo sulle piattaforme core.
-                            </p>
-
-                            <div class="project-tags" aria-label="Caratteristiche FreelancerHost">
-                                <span class="tag">Blog per Freelancer</span>
-                                <span class="tag">Archivio Editoriale</span>
-                                <span class="tag">In Stand-by</span>
+                                <div>
+                                    <h3 data-i18n="freelancerhost-title">FreelancerHost</h3>
+                                    <span class="venture-row-domain">freelancerhost.com</span>
+                                </div>
+                            </div>
+                            <span class="venture-row-tagline">Hub Editoriale per Professionisti Digitali</span>
+                            <span class="project-status status-standby">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span data-i18n="vlab-status-standby">In Stand-by</span>
+                            </span>
+                            <span class="venture-row-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="venture-row-body">
+                            <div>
+                                <p data-i18n="vlab-flh-desc">
+                                    Blog e hub editoriale dedicato a freelancer e professionisti digitali con guide pratiche
+                                    su strumenti di lavoro, organizzazione e produttività autonoma. Attualmente in stand-by
+                                    editoriale mentre il team concentra lo sviluppo sulle piattaforme core.
+                                </p>
+                                <div class="project-tags" aria-label="Caratteristiche FreelancerHost">
+                                    <span class="tag">Blog per Freelancer</span>
+                                    <span class="tag">Archivio Editoriale</span>
+                                    <span class="tag">In Stand-by</span>
+                                </div>
+                            </div>
+                            <div class="venture-row-actions">
+                                <a href="freelancerhost.html" class="btn btn-primary" data-i18n="vlab-card-cta">Scheda Progetto →</a>
+                                <a href="https://freelancerhost.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">freelancerhost.com ↗</a>
                             </div>
                         </div>
-
-                        <div class="project-footer"
-                            style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
-                            <a href="freelancerhost.html" class="project-link-btn" data-i18n="vlab-card-cta">
-                                Scheda Progetto →
-                            </a>
-                            <a href="https://freelancerhost.com" target="_blank" rel="noopener noreferrer"
-                                style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">
-                                Live ↗
-                            </a>
-                        </div>
-                    </article>
+                    </details>
                 </div>
             </div>
         </section>
 
         <!-- =================================================================
-             4. STACK TECNOLOGICO & ARCHITETTURE (IL MOTORE DELLA HOLDING)
+             05. STACK TECNOLOGICO & ARCHITETTURE (FULL-BLEED DARK BAND)
              ================================================================= -->
-        <section class="innovation" id="agentic-ai" aria-labelledby="innov-heading">
+        <section class="innovation ds-band ds-band-dark" id="agentic-ai" aria-labelledby="innov-heading">
             <div class="container">
-                <div class="fse-split-header">
+                <div class="ds-chapter-bar">
+                    <span><span data-i18n="innov-tag">Tech Stack • Architetture Cloud-Native &amp; Agentiche</span></span>
+                    <span>ARCHITECTURE LEDGER</span>
+                </div>
+
+                <div class="fse-split-header" style="border-bottom-color: rgba(255,255,255,0.12);">
                     <div>
-                        <span class="section-tag" data-i18n="innov-tag">Tech Stack • Architetture Cloud-Native &amp;
-                            Agentiche</span>
                         <h2 id="innov-heading" class="section-title" data-i18n="innov-title">
                             Architetture Cloud &amp; Sistemi Agentici.
                         </h2>
@@ -664,12 +638,10 @@
                     </p>
                 </div>
 
-                <!-- 2 Approfondimenti Architetturali -->
-                <div class="credibility-grid" style="margin-bottom: 40px;">
-                    <!-- Punto 1: Agentic AI & Automazione -->
-                    <article class="credibility-card" id="arch-card-agentic">
-                        <span class="credibility-eyebrow" data-i18n="arch-p1-eyebrow">01 • Agentic AI &amp;
-                            Automazione</span>
+                <!-- 2 Deep-Dive Blocks in Dark 1px Hairline Grid -->
+                <div class="ds-hairline-grid cols-2" style="margin-bottom: 32px;">
+                    <article class="ds-hairline-cell" id="arch-card-agentic">
+                        <span class="ds-cell-code" data-i18n="arch-p1-eyebrow">Agentic AI &amp; Automazione</span>
                         <h3 data-i18n="arch-p1-title">Agenti Digitali Autonomi &amp; Logiche Human-in-the-Loop</h3>
                         <p data-i18n="arch-p1-desc" style="margin-bottom: 20px;">
                             Sviluppo di agenti digitali autonomi integrati con LLM (Large Language Models).
@@ -684,10 +656,8 @@
                         </div>
                     </article>
 
-                    <!-- Punto 2: Cloud Infrastructure & Backend -->
-                    <article class="credibility-card" id="arch-card-cloud">
-                        <span class="credibility-eyebrow" data-i18n="arch-p2-eyebrow">02 • Cloud Infrastructure &amp;
-                            Backend</span>
+                    <article class="ds-hairline-cell" id="arch-card-cloud">
+                        <span class="ds-cell-code" data-i18n="arch-p2-eyebrow">Cloud Infrastructure &amp; Backend</span>
                         <h3 data-i18n="arch-p2-title">Microservizi ad Alte Prestazioni &amp; Risposta &lt; 400ms</h3>
                         <p data-i18n="arch-p2-desc" style="margin-bottom: 20px;">
                             Approccio technology-agnostic: scegliamo lo stack più adatto al caso d'uso (ad es. backend
@@ -703,32 +673,32 @@
                     </article>
                 </div>
 
-                <!-- 4 Pilastri Tecnologici (Technical Architecture Spec Ledger) -->
-                <div class="innovation-grid">
-                    <article class="tech-item" id="tech-card-1">
-                        <span class="tech-step-num">ARCH.01</span>
+                <!-- 4 Technical Spec Pillars in Dark 1px Hairline Grid -->
+                <div class="ds-hairline-grid cols-4">
+                    <article class="ds-hairline-cell" id="tech-card-1">
+                        <span class="ds-cell-code">CLOUD-NATIVE</span>
                         <h3 data-i18n="tech-1-title">Architetture Cloud-Native &amp; Microservizi</h3>
                         <p data-i18n="tech-1-desc">Sistemi distribuiti multi-tenant orientati agli eventi, leggeri,
                             performanti e predisposti per il deployment self-hosted o cloud.</p>
                     </article>
 
-                    <article class="tech-item" id="tech-card-2">
-                        <span class="tech-step-num">ARCH.02</span>
+                    <article class="ds-hairline-cell" id="tech-card-2">
+                        <span class="ds-cell-code">AGENTIC AI</span>
                         <h3 data-i18n="tech-2-title">Agentic AI &amp; Data Analytics</h3>
                         <p data-i18n="tech-2-desc">Agenti autonomi e motori predittivi con validazione
                             Human-in-the-loop per decisioni operative sicure e tracciabili.</p>
                     </article>
 
-                    <article class="tech-item" id="tech-card-3">
-                        <span class="tech-step-num">ARCH.03</span>
+                    <article class="ds-hairline-cell" id="tech-card-3">
+                        <span class="ds-cell-code">DATA &amp; BACKEND</span>
                         <h3 data-i18n="tech-3-title">Ingegneria Backend &amp; Data Layer Agnostica</h3>
                         <p data-i18n="tech-3-desc">Selezione mirata di runtime e motori dati (es. Python/FastAPI,
                             TypeScript, PostgreSQL, Redis o alternative cloud-native) per transazioni idempotenti e
                             latenze sotto i 400ms.</p>
                     </article>
 
-                    <article class="tech-item" id="tech-card-4">
-                        <span class="tech-step-num">ARCH.04</span>
+                    <article class="ds-hairline-cell" id="tech-card-4">
+                        <span class="ds-cell-code">ZERO-TRUST</span>
                         <h3 data-i18n="tech-4-title">Sicurezza Zero-Trust &amp; GDPR</h3>
                         <p data-i18n="tech-4-desc">Sovranità del dato su server UE, isolamento rigoroso dei tenant e
                             politica di Zero Data Retention sui modelli AI.</p>
@@ -738,13 +708,16 @@
         </section>
 
         <!-- =================================================================
-             5. CONTACT SECTION (PARLA CON NOI — ASYMMETRIC EDITORIAL SPLIT)
+             06. CONTATTI & PARTNERSHIP (EDITORIAL SPLIT)
              ================================================================= -->
-        <section class="contact" id="contact" aria-labelledby="contact-heading">
+        <section class="contact ds-band ds-band-surface" id="contact" aria-labelledby="contact-heading">
             <div class="container">
+                <div class="ds-chapter-bar">
+                    <span><span data-i18n="contact-tag">Consulenza, Partnership &amp; Soluzioni</span></span>
+                    <span>DIRECT LINE</span>
+                </div>
                 <div class="fse-contact-split">
                     <div>
-                        <span class="section-tag" data-i18n="contact-tag">Consulenza, Partnership &amp; Soluzioni</span>
                         <h2 id="contact-heading" class="section-title" data-i18n="contact-title"
                             style="margin-bottom: 18px;">
                             Parla con Noi
@@ -832,7 +805,7 @@
 
                 <!-- Quick Links -->
                 <div id="footer-col-links">
-                    <h2 class="footer-heading" data-i18n="footer-heading-links">Architettura &amp; Piattaforme</h2>
+                    <p class="footer-heading" data-i18n="footer-heading-links">Architettura &amp; Piattaforme</p>
                     <ul class="footer-links">
                         <li><a href="#hero" data-i18n="nav-home">Home</a></li>
                         <li><a href="#credibility" data-i18n="nav-company">Azienda &amp; Partner</a></li>
@@ -846,7 +819,7 @@
 
                 <!-- Legal Disclosures (Startup Innovativa) -->
                 <div id="footer-col-legal">
-                    <h2 class="footer-heading" data-i18n="footer-heading-legal">Pubblicità Legale (Startup)</h2>
+                    <p class="footer-heading" data-i18n="footer-heading-legal">Pubblicità Legale (Startup)</p>
                     <div class="legal-box" id="legal-placeholders-box">
                         <p>
                             <span class="legal-highlight" data-i18n="footer-company-label">Ragione Sociale: </span>

@@ -252,7 +252,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
         rel="stylesheet">
 
     <!-- Favicon -->
@@ -260,10 +260,11 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/roi-landing.css?v=2.4" />
+    <link rel="stylesheet" href="css/roi-landing.css?v=2.5" />
+    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
 </head>
 
-<body>
+<body class="dossier-mode">
     <!-- HEADER & NAVBAR -->
     <header class="navbar" id="navbar">
         <div class="container nav-container">
@@ -468,9 +469,12 @@
         <!-- SECTION 2: IL DIVARIO OPERATIVO (BEFORE VS WITH INQUADRA) -->
         <section class="comparison-section" id="divario">
             <div class="container">
+                <div class="ds-chapter-bar">
+                    <span>Controllo Totale Acquisti &amp; Vendite</span>
+                    <span>PROCESS COMPARISON</span>
+                </div>
                 <div class="fse-split-header">
                     <div>
-                        <span class="section-tag-clean">Controllo Totale Acquisti &amp; Vendite</span>
                         <h2 class="section-title-clean">Il Tuo Business Sotto Controllo</h2>
                     </div>
                     <p class="section-desc-clean">
@@ -479,7 +483,14 @@
                     </p>
                 </div>
 
-                <div class="comparison-grid">
+                <!-- Interactive Mode Switcher -->
+                <div class="ds-mode-switcher" role="tablist" aria-label="Modalità di visualizzazione confronto">
+                    <button type="button" class="ds-mode-btn active" role="tab" aria-selected="true" data-compare-view="split">Confronto Affiancato</button>
+                    <button type="button" class="ds-mode-btn" role="tab" aria-selected="false" data-compare-view="before">Solo Prima (Manuale)</button>
+                    <button type="button" class="ds-mode-btn" role="tab" aria-selected="false" data-compare-view="after">Solo Con inQuadra</button>
+                </div>
+
+                <div class="comparison-grid ds-compare-ledger" id="ds-compare-ledger" data-view="split">
                     <!-- Column 1: Senza inQuadra -->
                     <div class="comparison-card card-chaos">
                         <div class="card-header-badge">
@@ -558,9 +569,12 @@
         <!-- SECTION 4: SIMULATORE FINANZIARIO & ROI CONSOLE -->
         <section class="calculator-section-clean" id="calculator">
             <div class="container">
+                <div class="ds-chapter-bar">
+                    <span>Simulatore Finanziario Interattivo</span>
+                    <span>ROI ENGINE</span>
+                </div>
                 <div class="fse-split-header">
                     <div>
-                        <span class="section-tag-clean">Simulatore Finanziario Interattivo</span>
                         <h2 class="section-title-clean">Calcola in Tempo Reale il tuo Risparmio e ROI</h2>
                     </div>
                     <p class="section-desc-clean">
@@ -662,7 +676,7 @@
                                     <div class="calc-block-header">
                                         <span class="calc-block-tag">
                                             <span class="block-indicator"></span>
-                                            Costi Attuale
+                                            Costo Attuale
                                         </span>
                                     </div>
                                     <div class="calc-breakdown-item">
@@ -716,9 +730,12 @@
         <!-- SECTION 5: PIANI & LICENZE (TRANSPARENT PRICING GRID) -->
         <section class="pricing-section-clean" id="prezzi">
             <div class="container">
+                <div class="ds-chapter-bar">
+                    <span>Piani e Licenze SaaS</span>
+                    <span>PRICING MATRIX</span>
+                </div>
                 <div class="fse-split-header">
                     <div>
-                        <span class="section-tag-clean">Piani e Licenze</span>
                         <h2 class="section-title-clean">Tariffe Chiare che Scalano con i Tuoi Volumi</h2>
                     </div>
                     <div>
@@ -933,9 +950,12 @@
         <!-- SECTION 6: SETUP & CONFIGURAZIONE ASSISTITA -->
         <section class="assessment-section" id="assessment">
             <div class="container">
+                <div class="ds-chapter-bar" style="border-bottom-color: rgba(255,255,255,0.12); color: #94a3b8;">
+                    <span>Setup &amp; Configurazione Assistita</span>
+                    <span>5 DAYS GO-LIVE</span>
+                </div>
                 <div class="fse-split-header" style="margin-bottom: 0; border-bottom: none; padding-bottom: 0;">
                     <div>
-                        <span class="section-tag-clean">Setup &amp; Configurazione Assistita</span>
                         <h2 class="section-title-clean">Ti Aiutiamo Noi a Configurare il Tuo Ambiente</h2>
                     </div>
                     <p class="section-desc-clean">
@@ -951,9 +971,12 @@
         <!-- SECTION 7: RICHIEDI INFORMAZIONI FORM -->
         <section class="form-section-clean" id="form-section">
             <div class="container">
+                <div class="ds-chapter-bar">
+                    <span>Richiedi Informazioni</span>
+                    <span>DIRECT CONTACT</span>
+                </div>
                 <div class="fse-form-split">
                     <div class="fse-form-intro">
-                        <span class="section-tag-clean">Inizia Subito</span>
                         <h2 class="section-title-clean">Richiedi Informazioni</h2>
                         <p class="section-desc-clean">
                             Compila il modulo per ricevere maggiori informazioni sulla piattaforma e parlare con i
@@ -1039,9 +1062,12 @@
         <!-- SECTION 8: DOMANDE FREQUENTI (FAQ & CHIARIMENTI) -->
         <section class="faq-section-clean" id="faq" aria-label="Domande Frequenti su inQuadra">
             <div class="container faq-container">
+                <div class="ds-chapter-bar">
+                    <span>FAQ &amp; Approfondimenti</span>
+                    <span>KNOWLEDGE BASE</span>
+                </div>
                 <div class="fse-split-header">
                     <div>
-                        <span class="section-tag-clean">FAQ &amp; Approfondimenti</span>
                         <h2 class="section-title-clean">Domande Frequenti su inQuadra</h2>
                     </div>
                     <p class="section-desc-clean">

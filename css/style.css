@@ -1,6 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
 
 :root {
+  /* Typography Tokens */
+  --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
   /* WordPress Neve FSE Light Canvas + AverisTech Brand Palette */
   --bg-main: #ffffff;
   --bg-surface: #f6f7f9;
@@ -57,7 +61,7 @@ html {
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-body);
   background-color: var(--bg-main);
   color: var(--text-main);
   line-height: 1.65;
@@ -70,7 +74,7 @@ body {
 
 /* TYPOGRAPHY (Editorial Neve FSE Hierarchy) */
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-display);
   font-weight: 700;
   line-height: 1.18;
   color: var(--text-main);
@@ -210,7 +214,7 @@ img {
   background: transparent;
   border: none;
   color: var(--text-muted);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 600;
   padding: 5px 9px;
@@ -263,7 +267,7 @@ img {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.94rem;
   padding: 12px 22px;
@@ -417,7 +421,7 @@ img {
 
 .hero-kicker {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.76rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -430,7 +434,7 @@ img {
 
 .hero-badge {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.76rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -525,7 +529,7 @@ img {
 
 .exec-kpi-val {
   display: block;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   font-size: clamp(1.25rem, 1.8vw, 1.46rem);
   font-weight: 800;
   color: var(--text-main);
@@ -563,7 +567,7 @@ img {
 
 .section-tag {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -651,7 +655,7 @@ img {
 
 .tech-step-num {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 600;
   color: var(--accent-cyan);
@@ -713,7 +717,7 @@ img {
 
 .credibility-eyebrow {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -753,7 +757,7 @@ img {
   background: transparent;
   border: none;
   border-radius: 0;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-weight: 600;
   font-size: 0.75rem;
   color: var(--text-dim);
@@ -857,7 +861,7 @@ img {
 }
 
 .core-product-pill {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -928,7 +932,7 @@ img {
 
 .core-pillar-text strong {
   display: block;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   font-size: 0.98rem;
   color: var(--text-main);
   margin-bottom: 3px;
@@ -966,7 +970,7 @@ img {
 }
 
 .core-arch-title {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -975,7 +979,7 @@ img {
 }
 
 .core-arch-status {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 600;
   color: #34d399;
@@ -1005,7 +1009,7 @@ img {
 }
 
 .core-arch-node-icon {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   width: 30px;
   height: 30px;
   border-radius: 4px;
@@ -1031,7 +1035,7 @@ img {
 }
 
 .core-arch-node-badge {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 600;
   color: #5eead4;
@@ -1047,7 +1051,7 @@ img {
 
 .core-arch-erp-label {
   display: block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -1113,7 +1117,7 @@ img {
 }
 
 .project-domain {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-weight: 600;
   font-size: 0.8rem;
   color: var(--accent-cyan);
@@ -1127,7 +1131,7 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.72rem;
   color: #047857;
   background: #ecfdf5;
@@ -1217,7 +1221,7 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.9rem;
   color: var(--accent-cyan);
@@ -1303,7 +1307,7 @@ img {
 }
 
 .contact-item-text h3 {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.74rem;
   color: var(--text-dim);
   margin-bottom: 4px;
@@ -1606,7 +1610,7 @@ img {
 
 .brief-step-num {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.76rem;
   font-weight: 600;
   color: var(--accent-cyan);

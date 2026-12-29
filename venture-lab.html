@@ -24,11 +24,10 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
 </head>
 
-<body>
-    <!-- Ambient Background Glow Blob -->
-    <div class="ambient-glow" aria-hidden="true"></div>
+<body class="dossier-mode">
 
     <!-- HEADER & NAVBAR (B2B Enterprise IA) -->
     <header class="navbar" id="navbar">
@@ -325,10 +324,15 @@
                 </div>
 
                 <!-- COME OPERA IL VENTURE LAB (3 PILASTRI METODOLOGICI) -->
-                <div style="margin-top: 90px;">
-                    <div class="section-header" style="margin-bottom: 48px;">
-                        <span class="section-tag" data-i18n="vlab-method-tag">Metodo &amp; Sinergia Industriale</span>
-                        <h2 class="section-title" data-i18n="vlab-method-title">Perché un Venture Lab Interno</h2>
+                <div style="margin-top: 84px;">
+                    <div class="ds-chapter-bar">
+                        <span data-i18n="vlab-method-tag">Metodo &amp; Sinergia Industriale</span>
+                        <span>VENTURE LAB METHOD</span>
+                    </div>
+                    <div class="fse-split-header">
+                        <div>
+                            <h2 class="section-title" data-i18n="vlab-method-title">Perché un Venture Lab Interno</h2>
+                        </div>
                         <p class="section-desc" data-i18n="vlab-method-desc">
                             Ogni progetto del Venture Lab nasce con un doppio obiettivo: creare valore nel proprio
                             mercato verticale e collaudare sul campo tecnologie che rendono più solide le nostre
@@ -336,10 +340,10 @@
                         </p>
                     </div>
 
-                    <div class="values-grid">
-                        <article class="value-card">
-                            <span class="brief-step-num">01</span>
-                            <h3 data-i18n="vlab-m1-title">1. Validazione su Carichi Reali</h3>
+                    <div class="ds-hairline-grid cols-3">
+                        <article class="ds-hairline-cell">
+                            <span class="ds-cell-code">VALIDAZIONE</span>
+                            <h3 data-i18n="vlab-m1-title">Validazione su Carichi Reali</h3>
                             <p data-i18n="vlab-m1-desc">
                                 Non ci limitiamo a prototipi teorici: portiamo le nostre piattaforme in produzione con
                                 utenti attivi, app sugli store ufficiali e flussi di dati continui per testare tenuta,
@@ -347,9 +351,9 @@
                             </p>
                         </article>
 
-                        <article class="value-card">
-                            <span class="brief-step-num">02</span>
-                            <h3 data-i18n="vlab-m2-title">2. Componenti &amp; IP Condivisa</h3>
+                        <article class="ds-hairline-cell">
+                            <span class="ds-cell-code">IP CONDIVISA</span>
+                            <h3 data-i18n="vlab-m2-title">Componenti &amp; IP Condivisa</h3>
                             <p data-i18n="vlab-m2-desc">
                                 Le pipeline di raccolta dati, i motori di Machine Learning e i moduli di autenticazione
                                 multi-tenant sviluppati nel Lab costituiscono una base tecnologica proprietaria già
@@ -357,9 +361,9 @@
                             </p>
                         </article>
 
-                        <article class="value-card">
-                            <span class="brief-step-num">03</span>
-                            <h3 data-i18n="vlab-m3-title">3. Ingegneria Full-Stack In-House</h3>
+                        <article class="ds-hairline-cell">
+                            <span class="ds-cell-code">FULL-STACK IN-HOUSE</span>
+                            <h3 data-i18n="vlab-m3-title">Ingegneria Full-Stack In-House</h3>
                             <p data-i18n="vlab-m3-desc">
                                 Dal design delle interfacce e sviluppo nativo iOS/Android fino al deployment Cloud e
                                 all'addestramento dei modelli predittivi, ogni singolo componente è progettato e
@@ -415,7 +419,7 @@
 
                 <!-- Quick Links -->
                 <div id="footer-col-links">
-                    <h2 class="footer-heading" data-i18n="footer-heading-links">Architettura &amp; Piattaforme</h2>
+                    <p class="footer-heading" data-i18n="footer-heading-links">Architettura &amp; Piattaforme</p>
                     <ul class="footer-links">
                         <li><a href="index.html#hero" data-i18n="nav-home">Home</a></li>
                         <li><a href="inquadra.html" style="color: var(--accent-cyan); font-weight: 600;">inQuadra (Core
@@ -429,7 +433,7 @@
 
                 <!-- Legal Disclosures (Startup Innovativa) -->
                 <div id="footer-col-legal">
-                    <h2 class="footer-heading" data-i18n="footer-heading-legal">Pubblicità Legale (Startup)</h2>
+                    <p class="footer-heading" data-i18n="footer-heading-legal">Pubblicità Legale (Startup)</p>
                     <div class="legal-box" id="legal-placeholders-box">
                         <p>
                             <span class="legal-highlight" data-i18n="footer-company-label">Ragione Sociale: </span>

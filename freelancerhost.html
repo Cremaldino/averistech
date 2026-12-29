@@ -10,14 +10,9 @@
     <meta property="og:url" content="https://averistech.it/freelancerhost.html" />
     <link rel="icon" type="image/png" href="media/logo-icon-transparent.png" />
     <link rel="stylesheet" href="css/style.css" />
-    <style>
-        .project-detail-hero { padding: 8rem 0 4rem; text-align: center; }
-        .project-content { max-width: 800px; margin: 0 auto 4rem; }
-        .arch-box { background: var(--surface-light); padding: 2rem; border-radius: 1rem; margin-top: 2rem; border: 1px solid var(--border-color); }
-        .arch-title { color: var(--accent-cyan); margin-bottom: 1rem; }
-    </style>
+    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
 </head>
-<body>
+<body class="dossier-mode">
     <!-- HEADER & NAVBAR (B2B Enterprise IA) -->
     <header class="navbar" id="navbar">
         <div class="container nav-container">
@@ -88,42 +83,49 @@
             </div>
         </section>
 
-        <section class="container" style="padding-bottom: 100px;">
-            <div class="project-cards-grid">
-                <!-- Il Contesto -->
-                <div class="glass-card">
-                    <span class="brief-step-num">01</span>
-                    <h3 data-i18n="flh-c1-title">Il Lavoro Indipendente</h3>
-                    <p data-i18n="flh-c1-desc">Chi lavora come freelancer affronta ogni giorno scelte concrete tra gestione dei clienti, preventivi, strumenti digitali, workflow quotidiani e organizzazione autonoma del proprio tempo.</p>
+        <section class="ds-band">
+            <div class="container">
+                <div class="ds-chapter-bar">
+                    <span>PANORAMICA PROGETTO</span>
+                    <span>FREELANCERHOST.COM</span>
                 </div>
-                <!-- Il Blog -->
-                <div class="glass-card">
-                    <span class="brief-step-num">02</span>
-                    <h3 data-i18n="flh-c2-title">Un Blog per Freelancer</h3>
-                    <p data-i18n="flh-c2-desc">FreelancerHost nasce come spazio editoriale dedicato ai professionisti indipendenti: guide pratiche, articoli tematici e recensioni di tool pensati per lavorare meglio in autonomia.</p>
-                </div>
-                <!-- Stato in Stand-by -->
-                <div class="glass-card">
-                    <span class="brief-step-num">03</span>
-                    <h3 data-i18n="flh-c3-title">Progetto in Stand-by</h3>
-                    <p data-i18n="flh-c3-desc">La pubblicazione di nuovi articoli è attualmente in pausa mentre AverisTech concentra gli sforzi sulle piattaforme core del gruppo. L'archivio dei contenuti esistenti resta comunque online.</p>
-                </div>
-            </div>
 
-            <div class="section-header" style="margin-bottom: 40px;">
-                <span class="section-tag" data-i18n="project-preview-tag">Archivio Editoriale</span>
-                <h2 class="section-title" data-i18n="project-preview-title">Anteprima Piattaforma</h2>
-            </div>
-            
-            <div class="bento-gallery">
-                <div class="bento-item large">
-                    <img src="media/freelancerhost-home.jpg" alt="FreelancerHost Homepage Blog" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
+                <div class="ds-hairline-grid cols-3" style="margin-bottom: 64px;">
+                    <article class="ds-hairline-cell">
+                        <span class="ds-cell-code">CONTESTO</span>
+                        <h3 data-i18n="flh-c1-title">Il Lavoro Indipendente</h3>
+                        <p data-i18n="flh-c1-desc">Chi lavora come freelancer affronta ogni giorno scelte concrete tra gestione dei clienti, preventivi, strumenti digitali, workflow quotidiani e organizzazione autonoma del proprio tempo.</p>
+                    </article>
+                    <article class="ds-hairline-cell">
+                        <span class="ds-cell-code">EDITORIALE</span>
+                        <h3 data-i18n="flh-c2-title">Un Blog per Freelancer</h3>
+                        <p data-i18n="flh-c2-desc">FreelancerHost nasce come spazio editoriale dedicato ai professionisti indipendenti: guide pratiche, articoli tematici e recensioni di tool pensati per lavorare meglio in autonomia.</p>
+                    </article>
+                    <article class="ds-hairline-cell">
+                        <span class="ds-cell-code">STATO PROGETTO</span>
+                        <h3 data-i18n="flh-c3-title">Progetto in Stand-by</h3>
+                        <p data-i18n="flh-c3-desc">La pubblicazione di nuovi articoli è attualmente in pausa mentre AverisTech concentra gli sforzi sulle piattaforme core del gruppo. L'archivio dei contenuti esistenti resta comunque online.</p>
+                    </article>
                 </div>
-                <div class="bento-item">
-                    <img src="media/freelancerhost-blog.jpg" alt="FreelancerHost Archivio Blog" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
+
+                <div class="ds-chapter-bar">
+                    <span data-i18n="project-preview-tag">Archivio Editoriale</span>
+                    <span>SCREENSHOT LIVE</span>
                 </div>
-                <div class="bento-item">
-                    <img src="media/freelancerhost-articoli.jpg" alt="FreelancerHost Articoli per Freelancer" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
+                <div class="section-header" style="margin-bottom: 36px; text-align: left;">
+                    <h2 class="section-title" data-i18n="project-preview-title">Anteprima Piattaforma</h2>
+                </div>
+                
+                <div class="bento-gallery">
+                    <div class="bento-item large">
+                        <img src="media/freelancerhost-home.jpg" alt="FreelancerHost Homepage Blog" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
+                    </div>
+                    <div class="bento-item">
+                        <img src="media/freelancerhost-blog.jpg" alt="FreelancerHost Archivio Blog" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
+                    </div>
+                    <div class="bento-item">
+                        <img src="media/freelancerhost-articoli.jpg" alt="FreelancerHost Articoli per Freelancer" style="width: 100%; height: 100%; object-fit: contain; padding: 1rem;">
+                    </div>
                 </div>
             </div>
         </section>

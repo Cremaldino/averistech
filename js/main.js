@@ -266,4 +266,37 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+
+  // 5. VENTURE LAB EXPANDABLE LEDGER (SINGLE-OPEN ACCORDION)
+  const ventureRows = document.querySelectorAll(".venture-ledger .venture-row");
+  if (ventureRows.length > 1) {
+    ventureRows.forEach(row => {
+      row.addEventListener("toggle", () => {
+        if (row.open) {
+          ventureRows.forEach(other => {
+            if (other !== row && other.open) {
+              other.open = false;
+            }
+          });
+        }
+      });
+    });
+  }
+
+  // 7. INQUADRA INTERACTIVE BEFORE / AFTER MODE SWITCHER
+  const compareLedger = document.getElementById("ds-compare-ledger");
+  const modeButtons = document.querySelectorAll(".ds-mode-btn[data-compare-view]");
+  if (compareLedger && modeButtons.length > 0) {
+    modeButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const view = btn.getAttribute("data-compare-view");
+        compareLedger.setAttribute("data-view", view);
+        modeButtons.forEach(b => {
+          const isSelected = b === btn;
+          b.classList.toggle("active", isSelected);
+          b.setAttribute("aria-selected", isSelected ? "true" : "false");
+        });
+      });
+    });
+  }
 });
