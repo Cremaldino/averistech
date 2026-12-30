@@ -4,44 +4,71 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Note Legali — AverisTech</title>
-    <meta name="description" content="Note Legali e Pubblicità Societaria per Startup - AverisTech S.r.l." />
+    <title>Note Legali, Proprietà Intellettuale e Termini d'Uso — AverisTech S.r.l.</title>
+    <meta name="description"
+        content="Note Legali, pubblicità societaria ex art. 2250 c.c., proprietà intellettuale, divieto di scraping/reverse engineering, disclaimer ROI e limitazione di responsabilità — AverisTech S.r.l." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://averistech.it/legal.html" />
     <link rel="icon" href="media/logo-icon-transparent.png" type="image/png" />
 
     <!-- OpenGraph Metadata -->
-    <meta property="og:title" content="Note Legali — AverisTech" />
-    <meta property="og:description" content="Note Legali e Pubblicità Societaria per Startup - AverisTech S.r.l." />
+    <meta property="og:title" content="Note Legali e Termini d'Uso — AverisTech S.r.l." />
+    <meta property="og:description"
+        content="Note Legali, pubblicità societaria, proprietà intellettuale e condizioni d'uso — AverisTech S.r.l." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://averistech.it/legal.html" />
-    <meta property="og:image" content="media/logo-stacked.jpeg" />
+    <meta property="og:image" content="https://averistech.it/media/logo-stacked.jpeg" />
 
     <!-- Twitter Card Metadata -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Note Legali — AverisTech" />
-    <meta name="twitter:description" content="Note Legali e Pubblicità Societaria per Startup - AverisTech S.r.l." />
-    <meta name="twitter:image" content="media/logo-stacked.jpeg" />
+    <meta name="twitter:title" content="Note Legali e Termini d'Uso — AverisTech S.r.l." />
+    <meta name="twitter:description"
+        content="Note Legali, pubblicità societaria, proprietà intellettuale e condizioni d'uso — AverisTech S.r.l." />
+    <meta name="twitter:image" content="https://averistech.it/media/logo-stacked.jpeg" />
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
+    <style>
+        .policy-card ul {
+            margin: 12px 0 0 20px;
+            list-style: disc;
+            color: var(--ds-ink-soft);
+        }
+
+        .policy-card li {
+            margin-bottom: 8px;
+            line-height: 1.65;
+        }
+
+        .policy-card p + p {
+            margin-top: 12px;
+        }
+
+        .policy-meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 16px;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--ds-ink-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+    </style>
 </head>
 
-<body>
-    <!-- Ambient Background Glow Blob -->
-    <div class="ambient-glow" aria-hidden="true"></div>
-
+<body class="dossier-mode">
     <!-- Navigation Header -->
     <header class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="index.html" class="logo-link">
+            <a href="index.html" class="logo-link" aria-label="AverisTech Home">
                 <img src="media/logo-navbar-transparent.png" alt="AverisTech Logo" class="logo-img" />
             </a>
 
-            <!-- Language Switcher -->
-            <div class="lang-toggle" role="group" aria-label="Selettore Lingua">
-                <button type="button" class="lang-btn active" id="btn-lang-it">IT</button>
-                <button type="button" class="lang-btn" id="btn-lang-en">EN</button>
+            <div class="nav-actions">
+                <a href="index.html" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;">← Torna alla Home</a>
             </div>
         </div>
     </header>
@@ -50,25 +77,74 @@
     <main class="policy-page">
         <div class="container">
             <div class="policy-header">
-                <a href="index.html" class="policy-back-link" data-i18n="policy-back-btn">← Torna alla Home</a>
-                <h1 class="policy-title" data-i18n="legal-page-title">Note Legali e Pubblicità Societaria</h1>
-                <p class="policy-subtitle" data-i18n="legal-page-sub">Dati societari ai sensi della legislazione vigente e art. 2250 c.c.</p>
+                <h1 class="policy-title">Note Legali, Proprietà Intellettuale e Termini d'Uso</h1>
+                <p class="policy-subtitle">Pubblicità societaria ex art. 2250 c.c., tutela della proprietà industriale e condizioni di utilizzo del sito web</p>
+                <div class="policy-meta-bar">
+                    <span>AverisTech S.r.l. — Startup Innovativa</span>
+                    <span>•</span>
+                    <span>P.IVA: IT18664161009</span>
+                    <span>•</span>
+                    <span>Ultimo aggiornamento: 30 Dicembre 2026</span>
+                </div>
             </div>
 
             <div class="policy-content">
                 <article class="policy-card">
-                    <h2 data-i18n="legal-s1-title">1. Denominazione e Sede Legale</h2>
-                    <p data-i18n="legal-s1-text">AverisTech S.r.l. — Startup Innovativa (in attesa di costituzione). Sede Legale: Via del prato 27 - 00172 - Roma (RM), Italia. Partita IVA / Codice Fiscale: 18664161009. Capitale Sociale: € 4.500,00 interamente versato. PEC: averistech@pec.it. Iscrizione al Registro delle Imprese di Roma - Sezione Speciale Startup Innovative.</p>
+                    <h2>1. Denominazione, Dati Societari e Pubblicità Legale (Art. 2250 c.c.)</h2>
+                    <p>Il presente sito web (<strong>averistech.it</strong>) è di titolarità e gestito da:</p>
+                    <ul>
+                        <li><strong>Denominazione:</strong> AverisTech S.r.l. — Startup Innovativa (ex D.L. 179/2012 e s.m.i.)</li>
+                        <li><strong>Sede Legale:</strong> Via del prato 27, 00172 Roma (RM), Italia</li>
+                        <li><strong>Partita IVA / Codice Fiscale:</strong> 18664161009 (Partita IVA UE: IT18664161009)</li>
+                        <li><strong>Capitale Sociale:</strong> € 4.500,00 interamente versato</li>
+                        <li><strong>Iscrizione:</strong> Registro delle Imprese di Roma — Sezione Speciale Startup Innovative</li>
+                        <li><strong>PEC Ufficiale:</strong> <a href="mailto:averistech@pec.it" style="color: var(--ds-accent); font-weight: 600;">averistech@pec.it</a> · <strong>Email:</strong> <a href="mailto:info@averistech.it" style="color: var(--ds-accent); font-weight: 600;">info@averistech.it</a></li>
+                    </ul>
                 </article>
 
                 <article class="policy-card">
-                    <h2 data-i18n="legal-s2-title">2. Oggetto Sociale e Progetti di Portafoglio</h2>
-                    <p data-i18n="legal-s2-text">AverisTech opera come Startup ad alto valore tecnologico ai sensi della legislazione italiana, con oggetto sociale dedicato allo sviluppo, produzione e commercializzazione di prodotti e servizi innovativi, detenendo la proprietà intellettuale e lo sviluppo dei progetti: petsgo.it (ecosistema digitale per pet care e benessere), wroomy.it (mobilità intelligente e SaaS automotive) e freelancerhost.com (piattaforma per liberi professionisti e agenzie).</p>
+                    <h2>2. Oggetto Sociale e Titolarità delle Piattaforme</h2>
+                    <p>AverisTech S.r.l. opera come Digital Venture Builder e Startup Innovativa dedicata alla progettazione, sviluppo, produzione e commercializzazione di prodotti e servizi software ad alto valore tecnologico, piattaforme SaaS multi-tenant e sistemi di Intelligenza Artificiale applicata.</p>
+                    <p>La Società detiene la titolarità e/o i diritti esclusivi di sfruttamento economico sulle proprie piattaforme e iniziative proprietarie, tra cui: <strong>inQuadra</strong> (piattaforma SaaS AI per l'automazione del ciclo attivo e passivo e riconciliazione documentale), <strong>Wroomy</strong> (<em>wroomy.it</em> — market intelligence automotive e algoritmo proprietario <em>AutoScore™</em>), <strong>PetsGo</strong> (<em>petsgo.it</em> — ecosistema digitale pet care) e <strong>FreelancerHost</strong> (<em>freelancerhost.com</em> — archivio editoriale).</p>
                 </article>
 
                 <article class="policy-card">
-                    <h2 data-i18n="legal-s3-title">3. Proprietà Intellettuale e Copyright</h2>
-                    <p data-i18n="legal-s3-text">Tutti i contenuti, marchi, loghi (inclusi i monogrammi AverisTech, Wroomy, Petsgo, FreelancerHost), testi, codice sorgente e layout presenti su questo sito sono tutelati dalle leggi sul diritto d'autore e proprietà industriale. È vietata la riproduzione non autorizzata.</p>
+                    <h2>3. Proprietà Intellettuale, Segreti Commerciali e Tutela Anticoncorrenziale</h2>
+                    <p>Tutti i contenuti presenti su questo sito — inclusi a titolo esemplificativo software, codice sorgente e oggetto, architetture, logiche di calcolo, interfacce grafiche, layout, testi, immagini, banche dati, denominazioni, loghi e segni distintivi (registrati o di fatto, tra cui <strong>AverisTech</strong>, <strong>inQuadra</strong>, <strong>Wroomy</strong>, <strong>AutoScore™</strong>, <strong>PetsGo</strong>, <strong>FreelancerHost</strong>) — sono di proprietà esclusiva di AverisTech S.r.l. o concessi in licenza d'uso e sono protetti dalla normativa italiana ed europea sul diritto d'autore (L. 633/1941), dal Codice della Proprietà Industriale (D.Lgs. 30/2005, inclusi gli artt. 98–99 sui segreti commerciali) e dalle convenzioni internazionali applicabili.</p>
+                    <p><strong>Usi vietati e divieto di abuso da parte di terzi o concorrenti:</strong> salvo espressa autorizzazione scritta di AverisTech S.r.l., è severamente vietato:</p>
+                    <ul>
+                        <li>riprodurre, copiare, adattare, distribuire, pubblicare, ritrasmettere o sfruttare commercialmente, in tutto o in parte, contenuti, testi, interfacce, script, fogli di stile o elementi grafici del sito;</li>
+                        <li>effettuare attività di <strong>web scraping, crawling abusivo, estrazione sistematica di dati, data mining</strong> o raccolta automatizzata di contenuti, prezzi, strutture o flussi applicativi;</li>
+                        <li>utilizzare contenuti, testi, codice o dati del sito per l'<strong>addestramento, il fine-tuning o la validazione di modelli di Intelligenza Artificiale</strong> di terze parti o concorrenti: AverisTech S.r.l. esercita espressamente la riserva di diritti (<em>opt-out</em>) contro l'estrazione di testo e di dati (TDM) ai sensi dell'art. 4 della Direttiva (UE) 2019/790 e dell'art. 70-quater L. 633/1941 (ferma restando l'indicizzazione a scopo di ricerca e citazione nei motori di ricerca e assistenti informativi conformi a <code>robots.txt</code> e <code>llms.txt</code>);</li>
+                        <li>eseguire <strong>reverse engineering</strong>, decompilazione, disassemblaggio, clonazione di funzionalità (inclusi il calcolatore ROI e i flussi UI), framing o mirroring del sito;</li>
+                        <li>porre in essere atti di <strong>concorrenza sleale</strong> (art. 2598 c.c.), imitazione servile, agganciamento parassitario, appropriazione di pregi o uso indebito dei marchi e segni distintivi di AverisTech S.r.l.</li>
+                    </ul>
+                    <p>Ogni violazione sarà perseguita in ogni sede civile, amministrativa e penale competente, con richiesta di inibitoria immediata e integrale risarcimento dei danni patrimoniali e di immagine.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>4. Marchi di Terze Parti e Interoperabilità ERP</h2>
+                    <p>Tutti i marchi, loghi e denominazioni commerciali di terze parti eventualmente citati sul sito — tra cui, a titolo esemplificativo, <strong>Zucchetti®, TeamSystem®, SAP®, Passepartout® / Mexal®, Danea® / Easyfatt®, Odoo®, Salesforce®, Microsoft Dynamics®, WhatsApp®, Slack®, Apple App Store®, Google Play®</strong> — appartengono esclusivamente ai rispettivi legittimi titolari.</p>
+                    <p>Tali riferimenti sono utilizzati unicamente in funzione descrittiva ai sensi dell'art. 21 del D.Lgs. 30/2005 per illustrare la compatibilità tecnica e l'interoperabilità dei connettori software tramite tracciati standard (SDI XML, CSV/Excel), scambio file o API, e <strong>non implicano alcuna affiliazione, sponsorizzazione, certificazione congiunta o partnership commerciale ufficiale</strong> con i rispettivi titolari, salvo ove espressamente indicato per iscritto.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>5. Natura Informativa del Sito, Esclusione di Offerta Vincolante e Disclaimer su ROI, Metriche e Fiscalità</h2>
+                    <p><strong>Nessuna offerta al pubblico vincolante:</strong> le informazioni, le schede prodotto, le caratteristiche tecniche e i listini prezzi (sempre indicati <strong>IVA esclusa</strong>) pubblicati sul presente sito hanno finalità esclusivamente informativa e illustrativa e non costituiscono offerta al pubblico ai sensi dell'art. 1336 c.c. né impegno contrattuale vincolante. L'erogazione dei servizi SaaS, i corrispettivi definitivi, i livelli di servizio (SLA) e le condizioni economiche sono disciplinati esclusivamente dal contratto scritto o dall'offerta commerciale formalmente sottoscritta tra AverisTech S.r.l. e il Cliente.</p>
+                    <p><strong>Disclaimer su Calcolatore ROI e Metriche Prestazionali:</strong> il Calcolatore ROI interattivo e gli indicatori prestazionali riportati sul sito (quali percentuali di riduzione dei tempi di data entry, accuratezza di estrazione Vision AI, tempi medi di elaborazione o tempi indicativi di attivazione/setup) rappresentano <strong>stime puramente indicative</strong> basate su parametri medi inseriti dall'utente o su scenari operativi di riferimento. Tali valori non costituiscono promessa o garanzia di risultato economico, operativo o finanziario: i risultati effettivi possono variare in funzione della qualità dei documenti in ingresso, della complessità dei flussi aziendali, del gestionale ERP adottato e della collaborazione del Cliente in fase di configurazione.</p>
+                    <p><strong>Disclaimer Fiscale e Finanza Agevolata:</strong> eventuali riferimenti alla deducibilità fiscale dei canoni software (IRES/IRAP), al Piano Transizione 5.0 / 4.0 o ad altri bandi e incentivi per la digitalizzazione hanno carattere meramente informativo e divulgativo e <strong>non costituiscono consulenza fiscale, tributaria, contabile o legale</strong>. L'ammissibilità, i requisiti soggettivi/oggettivi e l'effettiva fruibilità di qualsiasi agevolazione devono essere verificati autonomamente dal Cliente con il supporto del proprio commercialista, revisore o consulente abilitato.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>6. Limitazione di Responsabilità e Collegamenti a Siti di Terzi</h2>
+                    <p>Il sito e i suoi contenuti sono resi disponibili nello stato in cui si trovano (<em>"as is"</em>). AverisTech S.r.l. adotta ragionevoli misure per mantenere accurate e aggiornate le informazioni pubblicate, ma non garantisce l'assenza di errori materiali, refusi o interruzioni temporanee di disponibilità dovute a manutenzione, cause di forza maggiore o fatti di terzi.</p>
+                    <p>Nei limiti massimi consentiti dalla legge (art. 1229 c.c.), AverisTech S.r.l. non risponde di eventuali danni diretti o indiretti, mancati guadagni, perdite di dati o decisioni imprenditoriali assunte esclusivamente sulla base delle informazioni o simulazioni consultabili sul sito, né dei contenuti, della disponibilità o delle pratiche di siti web di terze parti raggiungibili tramite collegamenti esterni.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>7. Legge Applicabile e Foro Competente</h2>
+                    <p>Le presenti Note Legali e qualsiasi questione o controversia derivante dall'accesso, dalla navigazione o dall'utilizzo del presente sito — nonché dalla tutela della proprietà intellettuale e dei segni distintivi di AverisTech S.r.l. — sono regolate esclusivamente dalla <strong>Legge Italiana</strong>.</p>
+                    <p>Per ogni controversia relativa all'interpretazione, validità o esecuzione delle presenti condizioni, ovvero per qualsiasi contenzioso in ambito B2B o di natura extracontrattuale/anticoncorrenziale, è competente in via esclusiva il <strong>Foro di Roma</strong>, fatto salvo il foro inderogabile del consumatore eventualmente applicabile ai sensi del D.Lgs. 206/2005 (Codice del Consumo).</p>
                 </article>
             </div>
         </div>
@@ -78,23 +154,22 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-bottom">
-                <p id="footer-copy-text" data-i18n="footer-copy">
+                <p id="footer-copy-text">
                     © 2026 AverisTech S.r.l. - Startup Innovativa - Tutti i diritti riservati.
                 </p>
                 <div style="display: flex; gap: 24px;">
-                    <a href="privacy.html" id="link-privacy" data-i18n="footer-privacy"
+                    <a href="privacy.html" id="link-privacy"
                         style="color: var(--text-muted); text-decoration: none;">Informativa sulla Privacy</a>
-                    <a href="cookie.html" id="link-cookie" data-i18n="footer-cookie"
+                    <a href="cookie.html" id="link-cookie"
                         style="color: var(--text-muted); text-decoration: none;">Informativa sui Cookie</a>
-                    <a href="legal.html" id="link-terms" data-i18n="footer-terms"
-                        style="color: var(--text-muted); text-decoration: none;">Note Legali</a>
+                    <a href="legal.html" id="link-terms"
+                        style="color: var(--ds-accent-bright); text-decoration: none; font-weight: 600;">Note Legali</a>
                 </div>
             </div>
         </div>
     </footer>
 
     <!-- Scripts -->
-    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 

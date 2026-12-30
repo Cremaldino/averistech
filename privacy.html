@@ -4,44 +4,71 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Informativa sulla Privacy — AverisTech</title>
-    <meta name="description" content="Informativa sul Trattamento dei Dati Personali (GDPR) - AverisTech S.r.l." />
+    <title>Informativa sulla Privacy (GDPR) — AverisTech S.r.l.</title>
+    <meta name="description"
+        content="Informativa estesa sul trattamento dei dati personali ai sensi degli artt. 13 e 14 del Regolamento UE 2016/679 (GDPR) — AverisTech S.r.l. e piattaforma inQuadra." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://averistech.it/privacy.html" />
     <link rel="icon" href="media/logo-icon-transparent.png" type="image/png" />
 
     <!-- OpenGraph Metadata -->
-    <meta property="og:title" content="Informativa sulla Privacy — AverisTech" />
-    <meta property="og:description" content="Informativa sul Trattamento dei Dati Personali (GDPR) - AverisTech S.r.l." />
+    <meta property="og:title" content="Informativa sulla Privacy (GDPR) — AverisTech S.r.l." />
+    <meta property="og:description"
+        content="Informativa estesa sul trattamento dei dati personali (GDPR) — AverisTech S.r.l." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://averistech.it/privacy.html" />
-    <meta property="og:image" content="media/logo-stacked.jpeg" />
+    <meta property="og:image" content="https://averistech.it/media/logo-stacked.jpeg" />
 
     <!-- Twitter Card Metadata -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Informativa sulla Privacy — AverisTech" />
-    <meta name="twitter:description" content="Informativa sul Trattamento dei Dati Personali (GDPR) - AverisTech S.r.l." />
-    <meta name="twitter:image" content="media/logo-stacked.jpeg" />
+    <meta name="twitter:title" content="Informativa sulla Privacy (GDPR) — AverisTech S.r.l." />
+    <meta name="twitter:description"
+        content="Informativa estesa sul trattamento dei dati personali (GDPR) — AverisTech S.r.l." />
+    <meta name="twitter:image" content="https://averistech.it/media/logo-stacked.jpeg" />
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
+    <style>
+        .policy-card ul {
+            margin: 12px 0 0 20px;
+            list-style: disc;
+            color: var(--ds-ink-soft);
+        }
+
+        .policy-card li {
+            margin-bottom: 8px;
+            line-height: 1.65;
+        }
+
+        .policy-card p + p {
+            margin-top: 12px;
+        }
+
+        .policy-meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 16px;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--ds-ink-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+    </style>
 </head>
 
-<body>
-    <!-- Ambient Background Glow Blob -->
-    <div class="ambient-glow" aria-hidden="true"></div>
-
+<body class="dossier-mode">
     <!-- Navigation Header -->
     <header class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="index.html" class="logo-link">
+            <a href="index.html" class="logo-link" aria-label="AverisTech Home">
                 <img src="media/logo-navbar-transparent.png" alt="AverisTech Logo" class="logo-img" />
             </a>
 
-            <!-- Language Switcher -->
-            <div class="lang-toggle" role="group" aria-label="Selettore Lingua">
-                <button type="button" class="lang-btn active" id="btn-lang-it">IT</button>
-                <button type="button" class="lang-btn" id="btn-lang-en">EN</button>
+            <div class="nav-actions">
+                <a href="index.html" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;">← Torna alla Home</a>
             </div>
         </div>
     </header>
@@ -50,30 +77,101 @@
     <main class="policy-page">
         <div class="container">
             <div class="policy-header">
-                <a href="index.html" class="policy-back-link" data-i18n="policy-back-btn">← Torna alla Home</a>
-                <h1 class="policy-title" data-i18n="privacy-page-title">Informativa sulla Privacy (Privacy Policy)</h1>
-                <p class="policy-subtitle" data-i18n="privacy-page-sub">Ai sensi degli artt. 13 e 14 del Regolamento UE 2016/679 (GDPR)</p>
+                <h1 class="policy-title">Informativa sul Trattamento dei Dati Personali</h1>
+                <p class="policy-subtitle">Ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 (GDPR) e del D.Lgs. 196/2003 (Codice Privacy) come modificato dal D.Lgs. 101/2018</p>
+                <div class="policy-meta-bar">
+                    <span>Titolare: AverisTech S.r.l.</span>
+                    <span>•</span>
+                    <span>P.IVA: IT18664161009</span>
+                    <span>•</span>
+                    <span>Ultimo aggiornamento: 30 Dicembre 2026</span>
+                </div>
             </div>
 
             <div class="policy-content">
                 <article class="policy-card">
-                    <h2 data-i18n="privacy-s1-title">1. Titolare del Trattamento</h2>
-                    <p data-i18n="privacy-s1-text">Titolare del trattamento è AverisTech S.r.l., Startup Innovativa (in attesa di costituzione) con sede legale in Via del prato 27 - 00172 - Roma, PEC: averistech@pec.it.</p>
+                    <h2>1. Titolare del Trattamento e Contatti</h2>
+                    <p>Il Titolare del trattamento dei dati personali raccolti tramite il presente sito web è <strong>AverisTech S.r.l.</strong> (Startup Innovativa), con sede legale in <strong>Via del prato 27, 00172 Roma (RM), Italia</strong>, Codice Fiscale e Partita IVA <strong>18664161009</strong>.</p>
+                    <p>Per qualsiasi richiesta relativa alla protezione dei dati personali o all'esercizio dei diritti previsti dal GDPR è possibile contattare il Titolare via email all'indirizzo <a href="mailto:info@averistech.it" style="color: var(--ds-accent); font-weight: 600;">info@averistech.it</a> oppure tramite PEC all'indirizzo <a href="mailto:averistech@pec.it" style="color: var(--ds-accent); font-weight: 600;">averistech@pec.it</a>.</p>
                 </article>
 
                 <article class="policy-card">
-                    <h2 data-i18n="privacy-s2-title">2. Tipologie di Dati Raccolti</h2>
-                    <p data-i18n="privacy-s2-text">La navigazione sui siti societari (averistech.it, wroomy.it, petsgo.it, freelancerhost.com) comporta la raccolta di dati di navigazione standard (indirizzi IP, log tecnici). L'invio del modulo di contatto comporta l'acquisizione di Nome, Cognome, Indirizzo Email e contenuto del messaggio.</p>
+                    <h2>2. Ambito di Applicazione e Distinzione dei Ruoli (Sito Web vs Piattaforma SaaS inQuadra)</h2>
+                    <p>La presente informativa disciplina esclusivamente il trattamento dei dati personali raccolti attraverso la navigazione sul sito istituzionale <strong>averistech.it</strong> (inclusa la pagina dedicata a <strong>inQuadra</strong>) e l'invio volontario dei moduli di contatto o richiesta informazioni.</p>
+                    <p><strong>Servizi SaaS B2B (inQuadra e piattaforme verticali):</strong> per i documenti aziendali, le fatture elettroniche (SDI XML), i documenti di trasporto (DDT), gli ordini e i dati di clienti/fornitori caricati ed elaborati dai clienti aziendali all'interno della piattaforma SaaS <strong>inQuadra</strong>, il Cliente agisce quale autonomo <strong>Titolare del Trattamento</strong> (art. 4, par. 7 GDPR) e AverisTech S.r.l. opera esclusivamente in qualità di <strong>Responsabile del Trattamento</strong> ai sensi dell'art. 28 GDPR, sulla base di uno specifico contratto di servizio e del relativo <em>Data Processing Agreement (DPA)</em> sottoscritto tra le parti.</p>
+                    <p>I singoli ecosistemi proprietari collegati (<em>wroomy.it</em>, <em>petsgo.it</em>, <em>freelancerhost.com</em>) dispongono di proprie informative privacy specifiche consultabili sui rispettivi domini.</p>
                 </article>
 
                 <article class="policy-card">
-                    <h2 data-i18n="privacy-s3-title">3. Finalità e Base Giuridica</h2>
-                    <p data-i18n="privacy-s3-text">I dati conferiti sono trattati esclusivamente per rispondere alle richieste di contatto e collaborazione (esecuzione di misure precontrattuali ai sensi dell'art. 6 par. 1 lett. b del GDPR) e per la sicurezza informatica dei sistemi.</p>
+                    <h2>3. Tipologie di Dati Trattati</h2>
+                    <ul>
+                        <li><strong>Dati di navigazione e log tecnici:</strong> indirizzi IP, timestamp di accesso, identificativi del browser, sistema operativo, URL richiesti e parametri tecnici necessari alla trasmissione sicura del sito e alla difesa da attacchi informatici o accessi abusivi.</li>
+                        <li><strong>Dati conferiti volontariamente dall'utente:</strong> nome e cognome, indirizzo email aziendale, numero di telefono, ragione sociale, gestionale/ERP indicato, volume documentale stimato ed eventuali informazioni inserite nelle comunicazioni inviate via form, email o PEC.</li>
+                        <li><strong>Preferenze tecniche locali:</strong> impostazione di lingua (IT/EN) salvata localmente nel browser tramite <em>localStorage</em> (cfr. <a href="cookie.html" style="color: var(--ds-accent); font-weight: 600;">Informativa sui Cookie</a>).</li>
+                    </ul>
+                    <p><strong>Esclusione di categorie particolari di dati:</strong> si invita l'utente a non inserire nei moduli di contatto dati particolari (art. 9 GDPR, es. dati sanitari, opinioni politiche) o giudiziari (art. 10 GDPR), né documenti riservati o dati personali di terzi privi di idonea base giuridica. Eventuali dati eccedenti conferiti spontaneamente verranno cancellati.</p>
                 </article>
 
                 <article class="policy-card">
-                    <h2 data-i18n="privacy-s4-title">4. Diritti dell'Interessato</h2>
-                    <p data-i18n="privacy-s4-text">In ogni momento, l'interessato può esercitare i diritti di accesso, rettifica, cancellazione e opposizione al trattamento inviando una comunicazione formale alla PEC: averistech@pec.it.</p>
+                    <h2>4. Finalità del Trattamento, Basi Giuridiche e Natura del Conferimento</h2>
+                    <ul>
+                        <li><strong>Gestione delle richieste di informazioni, demo, preventivi e contatti commerciali:</strong> base giuridica nell'esecuzione di misure precontrattuali adottate su richiesta dell'interessato (art. 6, par. 1, lett. b GDPR). Il conferimento dei campi contrassegnati come obbligatori è necessario per dare riscontro alla richiesta; il mancato conferimento impedisce l'invio o l'evasione della stessa.</li>
+                        <li><strong>Adempimento di obblighi legali, fiscali e normativi:</strong> base giuridica nell'adempimento di un obbligo legale al quale è soggetto il Titolare (art. 6, par. 1, lett. c GDPR).</li>
+                        <li><strong>Sicurezza informatica, prevenzione frodi, antispam, tutela della proprietà intellettuale e difesa in giudizio:</strong> base giuridica nel legittimo interesse del Titolare (art. 6, par. 1, lett. f GDPR) a garantire l'integrità dei sistemi, prevenire attività automatizzate abusive (scraping, spam, attacchi DDoS) e accertare, esercitare o difendere un diritto in sede giudiziaria o stragiudiziale.</li>
+                    </ul>
+                    <p>I dati raccolti tramite i moduli del sito non vengono utilizzati per inviare newsletter promozionali automatizzate né ceduti a terzi per finalità di marketing senza uno specifico e preventivo consenso espresso.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>5. Calcolatore ROI e Politica AI (Zero Data Retention)</h2>
+                    <p><strong>Calcolatore ROI:</strong> le simulazioni effettuate tramite il calcolatore interattivo su <em>inquadra.html</em> avvengono interamente lato client nel browser dell'utente; i parametri impostati non vengono salvati né trasmessi ai server di AverisTech, salvo il volume documentale stimato qualora l'utente decida volontariamente di inviare il modulo di contatto.</p>
+                    <p><strong>Sistemi di Intelligenza Artificiale:</strong> nell'erogazione della piattaforma SaaS inQuadra, AverisTech adotta infrastrutture cloud in ambito Unione Europea e applica una politica di <strong>Zero Data Retention per l'addestramento</strong>: i dati e i documenti dei clienti non vengono mai impiegati per addestrare modelli di Intelligenza Artificiale pubblici o di terze parti, restando di esclusiva titolarità del cliente secondo quanto disciplinato dal DPA contrattuale.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>6. Modalità del Trattamento, Misure di Sicurezza e Destinatari</h2>
+                    <p>Il trattamento avviene mediante strumenti informatici e telematici con logiche strettamente correlate alle finalità indicate e nel rispetto dei principi di liceità, correttezza, trasparenza e minimizzazione, adottando misure di sicurezza tecniche e organizzative adeguate ai sensi dell'art. 32 GDPR (trasmissione cifrata HTTPS/TLS, filtri antispam applicativi, controllo degli accessi).</p>
+                    <p>I dati possono essere trattati da personale interno autorizzato e vincolato alla riservatezza, nonché comunicati esclusivamente a soggetti esterni nominati, ove necessario, Responsabili del Trattamento (art. 28 GDPR), tra cui:</p>
+                    <ul>
+                        <li>fornitori di infrastruttura hosting, rete edge e servizi di instradamento/sicurezza dei moduli web (es. infrastruttura Cloudflare Workers per la gestione sicura e antispam delle richieste di contatto);</li>
+                        <li>fornitori di servizi di posta elettronica aziendale e PEC;</li>
+                        <li>consulenti legali, fiscali e tecnici strettamente necessari alla gestione dei rapporti precontrattuali o alla tutela legale della Società;</li>
+                        <li>autorità pubbliche, giudiziarie o di controllo nei casi previsti dalla legge.</li>
+                    </ul>
+                    <p>I dati personali non sono oggetto di diffusione indiscriminata.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>7. Trasferimento dei Dati verso Paesi Extra-UE</h2>
+                    <p>I dati sono trattati prioritariamente all'interno dello Spazio Economico Europeo (SEE). Qualora l'erogazione di specifici servizi tecnici infrastrutturali (quali reti CDN, protezione perimetrale o instradamento sicuro delle richieste web) comporti il transito o il trasferimento di dati verso Paesi terzi al di fuori del SEE, tale trasferimento avviene esclusivamente in conformità al Capo V del GDPR, sulla base di Decisioni di Adeguatezza della Commissione Europea (incluso l'<em>EU-U.S. Data Privacy Framework</em> ove applicabile) o mediante sottoscrizione delle <em>Clausole Contrattuali Standard (SCC)</em> approvate dalla Commissione Europea, integrate da adeguate misure supplementari.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>8. Periodo di Conservazione dei Dati (Data Retention)</h2>
+                    <ul>
+                        <li><strong>Richieste di contatto e misure precontrattuali:</strong> conservate per il tempo necessario a gestire la richiesta e comunque non oltre <strong>24 mesi</strong> dall'ultima interazione, salvo successiva instaurazione di un rapporto contrattuale.</li>
+                        <li><strong>Log tecnici e sicurezza informatica:</strong> conservati per un periodo massimo di <strong>12 mesi</strong>, salvo necessità di conservazione ulteriore per l'accertamento di reati informatici, abusi o tutela in giudizio.</li>
+                        <li><strong>Documentazione contrattuale, contabile e fiscale (ove si instauri un rapporto commerciale):</strong> conservata per <strong>10 anni</strong> ai sensi dell'art. 2220 c.c. e della normativa fiscale vigente.</li>
+                    </ul>
+                </article>
+
+                <article class="policy-card">
+                    <h2>9. Diritti dell'Interessato e Reclamo all'Autorità Garante</h2>
+                    <p>In ogni momento, nei casi e nei limiti previsti dagli artt. 15–22 del GDPR, l'interessato ha il diritto di ottenere dal Titolare:</p>
+                    <ul>
+                        <li>la conferma dell'esistenza o meno di dati personali che lo riguardano e l'accesso agli stessi (art. 15);</li>
+                        <li>la rettifica dei dati inesatti o l'integrazione di quelli incompleti (art. 16);</li>
+                        <li>la cancellazione dei dati (<em>diritto all'oblio</em>) al ricorrere dei presupposti di legge (art. 17);</li>
+                        <li>la limitazione del trattamento (art. 18) e la portabilità dei dati in formato strutturato (art. 20);</li>
+                        <li>l'opposizione al trattamento basato sul legittimo interesse del Titolare (art. 21).</li>
+                    </ul>
+                    <p>Le richieste possono essere inviate a <a href="mailto:averistech@pec.it" style="color: var(--ds-accent); font-weight: 600;">averistech@pec.it</a> o <a href="mailto:info@averistech.it" style="color: var(--ds-accent); font-weight: 600;">info@averistech.it</a>. Il Titolare fornisce riscontro senza ingiustificato ritardo e comunque entro 30 giorni dal ricevimento (prorogabili fino a 60 giorni nei casi di particolare complessità).</p>
+                    <p>L'interessato ha inoltre il diritto di proporre reclamo al <strong>Garante per la Protezione dei Dati Personali</strong> (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" style="color: var(--ds-accent); font-weight: 600;">www.garanteprivacy.it</a>) o di adire le opportune sedi giudiziarie (artt. 77 e 79 GDPR).</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>10. Aggiornamenti della Presente Informativa</h2>
+                    <p>AverisTech S.r.l. si riserva il diritto di aggiornare o modificare in qualsiasi momento la presente informativa per adeguarla a sopravvenute modifiche normative, tecniche o organizzative. La versione aggiornata è sempre pubblicata su questa pagina con indicazione della data di ultimo aggiornamento.</p>
                 </article>
             </div>
         </div>
@@ -83,15 +181,15 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-bottom">
-                <p id="footer-copy-text" data-i18n="footer-copy">
+                <p id="footer-copy-text">
                     © 2026 AverisTech S.r.l. - Startup Innovativa - Tutti i diritti riservati.
                 </p>
                 <div style="display: flex; gap: 24px;">
-                    <a href="privacy.html" id="link-privacy" data-i18n="footer-privacy"
-                        style="color: var(--text-muted); text-decoration: none;">Informativa sulla Privacy</a>
-                    <a href="cookie.html" id="link-cookie" data-i18n="footer-cookie"
+                    <a href="privacy.html" id="link-privacy"
+                        style="color: var(--ds-accent-bright); text-decoration: none; font-weight: 600;">Informativa sulla Privacy</a>
+                    <a href="cookie.html" id="link-cookie"
                         style="color: var(--text-muted); text-decoration: none;">Informativa sui Cookie</a>
-                    <a href="legal.html" id="link-terms" data-i18n="footer-terms"
+                    <a href="legal.html" id="link-terms"
                         style="color: var(--text-muted); text-decoration: none;">Note Legali</a>
                 </div>
             </div>
@@ -99,7 +197,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 

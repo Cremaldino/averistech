@@ -651,6 +651,23 @@ body.dossier-mode .footer {
   border-top: 1px solid var(--ds-dark-line);
 }
 
+body.dossier-mode .footer .footer-grid {
+  grid-template-columns: 1.5fr 0.8fr !important;
+  gap: 48px !important;
+}
+
+body.dossier-mode .footer .footer-bottom {
+  gap: 16px 28px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  body.dossier-mode .footer .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+}
+
 /* ==========================================================================
    PROJECT DETAIL PAGES & VENTURE LAB DOSSIER STYLES
    ========================================================================== */
@@ -747,6 +764,35 @@ body.dossier-mode .venture-teaser-banner h3 {
 
 body.dossier-mode .venture-teaser-banner p {
   color: var(--ds-dark-muted) !important;
+}
+
+body.dossier-mode .policy-page {
+  background: var(--ds-paper) !important;
+}
+
+body.dossier-mode .policy-header {
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  border-bottom: 1px solid var(--ds-line-strong) !important;
+  padding-bottom: 28px !important;
+  margin-bottom: 36px !important;
+}
+
+body.dossier-mode .policy-content {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+body.dossier-mode .policy-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  background: var(--ds-surface) !important;
+  border: 1px solid var(--ds-line-strong) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
 }
 
 /* ==========================================================================
