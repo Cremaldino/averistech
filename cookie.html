@@ -4,15 +4,17 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Informativa sui Cookie — AverisTech S.r.l.</title>
-    <meta name="description" content="Informativa sulla gestione dei Cookie tecnici e localStorage — AverisTech S.r.l." />
+    <title>Informativa sui Cookie (Cookie Policy) — AverisTech S.r.l.</title>
+    <meta name="description"
+        content="Informativa estesa sulla gestione dei cookie tecnici, localStorage e tecnologie di sicurezza ai sensi della Direttiva ePrivacy e delle Linee Guida del Garante Privacy — AverisTech S.r.l." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://averistech.it/cookie.html" />
     <link rel="icon" href="media/logo-icon-transparent.png" type="image/png" />
 
     <!-- OpenGraph Metadata -->
     <meta property="og:title" content="Informativa sui Cookie — AverisTech S.r.l." />
-    <meta property="og:description" content="Informativa sulla gestione dei Cookie tecnici — AverisTech S.r.l." />
+    <meta property="og:description"
+        content="Informativa estesa sui cookie tecnici e strumenti di archiviazione locale — AverisTech S.r.l." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://averistech.it/cookie.html" />
     <meta property="og:image" content="https://averistech.it/media/logo-stacked.jpeg" />
@@ -20,13 +22,29 @@
     <!-- Twitter Card Metadata -->
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Informativa sui Cookie — AverisTech S.r.l." />
-    <meta name="twitter:description" content="Informativa sulla gestione dei Cookie tecnici — AverisTech S.r.l." />
+    <meta name="twitter:description"
+        content="Informativa estesa sui cookie tecnici e strumenti di archiviazione locale — AverisTech S.r.l." />
     <meta name="twitter:image" content="https://averistech.it/media/logo-stacked.jpeg" />
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/dossier.css?v=2.0" />
     <style>
+        .policy-card ul {
+            margin: 12px 0 0 20px;
+            list-style: disc;
+            color: var(--ds-ink-soft);
+        }
+
+        .policy-card li {
+            margin-bottom: 8px;
+            line-height: 1.65;
+        }
+
+        .policy-card p + p {
+            margin-top: 12px;
+        }
+
         .policy-meta-bar {
             display: flex;
             flex-wrap: wrap;
@@ -37,6 +55,49 @@
             color: var(--ds-ink-muted);
             text-transform: uppercase;
             letter-spacing: 0.05em;
+        }
+
+        .cookie-table-wrap {
+            margin-top: 16px;
+            overflow-x: auto;
+            border: 1px solid var(--ds-line);
+            border-radius: 3px;
+        }
+
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            text-align: left;
+        }
+
+        .cookie-table th,
+        .cookie-table td {
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--ds-line);
+            vertical-align: top;
+        }
+
+        .cookie-table th {
+            background: var(--ds-surface);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--ds-ink);
+        }
+
+        .cookie-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .cookie-table code {
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            background: var(--ds-surface);
+            padding: 2px 6px;
+            border: 1px solid var(--ds-line);
+            border-radius: 3px;
         }
     </style>
 </head>
@@ -60,9 +121,9 @@
         <div class="container">
             <div class="policy-header">
                 <h1 class="policy-title">Informativa sui Cookie (Cookie Policy)</h1>
-                <p class="policy-subtitle">Trasparenza sulla gestione dei cookie tecnici e delle preferenze di navigazione</p>
+                <p class="policy-subtitle">Ai sensi dell'art. 122 del D.Lgs. 196/2003, della Direttiva 2002/58/CE (ePrivacy), del Regolamento (UE) 2016/679 (GDPR) e delle Linee Guida del Garante per la Protezione dei Dati Personali del 10 giugno 2021</p>
                 <div class="policy-meta-bar">
-                    <span>AverisTech S.r.l. — Startup Innovativa</span>
+                    <span>Titolare: AverisTech S.r.l.</span>
                     <span>•</span>
                     <span>P.IVA: IT18664161009</span>
                     <span>•</span>
@@ -72,18 +133,80 @@
 
             <div class="policy-content">
                 <article class="policy-card">
-                    <h2>1. Cookie Tecnici Strettamente Necessari</h2>
-                    <p>Il sito istituzionale <strong>averistech.it</strong> utilizza esclusivamente meccanismi tecnici di archiviazione locale (come <em>localStorage</em> per memorizzare la preferenza di lingua IT/EN). Questi strumenti sono strettamente necessari al funzionamento richiesto dall'utente e non richiedono il consenso preventivo ai sensi della Direttiva ePrivacy 2002/58/CE e dell'art. 122 del D.Lgs. 196/2003 (Codice Privacy).</p>
+                    <h2>1. Cosa sono i Cookie e gli Altri Strumenti di Tracciamento</h2>
+                    <p>I <strong>cookie</strong> sono brevi stringhe di testo che i siti web visitati dall'utente inviano al suo terminale (computer, tablet o smartphone), dove vengono memorizzati per essere poi ritrasmessi agli stessi siti alla visita successiva. Oltre ai cookie tradizionali, possono essere impiegati altri identificatori o meccanismi di archiviazione locale del browser (come <em>localStorage</em> e <em>sessionStorage</em>) per preservare preferenze tecniche o garantire la sicurezza della navigazione.</p>
                 </article>
 
                 <article class="policy-card">
-                    <h2>2. Assenza di Cookie di Profilazione e Tracciamento Pubblicitario</h2>
-                    <p>Non utilizziamo cookie di profilazione pubblicitaria, pixel di remarketing o tracker invasivi di terze parti. Eventuali log tecnici di sicurezza gestiti a livello infrastrutturale (es. protezione antispam e perimetrale) sono impiegati esclusivamente per la sicurezza e l'integrità del sito.</p>
+                    <h2>2. Tipologie di Strumenti Utilizzati su questo Sito</h2>
+                    <p>Il sito istituzionale <strong>averistech.it</strong> (incluse le pagine dedicate a inQuadra e al Venture Lab) adotta un approccio <strong>Privacy-by-Design</strong> e utilizza <strong>esclusivamente strumenti tecnici strettamente necessari</strong> al funzionamento del sito, alla memorizzazione della lingua scelta dall'utente e alla protezione da traffico automatizzato abusivo.</p>
+
+                    <div class="cookie-table-wrap">
+                        <table class="cookie-table" aria-label="Elenco degli strumenti tecnici utilizzati">
+                            <thead>
+                                <tr>
+                                    <th>Strumento / Nome</th>
+                                    <th>Tipologia</th>
+                                    <th>Finalità</th>
+                                    <th>Durata</th>
+                                    <th>Consenso</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><code>averistech_lang</code><br />(localStorage)</td>
+                                    <td>Tecnico di preferenza</td>
+                                    <td>Memorizza la lingua selezionata dall'utente (IT / EN) per evitare di reimpostarla ad ogni pagina.</td>
+                                    <td>Persistente (fino a cancellazione browser)</td>
+                                    <td>Non richiesto (art. 122 Codice Privacy)</td>
+                                </tr>
+                                <tr>
+                                    <td>Sicurezza Edge / Antispam<br />(es. <code>__cf_bm</code> su endpoint form)</td>
+                                    <td>Tecnico di sicurezza (Cloudflare)</td>
+                                    <td>Distinzione tra traffico umano e bot automatizzati, mitigazione DDoS e instradamento sicuro dei moduli di contatto.</td>
+                                    <td>Sessione / max 30 minuti</td>
+                                    <td>Non richiesto (strettamente necessario)</td>
+                                </tr>
+                                <tr>
+                                    <td>Caricamento Font<br />(Google Fonts CSS)</td>
+                                    <td>Risorsa tecnica di stile</td>
+                                    <td>Visualizzazione corretta dei caratteri tipografici del sito senza impostazione di cookie di profilazione da parte di AverisTech.</td>
+                                    <td>Cache browser</td>
+                                    <td>Non richiesto</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </article>
 
                 <article class="policy-card">
-                    <h2>3. Gestione dalle Impostazioni del Browser</h2>
-                    <p>L'utente può in qualsiasi momento limitare, bloccare o eliminare i cookie e il <em>localStorage</em> modificando le impostazioni sulla privacy del proprio browser (Chrome, Firefox, Safari, Edge). Per maggiori dettagli sul trattamento dei dati personali è disponibile l'<a href="privacy.html" style="color: var(--ds-accent); font-weight: 600;">Informativa sulla Privacy</a>.</p>
+                    <h2>3. Assenza di Cookie di Profilazione, Marketing e Analytics Invasivi</h2>
+                    <p><strong>averistech.it non utilizza cookie di profilazione pubblicitaria, pixel di remarketing, tracker cross-site né sistemi di tracciamento comportamentale di terze parti.</strong></p>
+                    <p>In conformità alle Linee Guida del Garante Privacy, poiché il sito non installa cookie o altri identificatori diversi da quelli strettamente tecnici, non è necessaria l'esposizione di un banner di raccolta del consenso preventivo. Qualora in futuro AverisTech S.r.l. decidesse di integrare strumenti analitici non anonimizzati o cookie di marketing, verrà preventivamente implementato un sistema di gestione del consenso (CMP) conforme al GDPR e la presente informativa sarà aggiornata.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>4. Piattaforme SaaS ed Ecosistemi Collegati</h2>
+                    <p>L'accesso alle aree riservate delle piattaforme applicative di AverisTech (tra cui la web application <strong>inQuadra</strong>) comporta l'utilizzo di cookie tecnici di sessione, autenticazione e protezione CSRF strettamente indispensabili all'erogazione sicura del servizio richiesto dal cliente aziendale.</p>
+                    <p>I siti e le applicazioni autonome del portfolio (<em>wroomy.it</em>, <em>petsgo.it</em>, <em>freelancerhost.com</em>) dispongono di proprie informative specifiche consultabili sui rispettivi domini.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>5. Come Gestire o Disabilitare Cookie e LocalStorage dal Browser</h2>
+                    <p>L'utente può verificare, limitare, bloccare o eliminare in qualsiasi momento i cookie e i dati di <em>localStorage</em> tramite le impostazioni del proprio browser:</p>
+                    <ul>
+                        <li><strong>Google Chrome:</strong> Impostazioni → Privacy e sicurezza → Cookie e altri dati dei siti.</li>
+                        <li><strong>Mozilla Firefox:</strong> Impostazioni → Privacy e sicurezza → Cookie e dati dei siti web.</li>
+                        <li><strong>Apple Safari:</strong> Preferenze / Impostazioni → Privacy → Gestisci dati siti web.</li>
+                        <li><strong>Microsoft Edge:</strong> Impostazioni → Cookie e autorizzazioni sito → Gestisci ed elimina cookie e dati del sito.</li>
+                    </ul>
+                    <p>Si segnala che la disabilitazione integrale degli strumenti tecnici o di <em>localStorage</em> potrebbe comportare il mancato salvataggio della lingua preferita o limitare il corretto invio dei moduli di contatto.</p>
+                </article>
+
+                <article class="policy-card">
+                    <h2>6. Titolare del Trattamento, Diritti e Rinvio alla Privacy Policy</h2>
+                    <p>Il Titolare del trattamento è <strong>AverisTech S.r.l.</strong>, Via del prato 27, 00172 Roma (RM), P.IVA <strong>18664161009</strong>. Per ogni informazione sui diritti dell'interessato (artt. 15–22 GDPR), sui tempi di conservazione e sulle modalità di reclamo al Garante, si rinvia integralmente all'<a href="privacy.html" style="color: var(--ds-accent); font-weight: 600;">Informativa sulla Privacy</a>.</p>
+                    <p>Contatti dedicati: <a href="mailto:info@averistech.it" style="color: var(--ds-accent); font-weight: 600;">info@averistech.it</a> · PEC: <a href="mailto:averistech@pec.it" style="color: var(--ds-accent); font-weight: 600;">averistech@pec.it</a>.</p>
                 </article>
             </div>
         </div>
@@ -96,13 +219,15 @@
                 <p id="footer-copy-text">
                     © 2026 AverisTech S.r.l. (Startup Innovativa) · Via del prato 27, 00172 Roma · P.IVA / C.F. 18664161009 · Cap. Soc. € 4.500 i.v. · PEC: averistech@pec.it
                 </p>
-                <div style="display: flex; gap: 24px;">
+                <div style="display: flex; gap: 24px; flex-wrap: wrap;">
                     <a href="privacy.html" id="link-privacy"
                         style="color: var(--text-muted); text-decoration: none;">Informativa sulla Privacy</a>
                     <a href="cookie.html" id="link-cookie"
                         style="color: var(--ds-accent-bright); text-decoration: none; font-weight: 600;">Informativa sui Cookie</a>
                     <a href="legal.html" id="link-terms"
                         style="color: var(--text-muted); text-decoration: none;">Note Legali</a>
+                    <a href="codice-etico.html" id="link-ethics"
+                        style="color: var(--text-muted); text-decoration: none;">Codice Etico</a>
                 </div>
             </div>
         </div>
@@ -111,10 +236,10 @@
     <!-- FLOATING COMMAND DOCK -->
     <nav class="ol-command-dock" aria-label="Navigazione rapida">
         <a href="index.html" class="ol-dock-link">← AverisTech</a>
-        <a href="inquadra.html" class="ol-dock-link">inQuadra</a>
         <a href="privacy.html" class="ol-dock-link">Privacy</a>
         <a href="cookie.html" class="ol-dock-link active">Cookie</a>
         <a href="legal.html" class="ol-dock-link">Note Legali</a>
+        <a href="codice-etico.html" class="ol-dock-link">Codice Etico</a>
     </nav>
 
     <!-- Scripts -->

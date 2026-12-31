@@ -186,6 +186,7 @@ const translations = {
     "footer-privacy": "Informativa sulla Privacy",
     "footer-cookie": "Informativa sui Cookie",
     "footer-terms": "Note Legali",
+    "footer-ethics": "Codice Etico",
 
     // Legal Policies (IT)
     "policy-back-btn": "← Torna alla Home",
@@ -441,6 +442,7 @@ const translations = {
     "footer-privacy": "Privacy Policy",
     "footer-cookie": "Cookie Policy",
     "footer-terms": "Legal Notes",
+    "footer-ethics": "Code of Ethics",
 
     // Legal Policies (EN)
     "policy-back-btn": "← Back to Home",

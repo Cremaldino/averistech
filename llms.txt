@@ -36,4 +36,6 @@
 - **Email**: info@averistech.it
 - **PEC**: averistech@pec.it
 - **Informativa Privacy**: https://averistech.it/privacy.html
+- **Informativa Cookie**: https://averistech.it/cookie.html
 - **Note Legali**: https://averistech.it/legal.html
+- **Codice Etico e AI Responsabile**: https://averistech.it/codice-etico.html
