@@ -1,75 +1,139 @@
 /* ==========================================================================
-   AverisTech & inQuadra — "Dossier Architettonico" Design System (1 + 3)
-   Warm Technical Paper (#F8F7F4), 1px Hairline Grids, Sticky Chapter Rail,
-   Full-Bleed Dark Engine Bands (#0B111E), Expandable Venture Ledger
+   AverisTech & inQuadra — "Olivetti Contemporaneo" Design System
+   Warm Aluminum Chassis (#ECEAE3), Matte Plates (#F6F5F0), Carbon Ink (#111315),
+   Brand Logo Signal Teal (#007D8A / #14D6C4), Newsreader + Hanken Grotesk + IBM Plex Mono
    ========================================================================== */
 
 :root {
-  --ds-paper: #F8F7F4;
-  --ds-paper-alt: #F2F0EA;
-  --ds-surface: #FFFFFF;
-  --ds-ink: #0B111E;
-  --ds-ink-soft: #334155;
-  --ds-ink-muted: #64748B;
-  --ds-line: #E2DFD7;
-  --ds-line-strong: #C9C4B8;
+  --ds-paper: #ECEAE3;
+  --ds-paper-alt: #E2DFD6;
+  --ds-surface: #F6F5F0;
+  --ds-pure: #FFFFFF;
+  --ds-ink: #111315;
+  --ds-ink-soft: #3B424A;
+  --ds-ink-muted: #68707A;
+  --ds-line: #CFCBC0;
+  --ds-line-strong: #111315;
 
-  /* Dark Full-Bleed Band Tokens */
-  --ds-dark: #0B111E;
-  --ds-dark-surface: #11192B;
-  --ds-dark-hover: #162036;
+  /* Dark Full-Bleed Console & Engine Bands */
+  --ds-dark: #10151B;
+  --ds-dark-surface: #171E27;
+  --ds-dark-hover: #1D2632;
   --ds-dark-line: rgba(255, 255, 255, 0.11);
   --ds-dark-text: #F8FAFC;
   --ds-dark-muted: #94A3B8;
 
-  /* Brand Accents */
+  /* Brand Logo Signal Teal */
   --ds-accent: #007D8A;
+  --ds-accent-hover: #00646F;
   --ds-accent-bright: #14D6C4;
-  --ds-accent-tint: rgba(0, 125, 138, 0.08);
+  --ds-accent-tint: rgba(0, 125, 138, 0.09);
 }
 
-/* Warm Technical Paper Canvas */
+/* Base Olivetti Chassis */
 body.dossier-mode {
   background-color: var(--ds-paper) !important;
   background-image: none !important;
   color: var(--ds-ink) !important;
+  padding-bottom: 84px;
+}
+
+body.dossier-mode h1,
+body.dossier-mode h2,
+body.dossier-mode h3,
+body.dossier-mode h4 {
+  font-family: var(--font-display) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
 }
 
 body.dossier-mode .ambient-glow {
   display: none !important;
 }
 
-/* Blend Hero Tech Backdrop seamlessly into Warm Technical Paper (#F8F7F4) */
+/* Blend Hero Tech Backdrop seamlessly into Warm Aluminum (#ECEAE3) */
 body.dossier-mode .home-hero-backdrop::before {
   background:
-    linear-gradient(180deg, rgba(248, 247, 244, 0.88) 0%, rgba(248, 247, 244, 0.22) 26%, rgba(248, 247, 244, 0.08) 52%),
-    linear-gradient(90deg, rgba(248, 247, 244, 0.94) 0%, rgba(248, 247, 244, 0.68) 46%, rgba(248, 247, 244, 0.30) 100%) !important;
+    linear-gradient(180deg, rgba(236, 234, 227, 0.90) 0%, rgba(236, 234, 227, 0.28) 26%, rgba(236, 234, 227, 0.12) 52%),
+    linear-gradient(90deg, rgba(236, 234, 227, 0.95) 0%, rgba(236, 234, 227, 0.72) 48%, rgba(236, 234, 227, 0.35) 100%) !important;
 }
 
 body.dossier-mode .home-hero-backdrop::after {
-  background: linear-gradient(180deg, rgba(248, 247, 244, 0) 0%, rgba(248, 247, 244, 0.68) 52%, #F8F7F4 94%) !important;
+  background: linear-gradient(180deg, rgba(236, 234, 227, 0) 0%, rgba(236, 234, 227, 0.72) 52%, #ECEAE3 95%) !important;
 }
 
-/* Crisp Architectural Navbar */
+/* Crisp Architectural Minimal Top Bar (Dock is the Sole Navigation) */
 body.dossier-mode .navbar {
-  background: rgba(248, 247, 244, 0.94) !important;
+  background: rgba(236, 234, 227, 0.94) !important;
   border-bottom: 1px solid var(--ds-line) !important;
   box-shadow: none !important;
   backdrop-filter: blur(12px);
 }
 
 body.dossier-mode .navbar.scrolled {
-  background: rgba(248, 247, 244, 0.98) !important;
+  background: rgba(236, 234, 227, 0.98) !important;
   border-bottom-color: var(--ds-line-strong) !important;
 }
 
+body.dossier-mode .navbar nav,
+body.dossier-mode .navbar .nav-toggle-btn {
+  display: none !important;
+}
+
+body.dossier-mode .navbar .nav-container {
+  justify-content: space-between !important;
+}
+
+/* Hardware Signal LED */
+.ds-led {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ds-accent-bright);
+  box-shadow: 0 0 8px rgba(20, 214, 196, 0.65);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* Mechanical Tactile Buttons */
+body.dossier-mode .btn-primary {
+  background: var(--ds-accent) !important;
+  border: 1px solid var(--ds-accent) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 2px 0 rgba(17, 19, 21, 0.22) !important;
+  transition: transform 0.12s ease, background-color 0.18s ease, box-shadow 0.12s ease !important;
+}
+
+body.dossier-mode .btn-primary:hover {
+  background: var(--ds-accent-hover) !important;
+  border-color: var(--ds-accent-hover) !important;
+}
+
+body.dossier-mode .btn-primary:active {
+  transform: translateY(1px);
+  box-shadow: none !important;
+}
+
+body.dossier-mode .btn-secondary {
+  background: var(--ds-surface) !important;
+  color: var(--ds-ink) !important;
+  border: 1px solid var(--ds-line) !important;
+  border-radius: 3px !important;
+  box-shadow: none !important;
+}
+
+body.dossier-mode .btn-secondary:hover {
+  border-color: var(--ds-ink) !important;
+  background: var(--ds-pure) !important;
+}
+
 /* ==========================================================================
-   ARCHITECTURAL BANDS & SECTION HEADERS
+   ARCHITECTURAL BANDS & CHAPTER BARS
    ========================================================================== */
 .ds-band {
   position: relative;
   border-bottom: 1px solid var(--ds-line);
-  padding: 88px 0 !important;
+  padding: 80px 0 !important;
   background: var(--ds-paper) !important;
 }
 
@@ -96,18 +160,18 @@ body.dossier-mode .navbar.scrolled {
   color: var(--ds-dark-muted) !important;
 }
 
-/* Chapter Kicker Bar */
 .ds-chapter-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding-bottom: 16px;
-  margin-bottom: 40px;
+  padding-bottom: 14px;
+  margin-bottom: 36px;
   border-bottom: 1px solid var(--ds-line);
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.1em;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--ds-ink-muted);
 }
@@ -117,83 +181,215 @@ body.dossier-mode .navbar.scrolled {
   color: var(--ds-dark-muted);
 }
 
-.ds-chapter-id {
-  color: var(--ds-accent);
-  font-weight: 600;
-}
-
-.ds-band-dark .ds-chapter-id {
-  color: var(--ds-accent-bright);
-}
-
-/* Editorial Hero Manifesto */
+/* ==========================================================================
+   CORPORATE HERO + INTERACTIVE 4-CAPABILITY CONSOLE (index.html)
+   ========================================================================== */
 body.dossier-mode .hero.ds-hero {
-  padding: 132px 0 80px !important;
+  padding: 124px 0 72px !important;
   min-height: auto !important;
   background: var(--ds-paper) !important;
   border-bottom: 1px solid var(--ds-line);
 }
 
-.ds-hero-manifesto {
+.ol-hero-layout {
   display: grid;
-  grid-template-columns: 1.35fr 0.65fr;
-  gap: 48px;
-  align-items: end;
-  padding-bottom: 52px;
-  border-bottom: 1px solid var(--ds-line);
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 44px;
+  align-items: stretch;
+  margin-bottom: 36px;
 }
 
-.ds-hero-manifesto .hero-title {
-  font-size: clamp(2.5rem, 5.2vw, 4.35rem) !important;
-  line-height: 1.04 !important;
-  letter-spacing: -0.035em !important;
-  margin-bottom: 0 !important;
-  color: var(--ds-ink) !important;
-}
-
-.ds-hero-aside {
+.ol-hero-copy {
   display: flex;
   flex-direction: column;
-  gap: 22px;
-  padding: 26px 28px;
-  background: rgba(248, 247, 244, 0.86);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(201, 196, 184, 0.75);
-  border-radius: 4px;
+  justify-content: center;
 }
 
-.ds-hero-aside .hero-subtitle {
-  margin: 0 !important;
-  font-size: 1.02rem !important;
-  font-weight: 500 !important;
-  line-height: 1.65 !important;
+.ol-hero-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ds-accent);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ol-hero-copy .hero-title {
+  font-size: clamp(2.45rem, 4.5vw, 3.85rem) !important;
+  line-height: 1.05 !important;
+  margin-bottom: 20px !important;
   color: var(--ds-ink) !important;
 }
 
-body.dossier-mode .ds-hero .ds-chapter-bar {
-  color: var(--ds-ink-soft);
-  font-weight: 600;
+.ol-hero-copy .hero-title em {
+  color: var(--ds-accent);
+  font-style: italic;
 }
 
-/* Horizontal Hairline KPI Ledger */
+.ol-hero-copy .hero-subtitle {
+  font-size: 1.05rem !important;
+  color: var(--ds-ink-soft) !important;
+  line-height: 1.65 !important;
+  margin: 0 0 28px !important;
+  max-width: 580px;
+}
+
+/* Dark Interactive 4-Capability Console */
+.ol-cap-console {
+  background: var(--ds-dark);
+  color: var(--ds-dark-text);
+  border: 1px solid #263140;
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 20px 46px -22px rgba(16, 21, 27, 0.42);
+}
+
+.ol-cap-topbar {
+  padding: 13px 18px;
+  background: #0B0F14;
+  border-bottom: 1px solid var(--ds-dark-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ds-dark-muted);
+}
+
+.ol-cap-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-bottom: 1px solid var(--ds-dark-line);
+}
+
+.ol-cap-tab {
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--ds-dark-line);
+  border-bottom: 1px solid var(--ds-dark-line);
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--ds-dark-muted);
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ol-cap-tab:nth-child(2n) {
+  border-right: none;
+}
+
+.ol-cap-tab:nth-child(3),
+.ol-cap-tab:nth-child(4) {
+  border-bottom: none;
+}
+
+.ol-cap-tab:hover {
+  background: rgba(255, 255, 255, 0.04);
+  color: #FFFFFF;
+}
+
+.ol-cap-tab.active {
+  background: rgba(20, 214, 196, 0.12);
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--ds-accent-bright);
+}
+
+.ol-cap-body {
+  padding: 24px 22px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.ol-cap-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ds-accent-bright);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.ol-cap-title {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  color: #FFFFFF !important;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.ol-cap-desc {
+  font-size: 0.93rem;
+  color: #CBD5E1;
+  line-height: 1.6;
+}
+
+.ol-cap-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ds-dark-line);
+}
+
+.ol-cap-metric-cell {
+  padding: 10px 12px;
+  background: var(--ds-dark-surface);
+  border: 1px solid var(--ds-dark-line);
+  border-radius: 3px;
+}
+
+.ol-cap-metric-k {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: #64748B;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.ol-cap-metric-v {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ds-accent-bright);
+}
+
+/* Horizontal Hairline KPI Hardware Strip */
 .ds-kpi-ledger {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border-left: 1px solid var(--ds-line);
-  border-right: 1px solid var(--ds-line);
-  border-bottom: 1px solid var(--ds-line);
-  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--ds-line-strong);
+  background: rgba(246, 245, 240, 0.94);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }
 
 .ds-kpi-cell {
-  padding: 24px 22px;
+  padding: 22px 22px;
   border-right: 1px solid var(--ds-line);
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
   transition: background-color 0.2s ease;
 }
 
@@ -202,33 +398,32 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
 }
 
 .ds-kpi-cell:hover {
-  background: var(--ds-paper-alt);
+  background: var(--ds-pure);
 }
 
 .ds-kpi-cell .exec-kpi-val {
   font-family: var(--font-display);
   font-size: 1.55rem;
-  font-weight: 800;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   color: var(--ds-ink);
 }
 
 .ds-kpi-cell .exec-kpi-label {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
   color: var(--ds-ink-muted);
   text-transform: uppercase;
 }
 
 /* ==========================================================================
-   1PX HAIRLINE ARCHITECTURAL MATRICES (NO FLOATING SHADOW CARDS)
+   1PX HAIRLINE ARCHITECTURAL MATRICES
    ========================================================================== */
 .ds-hairline-grid {
   display: grid;
-  border-top: 1px solid var(--ds-line);
-  border-left: 1px solid var(--ds-line);
-  background: var(--ds-surface);
+  border: 1px solid var(--ds-line-strong);
+  background: var(--ds-pure);
 }
 
 .ds-hairline-grid.cols-2 {
@@ -247,12 +442,24 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
   padding: 32px 28px;
   border-right: 1px solid var(--ds-line);
   border-bottom: 1px solid var(--ds-line);
-  background: var(--ds-surface);
+  background: var(--ds-pure);
   transition: background-color 0.2s ease;
 }
 
+.ds-hairline-grid.cols-2 .ds-hairline-cell:nth-child(2n),
+.ds-hairline-grid.cols-3 .ds-hairline-cell:nth-child(3n),
+.ds-hairline-grid.cols-4 .ds-hairline-cell:nth-child(4n) {
+  border-right: none;
+}
+
+.ds-hairline-grid.cols-2 .ds-hairline-cell:nth-last-child(-n+2),
+.ds-hairline-grid.cols-3 .ds-hairline-cell:nth-last-child(-n+3),
+.ds-hairline-grid.cols-4 .ds-hairline-cell:nth-last-child(-n+4) {
+  border-bottom: none;
+}
+
 .ds-hairline-cell:hover {
-  background: var(--ds-paper-alt);
+  background: var(--ds-surface);
 }
 
 .ds-band-dark .ds-hairline-grid {
@@ -275,8 +482,9 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--ds-accent);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .ds-band-dark .ds-cell-code {
@@ -284,216 +492,258 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
 }
 
 .ds-hairline-cell h3 {
-  font-size: 1.18rem;
+  font-size: 1.28rem;
   margin-bottom: 10px;
-  line-height: 1.25;
+  line-height: 1.22;
 }
 
 .ds-hairline-cell p {
-  font-size: 0.94rem;
-  line-height: 1.6;
+  font-size: 0.95rem;
+  line-height: 1.65;
   margin: 0;
-}
-
-/* Dark Band Flagship Monolith Refinement */
-.ds-band-dark .core-product-monolith {
-  background: transparent !important;
-  border: 1px solid var(--ds-dark-line) !important;
-  box-shadow: none !important;
-  border-radius: 4px !important;
-  padding: 40px !important;
-}
-
-.ds-band-dark .core-product-pill {
-  background: rgba(20, 214, 196, 0.14) !important;
-  color: var(--ds-accent-bright) !important;
-  border: 1px solid rgba(20, 214, 196, 0.3) !important;
-}
-
-.ds-band-dark .core-product-sector-tag {
-  color: var(--ds-dark-muted) !important;
-}
-
-.ds-band-dark .core-pillar-item {
-  border-bottom: 1px solid var(--ds-dark-line);
-  padding-bottom: 16px;
-}
-
-.ds-band-dark .core-pillar-item:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.ds-band-dark .core-pillar-text strong {
-  color: var(--ds-dark-text) !important;
-}
-
-.ds-band-dark .core-pillar-text span {
-  color: var(--ds-dark-muted) !important;
-}
-
-.ds-band-dark .core-pillar-check {
-  color: var(--ds-accent-bright) !important;
-  background: rgba(20, 214, 196, 0.12) !important;
-}
-
-.ds-band-dark .btn-secondary {
-  background: transparent !important;
-  color: var(--ds-dark-text) !important;
-  border: 1px solid rgba(255, 255, 255, 0.25) !important;
-}
-
-.ds-band-dark .btn-secondary:hover {
-  border-color: var(--ds-accent-bright) !important;
-  color: var(--ds-accent-bright) !important;
-}
-
-.ds-band-dark .core-arch-panel {
-  background: #070C16 !important;
-  border: 1px solid var(--ds-dark-line) !important;
-  border-radius: 4px !important;
-}
-
-.ds-band-dark .core-arch-node {
-  background: var(--ds-dark-surface) !important;
-  border-color: var(--ds-dark-line) !important;
-}
-
-.ds-band-dark .core-arch-node-info h4 {
-  color: var(--ds-dark-text) !important;
-}
-
-.ds-band-dark .core-arch-node-info p {
-  color: var(--ds-dark-muted) !important;
-}
-
-.ds-band-dark .core-arch-erp-box {
-  background: rgba(255, 255, 255, 0.03) !important;
-  border-color: var(--ds-dark-line) !important;
-}
-
-.ds-band-dark .core-arch-erp-box .tag {
-  background: rgba(255, 255, 255, 0.06) !important;
-  color: var(--ds-dark-text) !important;
-  border-color: var(--ds-dark-line) !important;
-}
-
-.ds-band-dark .partner-institution-pill {
-  background: rgba(255, 255, 255, 0.05) !important;
-  color: var(--ds-dark-text) !important;
-  border: 1px solid var(--ds-dark-line) !important;
+  color: var(--ds-ink-soft);
 }
 
 /* ==========================================================================
-   EXPANDABLE HORIZONTAL VENTURE LEDGER (INDEX CATALOG)
+   INDUSTRIAL MACHINE SPEC DECK (PORTFOLIO SELECTOR — index.html)
    ========================================================================== */
-.venture-ledger {
-  border-top: 1px solid var(--ds-line-strong);
-  background: var(--ds-surface);
-}
-
-.venture-row {
-  border-bottom: 1px solid var(--ds-line-strong);
-  transition: background-color 0.2s ease;
-}
-
-.venture-row[open] {
-  background: var(--ds-paper);
-}
-
-.venture-row-summary {
-  list-style: none;
-  cursor: pointer;
+.ol-machine-selector {
   display: grid;
-  grid-template-columns: 1.2fr 1.5fr 150px 44px;
-  align-items: center;
-  gap: 20px;
-  padding: 26px 28px;
-  transition: background-color 0.18s ease;
-}
-
-.venture-row-summary::-webkit-details-marker {
-  display: none;
-}
-
-.venture-row-summary:hover {
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--ds-line-strong);
+  border-bottom: none;
   background: var(--ds-paper-alt);
 }
 
-.venture-row-num {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--ds-accent);
+.ol-machine-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px 20px;
+  border: none;
+  border-right: 1px solid var(--ds-line);
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.16s ease;
 }
 
-.venture-row-brand {
+.ol-machine-btn:last-child {
+  border-right: none;
+}
+
+.ol-machine-btn:hover {
+  background: var(--ds-surface);
+}
+
+.ol-machine-btn.active {
+  background: var(--ds-surface);
+  box-shadow: inset 0 3px 0 var(--ds-accent);
+}
+
+.ol-machine-btn-name {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--ds-ink);
+  display: block;
+}
+
+.ol-machine-btn-code {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ds-ink-muted);
+  text-transform: uppercase;
+}
+
+.ol-machine-led {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #B5B0A4;
+  flex-shrink: 0;
+}
+
+.ol-machine-btn.active .ol-machine-led {
+  background: var(--ds-accent);
+  box-shadow: 0 0 0 3px var(--ds-accent-tint);
+}
+
+.ol-machine-spec-sheet {
+  border: 1px solid var(--ds-line-strong);
+  background: var(--ds-surface);
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+}
+
+.ol-spec-left {
+  padding: 36px;
+  border-right: 1px solid var(--ds-line);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.ol-spec-brand-row {
   display: flex;
   align-items: center;
   gap: 14px;
+  margin-bottom: 16px;
 }
 
-.venture-row-brand h3 {
-  font-size: 1.3rem;
-  font-weight: 700;
-  margin: 0;
+.ol-spec-brand-row img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  background: #FFFFFF;
+  border: 1px solid var(--ds-line);
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.ol-spec-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
   color: var(--ds-ink);
+  margin: 0;
 }
 
-.venture-row-domain {
+.ol-spec-desc {
+  font-size: 1rem;
+  color: var(--ds-ink-soft);
+  line-height: 1.65;
+}
+
+.ol-spec-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ol-spec-right {
+  padding: 36px;
+  background: var(--ds-pure);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.ol-schematic-block {
+  padding: 15px 18px;
+  border: 1px solid var(--ds-line);
+  background: var(--ds-surface);
+  border-radius: 3px;
+}
+
+.ol-schematic-block.core {
+  border-color: var(--ds-accent);
+  background: var(--ds-accent-tint);
+}
+
+.ol-schematic-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ds-accent);
+  margin-bottom: 4px;
+  display: block;
+}
+
+.ol-schematic-text {
+  font-size: 0.93rem;
+  font-weight: 500;
+  color: var(--ds-ink);
+  line-height: 1.5;
+}
+
+.ol-schematic-arrow {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--ds-ink-muted);
+  padding-left: 16px;
 }
 
-.venture-row-tagline {
-  font-size: 0.94rem;
-  color: var(--ds-ink-soft);
-}
-
-.venture-row-toggle {
-  width: 34px;
-  height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid var(--ds-line-strong);
-  border-radius: 4px;
-  font-family: var(--font-mono);
-  font-size: 1.1rem;
-  color: var(--ds-ink);
-  transition: transform 0.22s ease, background-color 0.2s ease, color 0.2s ease;
-  justify-self: end;
-}
-
-.venture-row[open] .venture-row-toggle {
-  transform: rotate(45deg);
-  background: var(--ds-ink);
-  color: #ffffff;
-  border-color: var(--ds-ink);
-}
-
-.venture-row-body {
-  padding: 0 28px 30px 28px;
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 32px;
-  align-items: end;
-}
-
-.venture-row-body p {
-  font-size: 0.97rem;
-  line-height: 1.65;
-  color: var(--ds-ink-soft);
-  margin: 0 0 18px;
-}
-
-.venture-row-actions {
+/* ==========================================================================
+   INQUADRA LIVE INTERACTIVE WORKBENCH (inquadra.html Hero)
+   ========================================================================== */
+.wb-scenario-bar {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: 14px;
+  gap: 6px;
   flex-wrap: wrap;
+  padding: 12px 18px;
+  background: #0B0F14;
+  border-bottom: 1px solid var(--ds-dark-line);
+}
+
+.wb-tab {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: transparent;
+  color: #94A3B8;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.wb-tab:hover {
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.wb-tab.active {
+  background: rgba(20, 214, 196, 0.16);
+  border-color: var(--ds-accent-bright);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.wb-run-row {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wb-run-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  background: var(--ds-accent-bright);
+  color: #061317;
+  border: none;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.16s ease;
+}
+
+.wb-run-btn:hover {
+  filter: brightness(1.08);
+}
+
+.wb-run-btn:active {
+  transform: translateY(1px);
+}
+
+.pipeline-step.wb-processing {
+  border-color: var(--ds-accent-bright) !important;
+  background: rgba(20, 214, 196, 0.12) !important;
 }
 
 /* ==========================================================================
@@ -503,7 +753,7 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
   display: inline-flex;
   border: 1px solid var(--ds-line-strong);
   background: var(--ds-surface);
-  border-radius: 4px;
+  border-radius: 3px;
   padding: 4px;
   gap: 4px;
   margin-bottom: 28px;
@@ -514,12 +764,12 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
   background: transparent;
   color: var(--ds-ink-muted);
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   padding: 9px 16px;
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
   transition: background-color 0.18s ease, color 0.18s ease;
 }
@@ -536,23 +786,23 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
 .comparison-grid.ds-compare-ledger {
   gap: 0 !important;
   border: 1px solid var(--ds-line-strong);
-  background: var(--ds-surface);
+  background: var(--ds-pure);
 }
 
 .comparison-grid.ds-compare-ledger .comparison-card {
   border: none !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  background: var(--ds-surface) !important;
+  background: var(--ds-pure) !important;
 }
 
 .comparison-grid.ds-compare-ledger .card-chaos {
-  border-right: 1px solid var(--ds-line-strong) !important;
-  background: #FAF6F5 !important;
+  border-right: 1px solid var(--ds-line) !important;
+  background: #FAF5F3 !important;
 }
 
 .comparison-grid.ds-compare-ledger .card-autonomous {
-  background: #F4FAF9 !important;
+  background: #F2F9F8 !important;
 }
 
 .comparison-grid.ds-compare-ledger[data-view="before"] {
@@ -572,16 +822,12 @@ body.dossier-mode .ds-hero .ds-chapter-bar {
   display: none;
 }
 
-/* inQuadra Dossier Refinements */
-body.dossier-mode .hero-wrapper {
-  background: var(--ds-paper) !important;
-  border-bottom: 1px solid var(--ds-line);
-}
-
+/* ==========================================================================
+   INQUADRA, PROJECT PAGES & LEGAL PAGES DOSSIER OVERRIDES
+   ========================================================================== */
+body.dossier-mode .hero-wrapper,
 body.dossier-mode .calculator-section-clean,
-body.dossier-mode .pricing-section-clean,
 body.dossier-mode .form-section-clean,
-body.dossier-mode .faq-section-clean,
 body.dossier-mode .comparison-section {
   background: var(--ds-paper) !important;
   border-bottom: 1px solid var(--ds-line);
@@ -590,16 +836,13 @@ body.dossier-mode .comparison-section {
 body.dossier-mode .pricing-section-clean,
 body.dossier-mode .faq-section-clean {
   background: var(--ds-surface) !important;
+  border-bottom: 1px solid var(--ds-line);
 }
 
 body.dossier-mode .assessment-section {
   background: var(--ds-dark) !important;
   border-bottom: 1px solid var(--ds-dark-line);
   padding: 76px 0 !important;
-}
-
-body.dossier-mode .assessment-section .section-tag-clean {
-  color: var(--ds-accent-bright) !important;
 }
 
 body.dossier-mode .assessment-section .section-title-clean {
@@ -613,7 +856,7 @@ body.dossier-mode .assessment-section .section-desc-clean {
 body.dossier-mode .calc-console-grid {
   gap: 0 !important;
   padding: 0 !important;
-  background: var(--ds-surface) !important;
+  background: var(--ds-pure) !important;
   border: 1px solid var(--ds-line-strong) !important;
   border-radius: 4px !important;
   box-shadow: none !important;
@@ -622,16 +865,16 @@ body.dossier-mode .calc-console-grid {
 
 body.dossier-mode .calc-controls-card {
   padding: 34px 32px !important;
-  background: var(--ds-surface) !important;
+  background: var(--ds-pure) !important;
   border: none !important;
-  border-right: 1px solid var(--ds-line-strong) !important;
+  border-right: 1px solid var(--ds-line) !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
 
 body.dossier-mode .calc-results-card {
   padding: 34px 32px !important;
-  background: var(--ds-paper) !important;
+  background: var(--ds-surface) !important;
   border: none !important;
   border-radius: 0 !important;
   box-shadow: none !important;
@@ -644,37 +887,15 @@ body.dossier-mode .faq-item-clean {
   border-radius: 4px !important;
   box-shadow: none !important;
   border: 1px solid var(--ds-line-strong) !important;
+  background: var(--ds-pure) !important;
 }
 
-body.dossier-mode .footer {
-  background: var(--ds-dark) !important;
-  border-top: 1px solid var(--ds-dark-line);
-}
-
-body.dossier-mode .footer .footer-grid {
-  grid-template-columns: 1.5fr 0.8fr !important;
-  gap: 48px !important;
-}
-
-body.dossier-mode .footer .footer-bottom {
-  gap: 16px 28px;
-  flex-wrap: wrap;
-}
-
-@media (max-width: 768px) {
-  body.dossier-mode .footer .footer-grid {
-    grid-template-columns: 1fr !important;
-    gap: 32px !important;
-  }
-}
-
-/* ==========================================================================
-   PROJECT DETAIL PAGES & VENTURE LAB DOSSIER STYLES
-   ========================================================================== */
-body.dossier-mode .project-hero {
+/* Project Detail & Venture Lab Pages */
+body.dossier-mode .project-hero,
+body.dossier-mode .venture-page-hero {
   background: var(--ds-paper) !important;
   border-bottom: 1px solid var(--ds-line);
-  padding: 132px 0 72px !important;
+  padding: 132px 0 68px !important;
 }
 
 body.dossier-mode .project-hero .project-hero-content p {
@@ -701,7 +922,7 @@ body.dossier-mode .bento-gallery.ds-bento-fit {
 
 body.dossier-mode .bento-gallery.ds-bento-fit .bento-item {
   padding: 0;
-  background: var(--ds-surface) !important;
+  background: var(--ds-pure) !important;
 }
 
 body.dossier-mode .bento-gallery.ds-bento-fit .bento-item img {
@@ -712,13 +933,14 @@ body.dossier-mode .bento-gallery.ds-bento-fit .bento-item img {
 }
 
 body.dossier-mode .bento-item {
-  background: var(--ds-surface) !important;
+  background: var(--ds-pure) !important;
   border: 1px solid var(--ds-line-strong) !important;
   border-radius: 4px !important;
   box-shadow: none !important;
 }
 
-body.dossier-mode .petsgo-download-callout {
+body.dossier-mode .petsgo-download-callout,
+body.dossier-mode .venture-teaser-banner {
   background: var(--ds-dark) !important;
   border: 1px solid var(--ds-dark-line) !important;
   border-radius: 4px !important;
@@ -726,11 +948,13 @@ body.dossier-mode .petsgo-download-callout {
   color: var(--ds-dark-text) !important;
 }
 
-body.dossier-mode .petsgo-download-callout h3 {
+body.dossier-mode .petsgo-download-callout h3,
+body.dossier-mode .venture-teaser-banner h3 {
   color: var(--ds-dark-text) !important;
 }
 
-body.dossier-mode .petsgo-download-callout p {
+body.dossier-mode .petsgo-download-callout p,
+body.dossier-mode .venture-teaser-banner p {
   color: var(--ds-dark-muted) !important;
 }
 
@@ -738,34 +962,14 @@ body.dossier-mode .petsgo-download-callout .section-tag {
   color: var(--ds-accent-bright) !important;
 }
 
-body.dossier-mode .venture-page-hero {
-  background: var(--ds-paper) !important;
-  border-bottom: 1px solid var(--ds-line);
-  padding: 132px 0 64px !important;
-}
-
 body.dossier-mode .venture-grid-3 .project-card {
-  background: var(--ds-surface) !important;
+  background: var(--ds-pure) !important;
   border: 1px solid var(--ds-line-strong) !important;
   border-radius: 4px !important;
   box-shadow: none !important;
 }
 
-body.dossier-mode .venture-teaser-banner {
-  background: var(--ds-dark) !important;
-  border: 1px solid var(--ds-dark-line) !important;
-  border-radius: 4px !important;
-  box-shadow: none !important;
-}
-
-body.dossier-mode .venture-teaser-banner h3 {
-  color: var(--ds-dark-text) !important;
-}
-
-body.dossier-mode .venture-teaser-banner p {
-  color: var(--ds-dark-muted) !important;
-}
-
+/* Legal & Policy Pages (Full-Width Flush Alignment) */
 body.dossier-mode .policy-page {
   background: var(--ds-paper) !important;
 }
@@ -789,40 +993,126 @@ body.dossier-mode .policy-content {
 body.dossier-mode .policy-card {
   width: 100% !important;
   max-width: 100% !important;
-  background: var(--ds-surface) !important;
+  background: var(--ds-pure) !important;
   border: 1px solid var(--ds-line-strong) !important;
   border-radius: 4px !important;
   box-shadow: none !important;
+}
+
+/* Footer */
+body.dossier-mode .footer {
+  background: var(--ds-dark) !important;
+  border-top: 1px solid var(--ds-dark-line);
+}
+
+body.dossier-mode .footer .footer-grid {
+  grid-template-columns: 1.5fr 0.8fr !important;
+  gap: 48px !important;
+}
+
+body.dossier-mode .footer .footer-bottom {
+  gap: 16px 28px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   FLOATING COMMAND DOCK (SITE-WIDE QUICK NAVIGATION)
+   ========================================================================== */
+.ol-command-dock {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  background: rgba(16, 21, 27, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 5px;
+  box-shadow: 0 16px 38px -10px rgba(0, 0, 0, 0.45);
+}
+
+.ol-dock-link {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #CBD5E1;
+  padding: 8px 13px;
+  border-radius: 3px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.ol-dock-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+}
+
+.ol-dock-link.active {
+  color: var(--ds-accent-bright);
+  background: rgba(20, 214, 196, 0.1);
+}
+
+.ol-dock-link.cta {
+  background: var(--ds-accent);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.ol-dock-link.cta:hover {
+  background: var(--ds-accent-hover);
 }
 
 /* ==========================================================================
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 1024px) {
-  .ds-hero-manifesto {
+  .ol-hero-layout,
+  .ol-machine-spec-sheet {
     grid-template-columns: 1fr;
-    gap: 28px;
   }
 
-  .ds-kpi-ledger {
+  .ds-kpi-ledger,
+  .ol-machine-selector {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .ds-kpi-cell:nth-child(2) {
+  .ds-kpi-cell:nth-child(2),
+  .ol-machine-btn:nth-child(2) {
     border-right: none;
   }
 
   .ds-kpi-cell:nth-child(1),
-  .ds-kpi-cell:nth-child(2) {
+  .ds-kpi-cell:nth-child(2),
+  .ol-machine-btn:nth-child(1),
+  .ol-machine-btn:nth-child(2) {
     border-bottom: 1px solid var(--ds-line);
   }
 
-  .ds-hairline-grid.cols-4 {
-    grid-template-columns: repeat(2, 1fr);
+  .ol-spec-left {
+    border-right: none;
+    border-bottom: 1px solid var(--ds-line);
   }
 
-  .ds-hairline-grid.cols-3 {
+  .ds-hairline-grid.cols-3,
+  .ds-hairline-grid.cols-4 {
     grid-template-columns: 1fr;
+  }
+
+  .ds-hairline-grid.cols-3 .ds-hairline-cell,
+  .ds-hairline-grid.cols-4 .ds-hairline-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--ds-line);
+  }
+
+  .ds-hairline-grid.cols-3 .ds-hairline-cell:last-child,
+  .ds-hairline-grid.cols-4 .ds-hairline-cell:last-child {
+    border-bottom: none;
   }
 
   body.dossier-mode .bento-gallery.ds-bento-fit {
@@ -833,67 +1123,52 @@ body.dossier-mode .policy-card {
   body.dossier-mode .bento-gallery.ds-bento-fit .bento-item.large {
     aspect-ratio: 9 / 7;
   }
-
-  .venture-row-summary {
-    grid-template-columns: 1fr 140px 38px;
-  }
-
-  .venture-row-tagline {
-    display: none;
-  }
-
-  .venture-row-body {
-    padding: 0 24px 26px 24px;
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .venture-row-actions {
-    justify-content: flex-start;
-  }
 }
 
 @media (max-width: 768px) {
   .ds-band {
-    padding: 60px 0 !important;
+    padding: 58px 0 !important;
   }
 
   body.dossier-mode .hero.ds-hero {
-    padding: 108px 0 56px !important;
+    padding: 104px 0 54px !important;
   }
 
-  .ds-hairline-grid.cols-2,
-  .ds-hairline-grid.cols-4 {
+  .ds-hairline-grid.cols-2 {
     grid-template-columns: 1fr;
   }
 
-  .ds-band-dark .core-product-monolith {
-    padding: 24px 18px !important;
+  .ds-hairline-grid.cols-2 .ds-hairline-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--ds-line);
   }
 
-  .venture-row-summary {
-    grid-template-columns: 1fr 34px;
-    padding: 20px 16px;
-    gap: 12px;
+  .ds-hairline-grid.cols-2 .ds-hairline-cell:last-child {
+    border-bottom: none;
   }
 
-  .venture-row-summary .project-status {
-    display: none;
+  .ds-band-dark .ds-hairline-grid.cols-2 .ds-hairline-cell {
+    border-bottom-color: var(--ds-dark-line);
   }
 
   .comparison-grid.ds-compare-ledger .card-chaos {
     border-right: none !important;
-    border-bottom: 1px solid var(--ds-line-strong) !important;
+    border-bottom: 1px solid var(--ds-line) !important;
   }
 
   body.dossier-mode .calc-controls-card {
     border-right: none !important;
-    border-bottom: 1px solid var(--ds-line-strong) !important;
+    border-bottom: 1px solid var(--ds-line) !important;
     padding: 24px 20px !important;
   }
 
   body.dossier-mode .calc-results-card {
     padding: 24px 20px !important;
+  }
+
+  body.dossier-mode .footer .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
   }
 
   .ds-mode-switcher {
@@ -904,6 +1179,17 @@ body.dossier-mode .policy-card {
   .ds-mode-btn {
     flex: 1;
     padding: 8px 6px;
+    font-size: 0.68rem;
+  }
+
+  .ol-command-dock {
+    width: calc(100% - 20px);
+    justify-content: space-between;
+    overflow-x: auto;
+  }
+
+  .ol-dock-link {
+    padding: 8px 9px;
     font-size: 0.68rem;
   }
 }

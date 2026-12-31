@@ -252,7 +252,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap"
         rel="stylesheet">
 
     <!-- Favicon -->
@@ -261,7 +261,7 @@
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/roi-landing.css?v=2.5" />
-    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
+    <link rel="stylesheet" href="css/dossier.css?v=2.0" />
 </head>
 
 <body class="dossier-mode">
@@ -370,94 +370,89 @@
                         </div>
                     </div>
 
-                    <!-- Right: Bespoke inQuadra Live Triangulation Terminal -->
-                    <div class="product-showcase">
+                    <!-- Right: Interactive Live inQuadra Workbench -->
+                    <div class="product-showcase" id="inquadra-workbench" aria-label="Demo interattiva motore inQuadra">
                         <div class="console-topbar">
                             <div class="console-topbar-left">
                                 <div class="console-title">
                                     <span class="iq-engine-mark" aria-hidden="true"></span>
-                                    INQUADRA ENGINE // v2
+                                    INQUADRA WORKBENCH // DEMO LIVE
                                 </div>
                             </div>
-                            <span class="console-status-live">RECONCILING</span>
+                            <span class="console-status-live" id="wb-status-pill">READY</span>
                         </div>
 
-                        <div class="console-mode-pills">
-                            <span class="console-mode-pill active">
-                                <span class="iq-dir-code">IN</span>
-                                Ciclo Passivo (Fornitori)
-                            </span>
-                            <span class="console-mode-pill active">
-                                <span class="iq-dir-code out">OUT</span>
-                                Ciclo Attivo (Clienti)
-                            </span>
+                        <div class="wb-scenario-bar" role="tablist" aria-label="Scegli uno scenario reale">
+                            <button type="button" class="wb-tab active" data-wb-scenario="price">1. Rincaro Fornitore</button>
+                            <button type="button" class="wb-tab" data-wb-scenario="qty">2. Merce Mancante</button>
+                            <button type="button" class="wb-tab" data-wb-scenario="active">3. Ordine Cliente PDF</button>
                         </div>
 
                         <div class="console-body">
                             <div class="matcher-pipeline">
-                                <!-- Step 1: Ordine -->
-                                <div class="pipeline-step">
+                                <!-- Step 1 -->
+                                <div class="pipeline-step" id="wb-step-1">
                                     <div class="step-info">
-                                        <div class="step-icon-badge po">01</div>
+                                        <div class="step-icon-badge po" id="wb-code-1">ODA</div>
                                         <div class="step-details">
-                                            <div class="step-title">Ordine d'Acquisto #ODA-8842</div>
-                                            <p>ERP Zucchetti • Fornitore: Metallurgica Veneta Srl</p>
+                                            <div class="step-title" id="wb-title-1">Ordine d'Acquisto #ODA-8842</div>
+                                            <p id="wb-meta-1">ERP Zucchetti • Fornitore: Metallurgica Veneta Srl</p>
                                         </div>
                                     </div>
-                                    <div class="step-status ok">€ 3.450,00 (50 pz)</div>
+                                    <div class="step-status ok" id="wb-val-1">€ 3.450,00 (50 pz)</div>
                                 </div>
 
-                                <!-- Step 2: DDT -->
-                                <div class="pipeline-step">
+                                <!-- Step 2 -->
+                                <div class="pipeline-step" id="wb-step-2">
                                     <div class="step-info">
-                                        <div class="step-icon-badge ddt">02</div>
+                                        <div class="step-icon-badge ddt" id="wb-code-2">DDT</div>
                                         <div class="step-details">
-                                            <div class="step-title">DDT Ricevuto #DDT-4192/B</div>
-                                            <p>Scansione Vision OCR • Magazzino Centrale</p>
+                                            <div class="step-title" id="wb-title-2">DDT Ricevuto #DDT-4192/B</div>
+                                            <p id="wb-meta-2">Scansione Vision OCR • Magazzino Centrale</p>
                                         </div>
                                     </div>
-                                    <div class="step-status ok">50 pz Accettati ✓</div>
+                                    <div class="step-status ok" id="wb-val-2">50 pz Accettati ✓</div>
                                 </div>
 
-                                <!-- Step 3: Fattura -->
-                                <div class="pipeline-step">
+                                <!-- Step 3 -->
+                                <div class="pipeline-step" id="wb-step-3">
                                     <div class="step-info">
-                                        <div class="step-icon-badge fe">03</div>
+                                        <div class="step-icon-badge fe" id="wb-code-3">SDI</div>
                                         <div class="step-details">
-                                            <div class="step-title">Fattura Elettronica #FPR-109</div>
-                                            <p>SDI XML Inbound • Importo: € 3.620,00</p>
+                                            <div class="step-title" id="wb-title-3">Fattura Elettronica #FPR-109</div>
+                                            <p id="wb-meta-3">SDI XML Inbound • Importo: € 3.620,00</p>
                                         </div>
                                     </div>
-                                    <div class="step-status warning">Discrepanza +€ 170</div>
+                                    <div class="step-status warning" id="wb-val-3">Discrepanza +€ 170</div>
                                 </div>
                             </div>
 
                             <!-- Resolution Logic Box -->
                             <div class="matcher-resolution">
                                 <div class="resolution-header">
-                                    <span class="resolution-tag">
+                                    <span class="resolution-tag" id="wb-res-tag">
                                         <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
                                             stroke="currentColor" stroke-width="3">
                                             <polyline points="20 6 9 17 4 12"></polyline>
                                         </svg>
-                                        Discrepanza Intercettata & Risolta
+                                        <span id="wb-res-tag-text">Discrepanza Intercettata &amp; Risolta</span>
                                     </span>
-                                    <span class="resolution-speed">Elaborato in 0.74s</span>
+                                    <span class="resolution-speed" id="wb-res-speed">Elaborato in 0.74s</span>
                                 </div>
-                                <p class="resolution-body">
+                                <p class="resolution-body" id="wb-res-body">
                                     <strong>Anomalia rilevata:</strong> Rincaro non pattuito di € 3,40/pz su riga 2
                                     ("Flangia Inox"). Bozza di contestazione e richiesta Nota di Credito generate in
                                     automatico. Pagamento bloccato a tutela dei margini.
                                 </p>
-                                <div class="resolution-footer">
-                                    <span class="erp-sync-pill">
+                                <div class="wb-run-row">
+                                    <button type="button" class="wb-run-btn" id="wb-run-btn">▶ Avvia Riconciliazione</button>
+                                    <span class="erp-sync-pill" id="wb-res-pill">
                                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
                                             stroke="currentColor" stroke-width="2.5">
                                             <polyline points="20 6 9 17 4 12"></polyline>
                                         </svg>
-                                        Pronto per invio all'ERP
+                                        <span id="wb-res-pill-text">Pronto per invio all'ERP</span>
                                     </span>
-                                    <span style="color: #94a3b8;">Zero Data Entry su Entrate & Uscite</span>
                                 </div>
                             </div>
                         </div>
@@ -1330,6 +1325,16 @@
         <span id="toast-message">Richiesta preparata con successo! Si sta aprendo il tuo client di posta per inviare la
             mail a info@averistech.it.</span>
     </div>
+
+    <!-- FLOATING COMMAND DOCK -->
+    <nav class="ol-command-dock" aria-label="Navigazione rapida inQuadra">
+        <a href="index.html" class="ol-dock-link">← AverisTech</a>
+        <a href="#hero" class="ol-dock-link active">Demo Live</a>
+        <a href="#calculator" class="ol-dock-link">ROI</a>
+        <a href="#prezzi" class="ol-dock-link">Piani</a>
+        <a href="#faq" class="ol-dock-link">FAQ</a>
+        <a href="#form-section" class="ol-dock-link cta">Richiedi Info</a>
+    </nav>
 
     <!-- Scripts -->
     <script src="js/roi-calculator.js?v=1.2"></script>

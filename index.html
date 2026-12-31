@@ -75,7 +75,7 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/dossier.css?v=1.0" />
+    <link rel="stylesheet" href="css/dossier.css?v=2.0" />
 </head>
 
 <body class="dossier-mode">
@@ -129,22 +129,23 @@
 
     <main>
         <!-- =================================================================
-             01. HERO MANIFESTO (EDITORIAL DOSSIER COVER + HAIRLINE KPI LEDGER)
+             1. CORPORATE HERO + INTERACTIVE 4-CAPABILITY CONSOLE
              ================================================================= -->
         <section class="hero ds-hero home-hero-visual" id="hero" aria-labelledby="hero-heading">
             <div class="home-hero-backdrop" id="home-hero-backdrop" aria-hidden="true"></div>
             <div class="container">
-                <div class="ds-chapter-bar">
-                    <span><span id="hero-badge-pill"><span class="hero-badge-text" data-i18n="hero-badge">Agentic AI • Automazione Processi B2B • Digital Venture Builder</span></span></span>
-                    <span>AVERISTECH S.R.L. • ROMA</span>
-                </div>
+                <div class="ol-hero-layout">
+                    <!-- Left: AverisTech Corporate Identity -->
+                    <div class="ol-hero-copy">
+                        <p class="ol-hero-kicker" id="hero-badge-pill">
+                            <span class="ds-led" aria-hidden="true"></span>
+                            <span class="hero-badge-text" data-i18n="hero-badge">Agentic AI • Automazione Processi B2B • Digital Venture Builder</span>
+                        </p>
 
-                <div class="ds-hero-manifesto">
-                    <h1 class="hero-title" id="hero-heading" data-i18n="hero-title">
-                        Agentic AI e Automazione dei Processi B2B su Piattaforme SaaS Scalabili.
-                    </h1>
+                        <h1 class="hero-title" id="hero-heading" data-i18n="hero-title">
+                            Agentic AI e Automazione dei Processi B2B su Piattaforme SaaS Scalabili.
+                        </h1>
 
-                    <div class="ds-hero-aside">
                         <p class="hero-subtitle" id="hero-subtext" data-i18n="hero-subtitle">
                             Digital Venture Builder e Technology Holding: progettiamo, ingegnerizziamo e scaliamo
                             piattaforme SaaS ed ecosistemi AI-driven come inQuadra, trasformando tecnologie complesse in
@@ -161,9 +162,43 @@
                             </a>
                         </div>
                     </div>
+
+                    <!-- Right: Interactive 4-Capability Console -->
+                    <div class="ol-cap-console" aria-label="Aree di competenza AverisTech">
+                        <div class="ol-cap-topbar">
+                            <span>AVERISTECH // CORE CAPABILITIES</span>
+                            <span style="color: var(--ds-accent-bright);">● 4 AREE ATTIVE</span>
+                        </div>
+                        <div class="ol-cap-tabs" role="tablist">
+                            <button type="button" class="ol-cap-tab active" data-cap="venture">Venture Building <span>→</span></button>
+                            <button type="button" class="ol-cap-tab" data-cap="agentic">Agentic AI <span>→</span></button>
+                            <button type="button" class="ol-cap-tab" data-cap="saas">Piattaforme SaaS <span>→</span></button>
+                            <button type="button" class="ol-cap-tab" data-cap="data">Data Intelligence <span>→</span></button>
+                        </div>
+                        <div class="ol-cap-body">
+                            <div>
+                                <span class="ol-cap-tag" id="cap-tag">VENTURE BUILDING &amp; ENGINEERING</span>
+                                <h2 class="ol-cap-title" id="cap-title">Dall'architettura al prodotto in produzione</h2>
+                                <p class="ol-cap-desc" id="cap-desc">
+                                    Ideazione, progettazione architetturale e sviluppo end-to-end di prodotti digitali
+                                    scalabili, con standard enterprise e velocità di esecuzione da startup.
+                                </p>
+                            </div>
+                            <div class="ol-cap-metrics">
+                                <div class="ol-cap-metric-cell">
+                                    <span class="ol-cap-metric-k" id="cap-k1">Approccio</span>
+                                    <span class="ol-cap-metric-v" id="cap-v1">Full-Stack In-House</span>
+                                </div>
+                                <div class="ol-cap-metric-cell">
+                                    <span class="ol-cap-metric-k" id="cap-k2">Asset Proprietari</span>
+                                    <span class="ol-cap-metric-v" id="cap-v2">inQuadra · Wroomy · PetsGo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <!-- Horizontal Hairline KPI Ledger -->
+                <!-- Horizontal Hairline KPI Strip -->
                 <div class="ds-kpi-ledger" aria-label="Indicatori Chiave AverisTech">
                     <div class="ds-kpi-cell">
                         <span class="exec-kpi-val" data-i18n="kpi-1-val">20+ Anni</span>
@@ -186,12 +221,12 @@
         </section>
 
         <!-- =================================================================
-             02. IDENTITÀ, CORE AREAS & GOVERNANCE (1PX HAIRLINE MATRIX)
+             2. IDENTITÀ, ESPERIENZA, R&D, VISION & MISSION
              ================================================================= -->
         <section class="credibility-section ds-band ds-band-surface" id="credibility" aria-labelledby="credibility-heading">
             <div class="container">
                 <div class="ds-chapter-bar">
-                    <span><span data-i18n="cred-tag">Technology Hub • Core Areas &amp; Governance</span></span>
+                    <span><span data-i18n="cred-tag">Technology Hub • Identità &amp; Governance</span></span>
                     <span>HOLDING PROFILE</span>
                 </div>
 
@@ -206,38 +241,6 @@
                         nella consulenza tecnologica internazionale a un approccio <em>lean</em> per concepire,
                         costruire e scalare prodotti digitali proprietari.
                     </p>
-                </div>
-
-                <!-- 4 Core Areas (4-Column 1px Architectural Ledger) -->
-                <div class="ds-hairline-grid cols-4" aria-label="Core Areas AverisTech" style="margin-bottom: 32px;">
-                    <article class="ds-hairline-cell" id="core-area-1">
-                        <span class="ds-cell-code">VENTURE BUILDING</span>
-                        <h3 data-i18n="ca-1-title">Digital Venture Building &amp; Software Engineering</h3>
-                        <p data-i18n="ca-1-desc">Ideazione, progettazione architetturale e sviluppo end-to-end di
-                            prodotti digitali scalabili.</p>
-                    </article>
-
-                    <article class="ds-hairline-cell" id="core-area-2">
-                        <span class="ds-cell-code">AGENTIC AI</span>
-                        <h3 data-i18n="ca-2-title">AI Architecture &amp; Agentic Workflows</h3>
-                        <p data-i18n="ca-2-desc">Agenti AI autonomi, Vision AI e orchestrazione LLM con supervisione
-                            <em>Human-in-the-loop</em>.
-                        </p>
-                    </article>
-
-                    <article class="ds-hairline-cell" id="core-area-3">
-                        <span class="ds-cell-code">PIATTAFORME SAAS</span>
-                        <h3 data-i18n="ca-3-title">SaaS Platforms &amp; Marketplace Ecosystems</h3>
-                        <p data-i18n="ca-3-desc">Piattaforme cloud multi-tenant B2B, B2B2C e applicazioni native per
-                            ecosistemi verticali.</p>
-                    </article>
-
-                    <article class="ds-hairline-cell" id="core-area-4">
-                        <span class="ds-cell-code">DATA INTELLIGENCE</span>
-                        <h3 data-i18n="ca-4-title">Data Analytics &amp; Market Intelligence</h3>
-                        <p data-i18n="ca-4-desc">Motori di pricing predittivo, monitoraggio scostamenti e decisioni
-                            guidate dai dati in tempo reale.</p>
-                    </article>
                 </div>
 
                 <!-- Unified Track Record + Vision & Mission 2x2 Architectural Grid -->
@@ -287,16 +290,16 @@
         </section>
 
         <!-- =================================================================
-             03. FLAGSHIP B2B SPOTLIGHT — INQUADRA (FULL-BLEED DARK BAND)
+             3. PORTFOLIO PIATTAFORME (INDUSTRIAL MACHINE SPEC DECK)
              ================================================================= -->
-        <section class="core-product-section ds-band ds-band-dark" id="inquadra" aria-labelledby="core-product-heading">
+        <section class="ds-band" id="inquadra" aria-labelledby="core-product-heading">
             <div class="container">
                 <div class="ds-chapter-bar">
-                    <span><span data-i18n="core-tag">Ecosistema Prodotti • Automazione B2B</span></span>
-                    <span>INQUADRA ENGINE // LIVE</span>
+                    <span><span data-i18n="core-tag">Ecosistema Prodotti • Automazione B2B &amp; Venture Lab</span></span>
+                    <a href="venture-lab.html" style="color: var(--ds-accent); font-weight: 600;" data-i18n="cred-venture-btn">Esplora il Venture Lab completo →</a>
                 </div>
 
-                <div class="fse-split-header" style="border-bottom-color: rgba(255,255,255,0.12);">
+                <div class="fse-split-header">
                     <div>
                         <h2 id="core-product-heading" class="section-title" data-i18n="core-title">
                             Le Piattaforme AverisTech: Da inQuadra al Venture Lab.
@@ -309,298 +312,75 @@
                     </p>
                 </div>
 
-                <!-- FLAGSHIP PRODUCT B2B (inQuadra) -->
-                <div class="core-product-monolith">
-                    <!-- Left Column: CFO & COO Value Proposition -->
-                    <div>
-                        <div class="core-product-badge-row">
-                            <span class="core-product-pill" data-i18n="core-pill-badge">Automazione AI per Aziende</span>
-                            <span class="core-product-sector-tag" data-i18n="core-sector-badge">Logistica • GDO •
-                                Manifattura • Procurement ISO 9001</span>
+                <!-- Tactile 4-Platform Selector -->
+                <div class="ol-machine-selector" role="tablist" aria-label="Seleziona piattaforma AverisTech">
+                    <button type="button" class="ol-machine-btn active" data-machine="inquadra">
+                        <div>
+                            <span class="ol-machine-btn-code">B2B · Automazione AI</span>
+                            <span class="ol-machine-btn-name">inQuadra</span>
                         </div>
-
-                        <h3 class="core-product-heading">
-                            <span class="project-logo-badge"
-                                style="background: #ffffff; border: 1px solid rgba(20, 214, 196, 0.35);">
-                                <img src="media/inquadra-logo-transparent.png" alt="inQuadra Logo"
-                                    class="project-badge-img" />
-                            </span>
-                            <span data-i18n="core-inquadra-sub">inQuadra: L'Intelligenza Applicata al Ciclo
-                                Passivo</span>
-                        </h3>
-
-                        <p class="core-product-lead" data-i18n="core-lead">
-                            La riconciliazione manuale dei documenti di trasporto e delle fatture drena risorse, genera
-                            errori contabili e rallenta la chiusura dei bilanci. inQuadra è la piattaforma B2B SaaS che
-                            automatizza l'intero processo di riconciliazione a 3 vie.
-                        </p>
-
-                        <div class="core-pillars-list">
-                            <div class="core-pillar-item">
-                                <span class="core-pillar-check" aria-hidden="true">✓</span>
-                                <div class="core-pillar-text">
-                                    <strong data-i18n="core-p1-title">Riconciliazione a 3 Vie Automatizzata</strong>
-                                    <span data-i18n="core-p1-desc">Confronto semantico e numerico in tempo reale tra
-                                        Ordini di Acquisto, DDT e Fatture Elettroniche (XML SDI). Evidenzia solo le
-                                        anomalie, azzerando i tempi di verifica sulle transazioni conformi.</span>
-                                </div>
-                            </div>
-
-                            <div class="core-pillar-item">
-                                <span class="core-pillar-check" aria-hidden="true">✓</span>
-                                <div class="core-pillar-text">
-                                    <strong data-i18n="core-p2-title">Vision AI &amp; OCR Avanzato</strong>
-                                    <span data-i18n="core-p2-desc">Estrazione intelligente da documenti cartacei e PDF
-                                        non strutturati con comprensione del contesto logistico e commerciale della
-                                        riga articolo.</span>
-                                </div>
-                            </div>
-
-                            <div class="core-pillar-item">
-                                <span class="core-pillar-check" aria-hidden="true">✓</span>
-                                <div class="core-pillar-text">
-                                    <strong data-i18n="core-p3-title">Price Intelligence &amp; Vendor Rating</strong>
-                                    <span data-i18n="core-p3-desc">Monitoraggio costante degli scostamenti di prezzo e
-                                        valutazione oggettiva delle performance fornitori per la compliance ISO
-                                        9001.</span>
-                                </div>
-                            </div>
-
-                            <div class="core-pillar-item"
-                                style="border-left: 3px solid var(--ds-accent-bright); padding-left: 14px;">
-                                <span class="core-pillar-check" aria-hidden="true">✓</span>
-                                <div class="core-pillar-text">
-                                    <strong data-i18n="core-p4-title">Integrazione ERP Non Invasiva (API RESTful &amp;
-                                        Webhook)</strong>
-                                    <span data-i18n="core-p4-desc">Architettura a microservizi tech-agnostic basata su
-                                        API RESTful e connettori asincroni per integrarsi senza attrito con TeamSystem,
-                                        Danea, Zucchetti, SAP, Passepartout e flussi SDI.</span>
-                                </div>
-                            </div>
+                        <span class="ol-machine-led" aria-hidden="true"></span>
+                    </button>
+                    <button type="button" class="ol-machine-btn" data-machine="wroomy">
+                        <div>
+                            <span class="ol-machine-btn-code">Automotive · ML</span>
+                            <span class="ol-machine-btn-name">Wroomy</span>
                         </div>
+                        <span class="ol-machine-led" aria-hidden="true"></span>
+                    </button>
+                    <button type="button" class="ol-machine-btn" data-machine="petsgo">
+                        <div>
+                            <span class="ol-machine-btn-code">Mobile · Pet-Tech</span>
+                            <span class="ol-machine-btn-name">PetsGo</span>
+                        </div>
+                        <span class="ol-machine-led" aria-hidden="true"></span>
+                    </button>
+                    <button type="button" class="ol-machine-btn" data-machine="freelancerhost">
+                        <div>
+                            <span class="ol-machine-btn-code">Archivio · Stand-by</span>
+                            <span class="ol-machine-btn-name">FreelancerHost</span>
+                        </div>
+                        <span class="ol-machine-led" aria-hidden="true"></span>
+                    </button>
+                </div>
 
-                        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-                            <a href="inquadra.html" class="btn btn-primary" data-i18n="core-cta-primary">
-                                Esplora la Piattaforma inQuadra →
-                            </a>
-                            <a href="inquadra.html#calculator" class="btn btn-secondary" data-i18n="core-cta-roi">
-                                Simula il ROI Aziendale
-                            </a>
+                <!-- Industrial Spec Sheet Panel -->
+                <div class="ol-machine-spec-sheet">
+                    <div class="ol-spec-left">
+                        <div>
+                            <div class="ol-spec-brand-row">
+                                <img id="spec-logo" src="media/inquadra-logo-transparent.png" alt="Logo piattaforma" />
+                                <div>
+                                    <span class="ol-machine-btn-code" id="spec-domain">averistech.it/inquadra.html</span>
+                                    <h3 class="ol-spec-title" id="spec-title">inQuadra</h3>
+                                </div>
+                            </div>
+                            <p class="ol-spec-desc" id="spec-desc">
+                                Piattaforma SaaS per PMI e medie imprese che automatizza Ciclo Passivo (riconciliazione a 3 vie tra Ordini, DDT e Fatture SDI) e Ciclo Attivo (acquisizione ordini clienti da PDF ed email), integrandosi senza cambiare gestionale.
+                            </p>
+                        </div>
+                        <div class="ol-spec-actions">
+                            <a id="spec-link-primary" href="inquadra.html" class="btn btn-primary" data-i18n="core-cta-primary">Esplora la Piattaforma inQuadra →</a>
+                            <a id="spec-link-secondary" href="inquadra.html#calculator" class="btn btn-secondary" data-i18n="core-cta-roi">Simula il ROI Aziendale</a>
                         </div>
                     </div>
 
-                    <!-- Right Column: Architectural Pipeline Visual -->
-                    <div class="core-arch-panel" aria-label="Architettura Operativa inQuadra">
-                        <div class="core-arch-header">
-                            <span class="core-arch-title" data-i18n="core-arch-header">INQUADRA ENGINE • MICROSERVIZI
-                                RESTFUL</span>
-                            <span class="core-arch-status" data-i18n="core-arch-live">● ATTIVO IN PRODUZIONE</span>
+                    <div class="ol-spec-right" aria-label="Schema tecnico Input Motore Output">
+                        <div class="ol-schematic-block">
+                            <span class="ol-schematic-tag">INPUT</span>
+                            <div class="ol-schematic-text" id="spec-in">Ordini d'acquisto ERP, bolle DDT cartacee/PDF, fatture SDI XML e ordini clienti via email</div>
                         </div>
-
-                        <div class="core-arch-flow">
-                            <div class="core-arch-node">
-                                <div class="core-arch-node-left">
-                                    <div class="core-arch-node-icon">01</div>
-                                    <div class="core-arch-node-info">
-                                        <h4 data-i18n="core-arch-n1-title">Vision AI &amp; Ingestione XML SDI</h4>
-                                        <p data-i18n="core-arch-n1-desc">Comprensione semantica di PDF, scansioni DDT,
-                                            Ordini e Fatture SDI</p>
-                                    </div>
-                                </div>
-                                <span class="core-arch-node-badge" data-i18n="core-arch-n1-badge">Vision AI 99,4%</span>
-                            </div>
-
-                            <div class="core-arch-node">
-                                <div class="core-arch-node-left">
-                                    <div class="core-arch-node-icon">02</div>
-                                    <div class="core-arch-node-info">
-                                        <h4 data-i18n="core-arch-n2-title">Riconciliazione a 3 Vie (Ordine • DDT •
-                                            Fattura)</h4>
-                                        <p data-i18n="core-arch-n2-desc">Evidenziazione esclusiva delle anomalie e zero
-                                            tempo sulle transazioni conformi</p>
-                                    </div>
-                                </div>
-                                <span class="core-arch-node-badge" data-i18n="core-arch-n2-badge">&lt; 1 sec /
-                                    doc</span>
-                            </div>
-
-                            <div class="core-arch-node">
-                                <div class="core-arch-node-left">
-                                    <div class="core-arch-node-icon">03</div>
-                                    <div class="core-arch-node-info">
-                                        <h4 data-i18n="core-arch-n3-title">Price Intelligence &amp; Vendor Rating ISO
-                                            9001</h4>
-                                        <p data-i18n="core-arch-n3-desc">Analisi storica prezzi al singolo pezzo e KPI
-                                            oggettivi di conformità fornitore</p>
-                                    </div>
-                                </div>
-                                <span class="core-arch-node-badge" data-i18n="core-arch-n3-badge">Audit &amp; KPI</span>
-                            </div>
-
-                            <div class="core-arch-node">
-                                <div class="core-arch-node-left">
-                                    <div class="core-arch-node-icon">04</div>
-                                    <div class="core-arch-node-info">
-                                        <h4 data-i18n="core-arch-n4-title">Gateway API RESTful &amp; Connettori ERP</h4>
-                                        <p data-i18n="core-arch-n4-desc">Sincronizzazione bidirezionale non invasiva con
-                                            il gestionale ERP</p>
-                                    </div>
-                                </div>
-                                <span class="core-arch-node-badge" data-i18n="core-arch-n4-badge">Zero Attrito
-                                    ERP</span>
-                            </div>
+                        <div class="ol-schematic-arrow">↓</div>
+                        <div class="ol-schematic-block core">
+                            <span class="ol-schematic-tag">MOTORE</span>
+                            <div class="ol-schematic-text" id="spec-engine">Vision AI (99,4% accuratezza) + Riconciliazione a 3 vie riga per riga + Price Intelligence</div>
                         </div>
-
-                        <div class="core-arch-erp-box">
-                            <span class="core-arch-erp-label" data-i18n="core-arch-erp-label">Integrazione nativa senza
-                                attrito con:</span>
-                            <div class="core-arch-erp-tags">
-                                <span class="tag">TeamSystem</span>
-                                <span class="tag">Danea</span>
-                                <span class="tag">SDI XML</span>
-                                <span class="tag">Zucchetti</span>
-                                <span class="tag">SAP</span>
-                                <span class="tag">Passepartout</span>
-                            </div>
+                        <div class="ol-schematic-arrow">↓</div>
+                        <div class="ol-schematic-block">
+                            <span class="ol-schematic-tag">OUTPUT</span>
+                            <div class="ol-schematic-text" id="spec-out">Dati validati pronti per l'ERP, blocco anomalie di prezzo/quantità e bozza contestazione fornitore</div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================================
-             04. VENTURE LAB CATALOG (EXPANDABLE HORIZONTAL LEDGER)
-             ================================================================= -->
-        <section class="ds-band" id="venture-catalog" aria-labelledby="venture-catalog-heading">
-            <div class="container">
-                <div class="ds-chapter-bar">
-                    <span><span data-i18n="vlab-sec-tag">Venture Lab &amp; R&amp;D Portfolio</span></span>
-                    <a href="venture-lab.html" style="color: var(--ds-accent); font-weight: 600;" data-i18n="cred-venture-btn">Esplora il Venture Lab completo →</a>
-                </div>
-
-                <div style="margin-bottom: 36px;">
-                    <h2 id="venture-catalog-heading" class="section-title" data-i18n="vlab-sec-title">
-                        Le Altre Piattaforme dell'Ecosistema
-                    </h2>
-                </div>
-
-                <div class="venture-ledger">
-                    <!-- Row 01: Wroomy -->
-                    <details class="venture-row" id="home-card-wroomy" open>
-                        <summary class="venture-row-summary">
-                            <div class="venture-row-brand">
-                                <span class="project-logo-badge">
-                                    <img src="media/wroomy-logo.png" alt="Wroomy Logo" class="project-badge-img" />
-                                </span>
-                                <div>
-                                    <h3 data-i18n="wroomy-title">Wroomy</h3>
-                                    <span class="venture-row-domain">wroomy.it</span>
-                                </div>
-                            </div>
-                            <span class="venture-row-tagline">Market Intelligence &amp; Pricing Predittivo Automotive</span>
-                            <span class="project-status">
-                                <span class="status-dot" aria-hidden="true"></span>
-                                <span data-i18n="vlab-status-poc">Piattaforma Attiva</span>
-                            </span>
-                            <span class="venture-row-toggle" aria-hidden="true">+</span>
-                        </summary>
-                        <div class="venture-row-body">
-                            <div>
-                                <p data-i18n="vlab-wroomy-desc">
-                                    Motore SaaS di Market Intelligence per il settore automotive. Sfrutta l'algoritmo
-                                    proprietario <em>AutoScore™</em> per il pricing predittivo e la valutazione dei veicoli
-                                    in tempo reale analizzando ampi set di dati di mercato.
-                                </p>
-                                <div class="project-tags" aria-label="Tecnologie Wroomy">
-                                    <span class="tag">AutoScore™</span>
-                                    <span class="tag">Market Intelligence</span>
-                                    <span class="tag">Predictive Pricing</span>
-                                </div>
-                            </div>
-                            <div class="venture-row-actions">
-                                <a href="wroomy.html" class="btn btn-primary" data-i18n="vlab-card-cta">Scheda Architetturale →</a>
-                                <a href="https://wroomy.it" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">wroomy.it ↗</a>
-                            </div>
-                        </div>
-                    </details>
-
-                    <!-- Row 02: PetsGo -->
-                    <details class="venture-row" id="home-card-petsgo">
-                        <summary class="venture-row-summary">
-                            <div class="venture-row-brand">
-                                <span class="project-logo-badge">
-                                    <img src="media/logo_petsgo.png" alt="PetsGo Logo" class="project-badge-img" />
-                                </span>
-                                <div>
-                                    <h3 data-i18n="petsgo-title">PetsGo</h3>
-                                    <span class="venture-row-domain">petsgo.it</span>
-                                </div>
-                            </div>
-                            <span class="venture-row-tagline">Ecosistema Pet Care &amp; Telemedicina Veterinaria</span>
-                            <span class="project-status">
-                                <span class="status-dot" aria-hidden="true"></span>
-                                <span data-i18n="vlab-status-poc">Piattaforma Attiva</span>
-                            </span>
-                            <span class="venture-row-toggle" aria-hidden="true">+</span>
-                        </summary>
-                        <div class="venture-row-body">
-                            <div>
-                                <p data-i18n="vlab-petsgo-desc">
-                                    Ecosistema digitale integrato per il settore pet care e la telemedicina veterinaria.
-                                    Un'infrastruttura ad alta scalabilità che connette app mobili native (iOS/Android) con
-                                    dashboard cliniche B2B per libretti sanitari e prenotazioni.
-                                </p>
-                                <div class="project-tags" aria-label="Tecnologie PetsGo">
-                                    <span class="tag">iOS &amp; Android</span>
-                                    <span class="tag">Dashboard Cliniche B2B</span>
-                                    <span class="tag">Pet-Tech Ecosystem</span>
-                                </div>
-                            </div>
-                            <div class="venture-row-actions">
-                                <a href="petsgo.html" class="btn btn-primary" data-i18n="vlab-card-cta">Scheda Architetturale →</a>
-                                <a href="https://petsgo.it" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">petsgo.it ↗</a>
-                            </div>
-                        </div>
-                    </details>
-
-                    <!-- Row 03: FreelancerHost -->
-                    <details class="venture-row" id="home-card-freelancerhost">
-                        <summary class="venture-row-summary">
-                            <div class="venture-row-brand">
-                                <span class="project-logo-badge">
-                                    <img src="media/logo-freelancerhost.jpg" alt="FreelancerHost Logo" class="project-badge-img" />
-                                </span>
-                                <div>
-                                    <h3 data-i18n="freelancerhost-title">FreelancerHost</h3>
-                                    <span class="venture-row-domain">freelancerhost.com</span>
-                                </div>
-                            </div>
-                            <span class="venture-row-tagline">Hub Editoriale per Professionisti Digitali</span>
-                            <span class="project-status status-standby">
-                                <span class="status-dot" aria-hidden="true"></span>
-                                <span data-i18n="vlab-status-standby">In Stand-by</span>
-                            </span>
-                            <span class="venture-row-toggle" aria-hidden="true">+</span>
-                        </summary>
-                        <div class="venture-row-body">
-                            <div>
-                                <p data-i18n="vlab-flh-desc">
-                                    Blog e hub editoriale dedicato a freelancer e professionisti digitali con guide pratiche
-                                    su strumenti di lavoro, organizzazione e produttività autonoma. Attualmente in stand-by
-                                    editoriale mentre il team concentra lo sviluppo sulle piattaforme core.
-                                </p>
-                                <div class="project-tags" aria-label="Caratteristiche FreelancerHost">
-                                    <span class="tag">Blog per Freelancer</span>
-                                    <span class="tag">Archivio Editoriale</span>
-                                    <span class="tag">In Stand-by</span>
-                                </div>
-                            </div>
-                            <div class="venture-row-actions">
-                                <a href="freelancerhost.html" class="btn btn-primary" data-i18n="vlab-card-cta">Scheda Progetto →</a>
-                                <a href="https://freelancerhost.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">freelancerhost.com ↗</a>
-                            </div>
-                        </div>
-                    </details>
                 </div>
             </div>
         </section>
@@ -795,6 +575,16 @@
         <span id="toast-message" data-i18n="form-success">Messaggio inviato con successo! Ti risponderemo a
             breve.</span>
     </div>
+
+    <!-- FLOATING COMMAND DOCK -->
+    <nav class="ol-command-dock" aria-label="Navigazione rapida">
+        <a href="#hero" class="ol-dock-link active">AverisTech</a>
+        <a href="#credibility" class="ol-dock-link">Chi Siamo</a>
+        <a href="#inquadra" class="ol-dock-link">Piattaforme</a>
+        <a href="#agentic-ai" class="ol-dock-link">Stack AI</a>
+        <a href="inquadra.html" class="ol-dock-link">inQuadra</a>
+        <a href="#contact" class="ol-dock-link cta">Parliamone</a>
+    </nav>
 
     <!-- Scripts -->
     <script src="js/i18n.js"></script>
